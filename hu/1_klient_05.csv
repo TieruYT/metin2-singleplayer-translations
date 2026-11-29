@@ -1,4 +1,19 @@
 id,english,polski,translation,notes,status
+c:locale_interface:CREDENTIALS_LOAD,Connect,Połącz,Csatlakozás,client: window texts (uiScriptLocale),done
+c:locale_interface:CREDENTIALS_DELETE,Delete,Usuń,Törlés,client: window texts (uiScriptLocale),done
+c:locale_interface:BUTTON_HOMEPAGE,Website,Strona WWW,Weboldal,client: window texts (uiScriptLocale),done
+c:locale_interface:CLASS_INFO_TITLE,Available Classes,Dostępne profesje,Elérhető kasztok,client: window texts (uiScriptLocale),done
+c:locale_interface:CLASS_INFO_TOOLTIP,(Hover over an icon),(Najedź myszką na ikonę),(Vidd az egeret egy ikon fölé),client: window texts (uiScriptLocale),done
+c:locale_interface:PLAYER_STATS_TITLE,Statistics,Statystyki,Statisztikák,client: window texts (uiScriptLocale),done
+c:locale_interface:PLAYER_STATS_GENERAL,General,Ogólne,Általános,client: window texts (uiScriptLocale),done
+c:locale_interface:PLAYER_STATS_CURRENT_SESSION,Current session,Obecna sesja,Jelenlegi munkamenet,client: window texts (uiScriptLocale),done
+c:locale_interface:PLAYER_STATS_RESET_SESSION,Reset,Wyzeruj,Visszaállítás,client: window texts (uiScriptLocale),done
+c:locale_interface:GAMEMASTER_WHIPSER_TITLE,You are talking to a |cffffb514Game Master|r.,Rozmawiasz z |cffffb514Mistrzem Gry|r.,Egy |cffffb514Game Masterrel|r beszélsz.,client: window texts (uiScriptLocale) | keep: |c...|r colour codes,done
+c:locale_interface:GAMEMASTER_WHIPSER_TIP1,- Ask your question directly.,"- Zadawaj pytania od razu, bez wstępów.",- Tedd fel közvetlenül a kérdésed.,client: window texts (uiScriptLocale),done
+c:locale_interface:GAMEMASTER_WHIPSER_TIP2,- Keep your message brief and clear.,- Pisz krótko i konkretnie.,- Írj röviden és érthetően.,client: window texts (uiScriptLocale),done
+c:locale_interface:GAMEMASTER_WHIPSER_TIP3,- Please wait patiently for a reply.,- Czekaj cierpliwie na odpowiedź.,- Várj türelmesen a válaszra.,client: window texts (uiScriptLocale),done
+c:locale_interface:MAINTENANCE_DIALOG_TITLE,Maintenance,Prace konserwacyjne,Karbantartás,client: window texts (uiScriptLocale),done
+c:locale_interface:MAINTENANCE_DIALOG_INFO1,A service interruption has been scheduled.,Zaplanowana została przerwa w dostępie do usług.,Szolgáltatáskiesés várható.,client: window texts (uiScriptLocale),done
 c:locale_interface:MAINTENANCE_DIALOG_INFO2,We apologize for the inconvenience.,Przepraszamy za wszelkie niedogodności.,Elnézést kérünk a kellemetlenségért.,client: window texts (uiScriptLocale),done
 c:locale_interface:CAPTCHA_REQUEST_NEW_IMAGE,Request a new code (up to 2 times),Poproś o nowy kod (max 2 razy),Új kód kérése (legfeljebb 2-szer),client: window texts (uiScriptLocale),done
 c:locale_interface:CAPTCHA_TIP1,|cfff58742NOTICE!|r Security check!,|cfff58742UWAGA!|r Kontrola bezpieczeństwa!,|cfff58742FIGYELEM!|r Biztonsági ellenőrzés!,client: window texts (uiScriptLocale) | keep: |c...|r colour codes,done
@@ -391,6 +406,9 @@ c:wiki_game:WIKI_FISHING_ROD_RANGE,%s to %s,%s do %s,%s - %s,client: the in-game
 c:wiki_game:WIKI_FISHING_BONUS,catch bonus %d or more,premia połowu od %d,fogási bónusz %d vagy több,client: the in-game Wiki | keep: %d,done
 c:wiki_game:WIKI_FISHING_SETUP,Catch bonus = rod + bait; %s with %s is enough.,Premia połowu = wędka + przynęta; wystarczy %s i %s.,Fogási bónusz = horgászbot + csali; %s és %s elég.,client: the in-game Wiki | keep: %s %s,done
 c:wiki_game:WIKI_FISHING_POOL_NOTE,Default pool; a world may have its own fishing settings.,Pula domyślna; świat może mieć własne ustawienia połowu.,Alapértelmezett halállomány; egy világnak saját horgászbeállításai lehetnek.,client: the in-game Wiki,done
+c:wiki_game:WIKI_SOURCE_NONE,No assigned source.,Brak przypisanego źródła.,Nincs hozzárendelt forrás.,client: the in-game Wiki,done
+c:pbt:bd0f98923434,You earned a renewal of the title: %s,Zdobyles odnowienie tytulu: %s,Kiérdemelted a cím megújítását: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
+c:pbt:a5287ad9d7a4,You earned the title: %s,Zdobyles tytul: %s,Kiérdemelted a címet: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
 c:pbt:6be29a6de503,[Fishing] ,[Lowienie] ,[Fishing] ,"client: our windows (companion, Auto Hunt, status lines)",check
 c:pbt:5ad3706308ce,combat settings,ustawienia walki,harci beállítások,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:a3138da54f72,Could not save the Auto Hunt shortcut.,Nie udało się zapisać skrótu Auto Łowów.,Az automata vadászat gyorsbillentyűjét nem sikerült menteni.,"client: our windows (companion, Auto Hunt, status lines)",done
@@ -401,15 +419,23 @@ c:pbt:52b4f13a5a39,Drag onto a quickbar slot.,Przeciągnij na wybrane pole paska
 c:pbt:8c778e7cd1f6,The assigned key starts / stops hunting.,Klawisz skrótu włącza / wyłącza łowy.,A hozzárendelt billentyű indítja / leállítja a vadászatot.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:7c043c232308,Autologin: again in %d s (try %d),Autologin: ponownie za %d s (próba %d),Automatikus belépés: újra %d mp múlva (%d. próba),"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d",done
 c:pbt:77dfd2135f4d,Cancel,Anuluj,Mégse,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:e9579d7c6045,Summons %s. A seal for 7 days of use (168 hours). The time runs only while the seal is worn and stops when you log out. It gives no extra bonuses. Right click: put it on or take it off.,Przywoluje %s. Pieczec na 7 dni uzywania (168 godzin). Czas uplywa tylko przy zalozonej pieczeci i zatrzymuje sie po wylogowaniu. Nie daje dodatkowych bonusow. PPM: zaloz lub zdejmij.,"Megidézi: %s. Pecsét 7 nap használatra (168 óra). Az idő csak akkor telik, amikor a pecsét fel van véve, és kijelentkezéskor megáll. Nem ad extra bónuszt. Jobb klikk: felvétel vagy levétel.","client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
-c:pbt:a47f8adcd225,For game masters only.,Dostepna wylacznie dla GM.,Csak játékmestereknek.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:ab7b4e435ccd,The time counts while the seal is worn.,Czas naliczany przy zalozonej pieczeci.,"Az idő akkor telik, amikor a pecsét fel van véve.","client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:2b9418aefafc,Right click: put the seal on or take it off.,PPM: zaloz / zdejmij pieczec.,Jobb klikk: a pecsét felvétele vagy levétele.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:4283cc417472,A seal for game masters only.,Pieczec dostepna wylacznie dla GM.,Csak játékmestereknek szóló pecsét.,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:1784225e50ab,Summons %s. Right click: put on / take off.,Przywoluje %s. PPM: zaloz / zdejmij.,Megidézi: %s. Jobb klikk: felvétel / levétel.,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
+c:pbt:790ee8643cc2,Rudolph the Reindeer,Renifera Rudolfa,Rudolph rénszarvas,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:f110d87ab17c,the Ice Reindeer,Lodowego Renifera,a Jégrénszarvas,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:bf4beda8105b,the Christmas Dragon,Swiatecznego Smoka,a Karácsonyi sárkány,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:e314f11a61d8,"Summons Bambi for 2 hours. The bonuses work only while Bambi is out. Once the town is decorated, monsters within 15 levels of you can drop Socks. Right click: summon or dismiss.",Przywoluje Bambi na 2 godziny. Bonusy dzialaja tylko przy przywolanym Bambi. Po ukonczeniu dekoracji umozliwia drop Skarpetek z potworow w zakresie +/-15 poziomow. PPM: przywolaj lub odwolaj.,"Megidézi Bambit 2 órára. A bónuszok csak addig hatnak, amíg Bambi kint van. Ha a város már fel van díszítve, a hozzád képest 15 szinten belüli szörnyek Karácsonyi zoknit ejthetnek. Jobb klikk: megidézés vagy visszaküldés.","client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:9aea075e9e85,Christmas mulled wine. Strengthens your character for 30 minutes. The active effect and its time left are shown in the top left corner. A second mulled wine does not add to the first.,Swiateczny grzaniec. Po uzyciu wzmacnia postac na 30 minut. Aktywny efekt oraz pozostaly czas zobaczysz w lewym gornym rogu. Efekt nie kumuluje sie z kolejnym grzancem.,Karácsonyi forralt bor. 30 percre megerősíti a karakteredet. Az aktív hatás és a hátralévő ideje a bal felső sarokban látható. Egy második forralt bor hatása nem adódik hozzá az elsőhöz.,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:3d0185dc8c39,The spirit of Christmas sealed in a snow globe,Zamkniety duch swiat w snieznej kuli,A karácsony szelleme egy hógömbbe zárva,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:e40b44d34c6e,%d day,%d dzien,%d nap,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:0e3dee7646e2,%d days,%d dni,%d nap,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:8776304c8164,%d h,%d godz.,%d óra,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:22cb980ab05c,%d min,%d min,%d perc,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:bf2593e85e46,Time left: %s,Pozostaly czas: %s,Hátralévő idő: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
 c:pbt:e8bd86936448,Lasts: %d min,Czas dzialania: %d min,Időtartam: %d perc,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
 c:pbt:e3f59d402540,Movement speed +%d,Szybkosc ruchu +%d,Mozgási sebesség +%d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
 c:pbt:48ee2f6c9dc1,Attack +%d%%,Atak +%d%%,Támadás +%d%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
 c:pbt:25664e0e3cb9,Experience +%d%%,Doswiadczenie +%d%%,Tapasztalat +%d%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:46692eca8a9e,Bambi,Bambi,Bambi,"client: our windows (companion, Auto Hunt, status lines)",check
 c:pbt:ec7cc1838f39,Level %d,Poziom %d,%d. szint,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
 c:pbt:b1c76ffc943d,Coordinates: %.2f %.2f %.2f | Texture memory: %d MB,Wspolrzedne: %.2f %.2f %.2f | Pamiec tekstur: %d MB,Koordináták: %.2f %.2f %.2f | Textúramemória: %d MB,"client: our windows (companion, Auto Hunt, status lines) | keep: %.2f %.2f %.2f %d",done
 c:pbt:8e1f3ea2f38b,Limit: %d FPS | Logic: %d Hz | Work: %.2f ms | Present: %.2f ms | Wait: %.2f ms,Limit: %d FPS | Logika: %d Hz | Praca: %.2f ms | Present: %.2f ms | Pauza: %.2f ms,Korlát: %d FPS | Logika: %d Hz | Munka: %.2f ms | Megjelenítés: %.2f ms | Várakozás: %.2f ms,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d %.2f %.2f %.2f",done
@@ -562,6 +588,30 @@ c:pbt:d2b8c352eb49,No pricing data,Brak danych do wyceny,Nincs áradat,"client: 
 c:pbt:dbd81b70bf69,"Sample: loaded offers (filters, limit 6000)","Probka: wczytane oferty (filtry, limit 6000)","Minta: betöltött ajánlatok (szűrők, korlát 6000)","client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:aa1c659ef96a,Wish list: type an exact name from the suggestions in the Name field.,Lista zyczen: wpisz w polu Nazwa dokladna nazwe z podpowiedzi.,Kívánságlista: írj be egy pontos nevet a javaslatok közül a Név mezőbe.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:09991353366e,Buy %s for %s?,Kupic %s za %s?,Megveszed ezt: %s ennyiért: %s?,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %s",done
+c:pbt:ec11068d7a38,Summon your pet with its seal,Przywołaj zwierzaka z pieczęci,Idézd meg a kisállatodat a pecsétjével,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:0056d527b161,Evolve,Ewoluuj,Evolúció,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:8329333edc54,Evolution materials,Materiały ewolucji,Evolúciós anyagok,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:04a212215ef9,Confirm,Zatwierdź,Megerősítés,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:70b24b4c2031,Evolution needs your pet at level %d.,Ewolucja wymaga %d. poziomu zwierzaka.,Az evolúcióhoz a kisállatodnak %d. szintűnek kell lennie.,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:ba8b44b7b69a,"Use food, an elixir or a skill book.","Użyj karmy, eliksiru lub księgi umiejętności.","Használj eledelt, elixírt vagy képességkönyvet.","client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:cfda4fc28bde,Skill level %d / 20,Poziom umiejętności %d / 20,Képességszint %d / 20,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:4d3c57dbebd5,%s +%d%s  (max. +%d%s),%s +%d%s  (maks. +%d%s),%s +%d%s  (max. +%d%s),"client: our windows (companion, Auto Hunt, status lines) | keep: %s %d %s %d %s",check
+c:pbt:ad37ba4af078,Exp. %d%%,Dośw. %d%%,EXP %d%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:5200bdfc01a1,HP,PŻ,HP,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:1cb0057036c4,Strong vs monsters,Silny na potwory,Erős szörnyek ellen,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:04b7b26c8ca2,Critical,Krytyk,Kritikus,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:1040f381950d,Level %d required,Wymagany poziom %d,Szükséges szint: %d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:c9e8e4a4f505,Extra slots unlock at your pet's level 115.,Dodatkowe pola odblokujesz na 115. poziomie zwierzaka.,A további helyek a kisállat 115. szintjén nyílnak meg.,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:6143e62d6abb,Unlock the next slot for a scroll and 5 books of each kind?,Odblokować kolejne miejsce za zwój i 5 ksiąg każdego typu?,Megnyitod a következő helyet egy tekercsért és fajtánként 5 könyvért?,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:8950169bc13a,Pet's name,Imię zwierzaka,A kisállat neve,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:da795709672e,Hatching a pet,Wykluwanie zwierzaka,Kisállat kikeltetése,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:4db2d9518fa3,Costs 100 000 Yang,Koszt 100 000 Yang,Ára: 100 000 Yang,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:9ba0ed10dbb2,Naming is free,Bezpłatne nadanie imienia,A névadás ingyenes,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:662f358ecc03,Hatch,Wykluj,Kikeltetés,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:efc007a393f6,Save,Zapisz,Mentés,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:932bd9eefef8,A name starts with a letter and has 2 to 16 characters.,Imię musi zaczynać się od litery i mieć od 2 do 16 znaków.,"A név betűvel kezdődik, és 2-16 karakterből áll.","client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:21275b202bd4,Evolution : %s,Ewolucja : %s,Evolúció : %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
+c:pbt:33d7a3be803e,Experience : %.2f%%,Doświadczenie : %.2f%%,Tapasztalat : %.2f%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %.2f",done
 c:pbt:2e5a6dec9ac1,The Dragon Stone Alchemy has been switched on.,Alchemia Smoczych Kamieni została włączona.,A sárkánykő-alkímia bekapcsolva.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:a6a715c268e4,The Dragon Stone Alchemy has been switched off in this world.,Alchemia Smoczych Kamieni została wyłączona na tym świecie.,A sárkánykő-alkímia ki van kapcsolva ebben a világban.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:1476e3bb5bb5,%d min ago,%d min temu,%d perce,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
@@ -637,6 +687,8 @@ c:pbt:a6fe095b1637,Could not save favorites. Check permissions on the client cac
 c:pbt:5b76cca6e1cb,Item included in sorting again.,Przedmiot ponownie podlega sortowaniu.,A tárgy ismét részt vesz a rendezésben.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:e35dc9e7d6d6,Item excluded from sorting.,Przedmiot wykluczony z sortowania.,A tárgy kimarad a rendezésből.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:18c9173fa511,Could not load the favorites star. Sorting protection still works.,Nie udało się wczytać gwiazdki ulubionych. Ochrona sortowania nadal działa.,A kedvencek csillagát nem sikerült betölteni. A rendezés elleni védelem továbbra is működik.,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:35898ea77503,Advent Calendar,Kalendarz Adwentowy,Adventi naptár,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:08a1ae060546,Christmas Magic,Magia Swiat,Karácsonyi varázslat,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:c2549723119a,Surprise,Niespodzianka,Meglepetés,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:35cf8b34bb55,Unwrap,Rozpakuj,Kicsomagolás,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:7d7c11d9f258,One gift per account,Jeden prezent na konto,Fiókonként egy ajándék,"client: our windows (companion, Auto Hunt, status lines)",done
@@ -647,55 +699,3 @@ c:pbt:b564001a58dc,Missed,Minelo,Lemaradt,"client: our windows (companion, Auto 
 c:pbt:24345a14377f,Today,Dzisiaj,Ma,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:65640c6577c9,December,Grudzien,December,"client: our windows (companion, Auto Hunt, status lines)",check
 c:pbt:2b292c497184,%d December,%d grudnia,December %d.,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
-c:pbt:908f227b0dd6,GM TEST - a separate test claim,TEST GM - osobny odbior testowy,GM TESZT - külön tesztátvétel,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:3fe2ff1262a6,Gifts arrive in your account's Item Shop storage.,Nagrody odbierzesz w magazynie Item-Shop konta.,Az ajándékok a fiókod tárgybolt-raktárába érkeznek.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:faf95485b7eb,You will see what it holds once opened.,Zawartosc poznasz po otwarciu.,"Kinyitás után látod, mi van benne.","client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:4ae461d4bc8a,Opening the chest...,Otwieranie skrzyni...,Láda kinyitása...,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:0ffec8cf0939,This account has its gift.,Prezent odebrano na koncie.,Ez a fiók megkapta az ajándékát.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:7a9e12726fb8,Amount: %d,Ilosc: %d,Mennyiség: %d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
-c:pbt:b0270b2c1f8c,The claim was not confirmed.,Nie potwierdzono odbioru.,Az átvételt nem erősítették meg.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:288edef357b4,Try again in a moment.,Sprobuj ponownie za chwile.,Próbáld újra egy pillanat múlva.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:3ca358cfce77,Starts on 1 December.,Start: 1 grudnia.,December 1-jén kezdődik.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:c6fd4c2dcddc,The calendar is over.,Kalendarz zakonczony.,A naptárnak vége.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:ede159f81022,The day to claim it has passed.,Termin odbioru minal.,Az átvétel napja elmúlt.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:423ddf5d0e68,Available from %d December.,Dostepny od %d grudnia.,December %d-tól elérhető.,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
-c:pbt:03486141d611,Requires the Orc Teeth,Wymagane Zeby Orka,Szükséges hozzá az orkfogak,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:6fa4783d976d,from the Biologist (task finished).,u Biologa (zadanie ukonczone).,a biológustól (feladat teljesítve).,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:c84005600b5f,The gift is not ready yet.,Prezent jeszcze niedostepny.,Az ajándék még nincs kész.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:a2d80aba065d,Today's chest is waiting!,Dzisiejsza skrzynia czeka!,A mai láda vár rád!,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:7f90ae94e1b2,Left: %dh %dm %ds,Pozostalo: %dh %dm %ds,Hátra: %d ó %d p %d mp,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d %d",done
-c:pbt:55a02da80660,One chest a day per account. The gift is a surprise.,Jedna skrzynia dziennie na konto. Nagroda jest niespodzianka.,Fiókonként naponta egy láda. Az ajándék meglepetés.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:8297bb17c6aa,Got it!,Zrozumiano!,Értem!,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:29939303c0ae,The offer has changed. Open the shop again.,Oferta zmienila sie. Otworz sklep ponownie.,Az ajánlat megváltozott. Nyisd meg újra a boltot.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:1f28a36329d8,The purchase failed. Open the shop again.,Zakup nie powiodl sie. Otworz sklep ponownie.,A vásárlás nem sikerült. Nyisd meg újra a boltot.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:9fa07507c3d1,Buy part of a stack,Kup czesc stosu,Halom egy részének megvétele,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:fe2c3f97aa0d,Quantity:,Ile sztuk:,Mennyiség:,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:ee8df12b6c3a,To pay for %d pcs.: %s,Do zaplaty za %d szt.: %s,Fizetendő %d db-ért: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %s",done
-c:pbt:af17da72a33f,In the stack: %d pcs.,Dostepne: %d szt.,A halomban: %d db,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
-c:pbt:7fcd8d44c6f2,Suggested,Sugerowana,Javasolt,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:5d398eef3ecc,Minimum,Minimalna,Minimum,"client: our windows (companion, Auto Hunt, status lines)",check
-c:pbt:a8df2fec28d8,Maximum,Maksymalna,Maximális,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:b887ba2a5f48,Median,Mediana,Medián,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:d1c69a859a96,Last,Ostatnia,Utolsó,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:09af574c7f20,Inactive,Nieaktywna,Inaktív,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:3f6ef31cfaf2,Prices,Ceny,Árak,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:b950d7402bcc,Reprice all items,Zmien ceny wszystkich,Minden tárgy átárazása,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:230e30fc83cd,"Choose a pricing mode above first (e.g. Median), then click ""Reprice all items"". No prices were changed.","Najpierw wybierz tryb ceny powyzej (np. Mediana), potem kliknij ""Zmien ceny wszystkich"". Nie zmieniono cen.","Előbb válassz fent árazási módot (pl. Medián), majd kattints a ""Minden tárgy átárazása"" gombra. Egy ár sem változott.","client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:3431a9ec66d6,The bots suggest: ,Sugestia botow: ,A botok javaslata: ,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:b2c2d6014043,The bots have no price for this item yet.,Boty nie maja jeszcze wyceny tego przedmiotu.,A botoknak még nincs áruk erre a tárgyra.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:9b4f5ba1cceb,Median of the bots' prices: %s (1 sample),Mediana cen botow: %s (1 probka),A botárak mediánja: %s (1 minta),"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
-c:pbt:4bc578791bc3,Median of the bots' prices: %s (samples: %d),Mediana cen botow: %s (probki: %d),A botárak mediánja: %s (minták: %d),"client: our windows (companion, Auto Hunt, status lines) | keep: %s %d",done
-c:pbt:c280bdbbdac8,Too few sales for a median.,Za malo sprzedazy do wyliczenia mediany.,Túl kevés eladás a mediánhoz.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:bfde4a5f4f11,No sales yet - this is the base price.,Brak historii transakcji - pokazana cena bazowa.,Még nincs eladás - ez az alapár.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:220cf7c6efa7,The market for such a stack: %s - %s,Rynek dla takiego stosu: %s - %s,A piac egy ilyen halomra: %s - %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %s",done
-c:pbt:ca0b88b87313,The market: no comparable offers.,Rynek: brak porownywalnych ofert.,A piac: nincs összehasonlítható ajánlat.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:324b5a543908,Last sale by the bots: %s,Ostatnia sprzedaz botow: %s,A botok utolsó eladása: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
-c:pbt:8b7e7133a00e,Last sale by the bots: no data.,Ostatnia sprzedaz botow: brak danych.,A botok utolsó eladása: nincs adat.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:f8e7920f8695,no limit,bez limitu,nincs korlát,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:78c2a68ee063,"Your client %s is older[ENTER]than the server requires (%s).[ENTER]To update, close the game and run[ENTER]Aktualizuj.bat in the client folder[ENTER](or your launcher, if you have it).","Twój klient %s jest starszy[ENTER]niż wymaga serwer (%s).[ENTER]Zaktualizuj go: zamknij grę i uruchom[ENTER]Aktualizuj.bat w folderze klienta[ENTER](albo launcher, jeśli go masz).","A(z) %s kliensed régebbi,[ENTER]mint amit a szerver megkövetel (%s).[ENTER]A frissítéshez zárd be a játékot, és futtasd[ENTER]a kliens mappájában az Aktualizuj.bat fájlt[ENTER](vagy az indítót, ha van).","client: our windows (companion, Auto Hunt, status lines) | keep: %s %s; [ENTER] = new line",done
-c:pbt:2a9cbcb43195,Boss on map,Boss na mapie,Főnök a térképen,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:566a380d9943,Click: hide the EXP percentage,Kliknij: ukryj procent EXP,Kattintás: EXP-százalék elrejtése,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:7d114188ff34,Click: show the EXP percentage,Kliknij: pokaż procent EXP,Kattintás: EXP-százalék megjelenítése,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:20e40e8f033c,FPS counter,Licznik FPS,FPS-számláló,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:ca6fcaed995c,Map name,Nazwa mapy,Térkép neve,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:2f57a118f41c,Hold Enter,Ulepsz. Enterem,Tartsd lenyomva az Entert,"client: our windows (companion, Auto Hunt, status lines)",done

@@ -165,6 +165,7 @@ c:locale_game:GM_PANEL_AI_CHAT_HELP,"The line over a bot's head (hunting, off to
 c:locale_game:GM_PANEL_AI_BOOKS,Skill books without the day's wait,,Fertigkeitsbücher ohne Tageswartezeit,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_BOOKS_HELP,"The game makes a character wait about a day between two reads of the same skill, so a bot needs a month to read a skill from M1 to G1, and the books pile up in its bag meanwhile. On: a bot reads a book the moment it has one - the game itself is the only brake. Off: the game's daily wait, unchanged.",,"Das Spiel lässt einen Charakter etwa einen Tag zwischen zwei Lesungen derselben Fertigkeit warten, daher braucht ein Bot einen Monat von M1 bis G1, und die Bücher stapeln sich solange im Inventar. An: Ein Bot liest ein Buch, sobald er eines hat - nur das Spiel selbst bremst. Aus: die normale tägliche Wartezeit.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_NIGHT,Night/snow after 22:00,,Nacht/Schnee nach 22:00,client: game texts (localeInfo),done
+c:locale_game:GM_PANEL_AI_NIGHT_HELP,"Between 22:00 and 05:59 of the server's clock the core raises the night flag - the same one a GM sets with /xmas_snow 1 - and lowers it in the morning. The client shows the night sky and, as the flag is the Christmas one, snow.",,"Zwischen 22:00 und 05:59 Serverzeit setzt der Kern die Nacht-Flagge - dieselbe, die ein GM mit /xmas_snow 1 setzt - und nimmt sie morgens zurück. Der Client zeigt den Nachthimmel und, da es die Weihnachtsflagge ist, Schnee.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_SCRAP,Scrap keepers,,Schrotthändler,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_SCRAP_HELP,"The share of stall keepers that put their weak upgrades (+0 to +3) on the counter for pennies instead of selling them to an NPC - scrap for burning at the blacksmith, as on hard servers. Off by default.",,"Anteil der Standbesitzer, die schwache Verbesserungen (+0 bis +3) für ein paar Yang auslegen, statt sie an einen NPC zu verkaufen - Schrott zum Verbrennen beim Schmied, wie auf harten Servern. Standardmäßig aus.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_REST,Resting in town,,Ausruhen in der Stadt,client: game texts (localeInfo),done
@@ -205,6 +206,8 @@ c:locale_game:GM_COMMAND_SKI_121,/ski 121 - Leadership,,/ski 121 - Führung,clie
 c:locale_game:GM_COMMAND_SKI_131,/ski 131 - Call Horse,,/ski 131 - Pferd rufen,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_124,/ski 124 - Mining,,/ski 124 - Bergbau,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_125,/ski 125 - Item Creation,,/ski 125 - Herstellung von Gegenständen,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_0,/xmas 0 - Day,,/xmas 0 - Tag,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_1,/xmas 1 - Night,,/xmas 1 - Nacht,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_INV,/inv - invisibility,,/inv - Unsichtbarkeit,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_DC,/dc - kicks someone from the server,,/dc - wirft jemanden vom Server,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_WARP,/warp - moves the GM to a player,,/warp - bringt den GM zu einem Spieler,client: game texts (localeInfo),done
@@ -216,6 +219,8 @@ c:locale_game:GM_COMMAND_GO_M,/go m - teleport to Hwang Temple,,/go m - Teleport
 c:locale_game:GM_COMMAND_GO_F,/go f - teleport to Doyyumhwan,,/go f - Teleport nach Doyyumhwaji,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TR,/go tr - teleport to Ghost Wood,,/go tr - Teleport zum Geisterwald,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TRENT2,/go trent2 - teleport to Red Forest,,/go trent2 - Teleport zum Roten Wald,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SNOW_0,/xmas_snow 0 - snow off,,/xmas_snow 0 - Schnee aus,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SNOW_1,/xmas_snow 1 - snow on,,/xmas_snow 1 - Schnee an,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAX_HP,/set max_hp - raises HP,,/set max_hp - erhöht die TP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAX_SP,/set max_sp - raises SP,,/set max_sp - erhöht die MP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_N,/n - a message at the top of the screen,,/n - Nachricht oben am Bildschirm,client: game texts (localeInfo),done
@@ -283,6 +288,16 @@ c:locale_game:GM_COMMAND_SET_SKILL,/set skill - adds the given number of skill p
 c:locale_game:GM_COMMAND_SETSKILLOTHER_59,/setskillother 59 - gives someone the given skill at P,,/setskillother 59 - gibt jemandem die angegebene Fertigkeit auf P,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_R,/r - restores all SP and HP,,/r - stellt alle TP und MP wieder her,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_A,/a - gives someone the given level,,/a - gibt jemandem die angegebene Stufe,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SONG_1,/xmas_song 1 - the Christmas song plays,,/xmas_song 1 - das Weihnachtslied spielt,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SONG_0,/xmas_song 0 - the song stops,,/xmas_song 0 - das Lied stoppt,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_BOOM_1,/xmas_boom 1 - Night,,/xmas_boom 1 - Nacht,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_BOOM_0,/xmas_boom 0 - Day,,/xmas_boom 0 - Tag,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_0,/xmas_tree 0 - Christmas OFF,,/xmas_tree 0 - Weihnachten AUS,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_1,/xmas_tree 1 - first Christmas stage.,,/xmas_tree 1 - erste Weihnachtsstufe.,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_2,/xmas_tree 2 - second Christmas stage.,,/xmas_tree 2 - zweite Weihnachtsstufe.,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_3,/xmas_tree 3 - third Christmas stage.,,/xmas_tree 3 - dritte Weihnachtsstufe.,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SANTA_1,/xmas_santa 1 - Santa Claus on,,/xmas_santa 1 - Weihnachtsmann an,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SANTA_0,/xmas_santa 0 - Santa Claus off,,/xmas_santa 0 - Weihnachtsmann aus,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_OPEN,/open - starts the OX event,,/open - startet das OX-Event,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_MSPD_0,/mspd 0 - 1000 - walking speed,,/mspd 0 - 1000 - Laufgeschwindigkeit,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAXHP,/set_maxhp - refills HP,,/set_maxhp - füllt die TP auf,client: game texts (localeInfo),done
@@ -684,18 +699,3 @@ c:locale_game:GMP_NOTICE_CHAT,In chat,,Im Chat,client: game texts (localeInfo),d
 c:locale_game:GMP_NOTICE_GM,As GM,,Als GM,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_BIG,Big,,Groß,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_MAP,This map only,,Nur diese Karte,client: game texts (localeInfo),done
-c:locale_game:GMP_ERR_NO_TEXT,Enter the notice text,,Gib den Text der Ankündigung ein,client: game texts (localeInfo),done
-c:locale_game:GMP_HDR_EVENTS,Events (empire bonus),,Events (Reichsbonus),client: game texts (localeInfo),done
-c:locale_game:GMP_EV_EXP,Exp %,,EXP %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_DROP,Drop %,,Drop %,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_YANG,Yang %,,Yang %,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_HOURS,Hours,,Stunden,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_ALL,All,,Alle,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_SHINSOO,Shinsoo,,Shinsoo,client: game texts (localeInfo),check
-c:locale_game:GMP_EMPIRE_CHUNJO,Chunjo,,Chunjo,client: game texts (localeInfo),check
-c:locale_game:GMP_EMPIRE_JINNO,Jinno,,Jinno,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_START,Start event,,Event starten,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOP,Stop events,,Events beenden,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_HINT,"Extra percent, e.g. 100 = double. Empty/0 = unchanged.",,"Zusätzliche Prozent, z. B. 100 = doppelt. Leer/0 = unverändert.",client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STARTED,Event started,,Event gestartet,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOPPED,Events stopped,,Events beendet,client: game texts (localeInfo),done

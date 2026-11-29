@@ -165,6 +165,7 @@ c:locale_game:GM_PANEL_AI_CHAT_HELP,"The line over a bot's head (hunting, off to
 c:locale_game:GM_PANEL_AI_BOOKS,Skill books without the day's wait,,كتب المهارات دون انتظار اليوم,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_BOOKS_HELP,"The game makes a character wait about a day between two reads of the same skill, so a bot needs a month to read a skill from M1 to G1, and the books pile up in its bag meanwhile. On: a bot reads a book the moment it has one - the game itself is the only brake. Off: the game's daily wait, unchanged.",,تجعل اللعبة الشخصية تنتظر نحو يوم بين قراءتين للمهارة نفسها، لذا يحتاج البوت إلى شهر ليرفع مهارة من M1 إلى G1، وتتراكم الكتب في حقيبته خلال ذلك. تشغيل: يقرأ البوت الكتاب فور حصوله عليه - والكابح الوحيد هو اللعبة نفسها. إيقاف: انتظار اللعبة اليومي دون تغيير.,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_NIGHT,Night/snow after 22:00,,الليل/الثلج بعد 22:00,client: game texts (localeInfo),done
+c:locale_game:GM_PANEL_AI_NIGHT_HELP,"Between 22:00 and 05:59 of the server's clock the core raises the night flag - the same one a GM sets with /xmas_snow 1 - and lowers it in the morning. The client shows the night sky and, as the flag is the Christmas one, snow.",,,client: game texts (localeInfo),new
 c:locale_game:GM_PANEL_AI_SCRAP,Scrap keepers,,بائعو الخردة,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_SCRAP_HELP,"The share of stall keepers that put their weak upgrades (+0 to +3) on the counter for pennies instead of selling them to an NPC - scrap for burning at the blacksmith, as on hard servers. Off by default.",,نسبة أصحاب البسطات الذين يعرضون عناصرهم ضعيفة التطوير (من +0 إلى +3) على الطاولة بثمن زهيد بدلاً من بيعها لشخصية غير قابلة للعب - مادة للحرق عند الحداد كما في الخوادم الصعبة. معطّل افتراضيًا.,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_REST,Resting in town,,الاستراحة في المدينة,client: game texts (localeInfo),done
@@ -205,6 +206,8 @@ c:locale_game:GM_COMMAND_SKI_121,/ski 121 - Leadership,,/ski 121 - القياد�
 c:locale_game:GM_COMMAND_SKI_131,/ski 131 - Call Horse,,/ski 131 - استدعاء الحصان,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_124,/ski 124 - Mining,,/ski 124 - التعدين,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_125,/ski 125 - Item Creation,,/ski 125 - صنع العناصر,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_0,/xmas 0 - Day,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_1,/xmas 1 - Night,,,client: game texts (localeInfo),new
 c:locale_game:GM_COMMAND_INV,/inv - invisibility,,/inv - الاختفاء,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_DC,/dc - kicks someone from the server,,/dc - يطرد شخصًا من الخادم,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_WARP,/warp - moves the GM to a player,,/warp - ينقل الـGM إلى لاعب,client: game texts (localeInfo),done
@@ -216,6 +219,8 @@ c:locale_game:GM_COMMAND_GO_M,/go m - teleport to Hwang Temple,,/go m - الان
 c:locale_game:GM_COMMAND_GO_F,/go f - teleport to Doyyumhwan,,/go f - الانتقال إلى دويومهوان,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TR,/go tr - teleport to Ghost Wood,,/go tr - الانتقال إلى غابة الأشباح,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TRENT2,/go trent2 - teleport to Red Forest,,/go trent2 - الانتقال إلى الغابة الحمراء,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SNOW_0,/xmas_snow 0 - snow off,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SNOW_1,/xmas_snow 1 - snow on,,,client: game texts (localeInfo),new
 c:locale_game:GM_COMMAND_SET_MAX_HP,/set max_hp - raises HP,,/set max_hp - يزيد HP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAX_SP,/set max_sp - raises SP,,/set max_sp - يزيد SP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_N,/n - a message at the top of the screen,,/n - رسالة أعلى الشاشة,client: game texts (localeInfo),done
@@ -283,6 +288,16 @@ c:locale_game:GM_COMMAND_SET_SKILL,/set skill - adds the given number of skill p
 c:locale_game:GM_COMMAND_SETSKILLOTHER_59,/setskillother 59 - gives someone the given skill at P,,/setskillother 59 - يمنح شخصًا المهارة المحددة بمستوى P,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_R,/r - restores all SP and HP,,/r - يستعيد كل SP وHP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_A,/a - gives someone the given level,,/a - يمنح شخصًا المستوى المحدد,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SONG_1,/xmas_song 1 - the Christmas song plays,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SONG_0,/xmas_song 0 - the song stops,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_BOOM_1,/xmas_boom 1 - Night,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_BOOM_0,/xmas_boom 0 - Day,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_0,/xmas_tree 0 - Christmas OFF,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_1,/xmas_tree 1 - first Christmas stage.,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_2,/xmas_tree 2 - second Christmas stage.,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_3,/xmas_tree 3 - third Christmas stage.,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SANTA_1,/xmas_santa 1 - Santa Claus on,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SANTA_0,/xmas_santa 0 - Santa Claus off,,,client: game texts (localeInfo),new
 c:locale_game:GM_COMMAND_OPEN,/open - starts the OX event,,/open - يبدأ حدث OX,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_MSPD_0,/mspd 0 - 1000 - walking speed,,/mspd 0 - 1000 - سرعة المشي,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAXHP,/set_maxhp - refills HP,,/set_maxhp - يملأ HP,client: game texts (localeInfo),done
@@ -684,18 +699,3 @@ c:locale_game:GMP_NOTICE_CHAT,In chat,,في الدردشة,client: game texts (l
 c:locale_game:GMP_NOTICE_GM,As GM,,بصفة GM,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_BIG,Big,,كبير,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_MAP,This map only,,هذه الخريطة فقط,client: game texts (localeInfo),done
-c:locale_game:GMP_ERR_NO_TEXT,Enter the notice text,,أدخل نص الإشعار,client: game texts (localeInfo),done
-c:locale_game:GMP_HDR_EVENTS,Events (empire bonus),,الأحداث (مكافأة المملكة),client: game texts (localeInfo),done
-c:locale_game:GMP_EV_EXP,Exp %,,EXP %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_DROP,Drop %,,الإسقاط %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_YANG,Yang %,,يانغ %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_HOURS,Hours,,ساعات,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_ALL,All,,الكل,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_SHINSOO,Shinsoo,,شينسو,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_CHUNJO,Chunjo,,تشونجو,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_JINNO,Jinno,,جينو,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_START,Start event,,بدء الحدث,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOP,Stop events,,إيقاف الأحداث,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_HINT,"Extra percent, e.g. 100 = double. Empty/0 = unchanged.",,نسبة إضافية، مثلاً 100 = الضعف. فارغ/0 = دون تغيير.,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STARTED,Event started,,بدأ الحدث,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOPPED,Events stopped,,أُوقفت الأحداث,client: game texts (localeInfo),done

@@ -165,6 +165,7 @@ c:locale_game:GM_PANEL_AI_CHAT_HELP,"The line over a bot's head (hunting, off to
 c:locale_game:GM_PANEL_AI_BOOKS,Skill books without the day's wait,,Færdighedsbøger uden den daglige ventetid,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_BOOKS_HELP,"The game makes a character wait about a day between two reads of the same skill, so a bot needs a month to read a skill from M1 to G1, and the books pile up in its bag meanwhile. On: a bot reads a book the moment it has one - the game itself is the only brake. Off: the game's daily wait, unchanged.",,"Spillet lader en karakter vente cirka en dag mellem to læsninger af den samme færdighed, så en bot skal bruge en måned på at føre en færdighed fra M1 til G1, og imens hober bøgerne sig op i tasken. Til: en bot læser en bog, så snart den har en - spillet selv er den eneste bremse. Fra: spillets daglige ventetid, uændret.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_NIGHT,Night/snow after 22:00,,Nat/sne efter 22:00,client: game texts (localeInfo),done
+c:locale_game:GM_PANEL_AI_NIGHT_HELP,"Between 22:00 and 05:59 of the server's clock the core raises the night flag - the same one a GM sets with /xmas_snow 1 - and lowers it in the morning. The client shows the night sky and, as the flag is the Christmas one, snow.",,"Mellem 22:00 og 05:59 efter serverens ur hejser coren natflaget - det samme, som en GM sætter med /xmas_snow 1 - og sænker det igen om morgenen. Klienten viser nattehimlen og, da flaget er julens, sne.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_SCRAP,Scrap keepers,,Skrotsælgere,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_SCRAP_HELP,"The share of stall keepers that put their weak upgrades (+0 to +3) on the counter for pennies instead of selling them to an NPC - scrap for burning at the blacksmith, as on hard servers. Off by default.",,"Andelen af bodholdere, der lægger deres svage opgraderinger (+0 til +3) på disken for småpenge i stedet for at sælge dem til en NPC - skrot til at brænde hos smeden, som på hårde servere. Fra som standard.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_REST,Resting in town,,Hvile i byen,client: game texts (localeInfo),done
@@ -205,6 +206,8 @@ c:locale_game:GM_COMMAND_SKI_121,/ski 121 - Leadership,,/ski 121 - Lederskab,cli
 c:locale_game:GM_COMMAND_SKI_131,/ski 131 - Call Horse,,/ski 131 - Kald hest,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_124,/ski 124 - Mining,,/ski 124 - Minedrift,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_125,/ski 125 - Item Creation,,/ski 125 - Fremstilling af genstande,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_0,/xmas 0 - Day,,/xmas 0 - Dag,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_1,/xmas 1 - Night,,/xmas 1 - Nat,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_INV,/inv - invisibility,,/inv - usynlighed,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_DC,/dc - kicks someone from the server,,/dc - smider nogen af serveren,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_WARP,/warp - moves the GM to a player,,/warp - flytter GM'en hen til en spiller,client: game texts (localeInfo),done
@@ -216,6 +219,8 @@ c:locale_game:GM_COMMAND_GO_M,/go m - teleport to Hwang Temple,,/go m - teleport
 c:locale_game:GM_COMMAND_GO_F,/go f - teleport to Doyyumhwan,,/go f - teleport til Doyyumhwan,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TR,/go tr - teleport to Ghost Wood,,/go tr - teleport til Spøgelsesskoven,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TRENT2,/go trent2 - teleport to Red Forest,,/go trent2 - teleport til Rødskoven,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SNOW_0,/xmas_snow 0 - snow off,,/xmas_snow 0 - sne fra,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SNOW_1,/xmas_snow 1 - snow on,,/xmas_snow 1 - sne til,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAX_HP,/set max_hp - raises HP,,/set max_hp - øger HP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAX_SP,/set max_sp - raises SP,,/set max_sp - øger SP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_N,/n - a message at the top of the screen,,/n - en besked øverst på skærmen,client: game texts (localeInfo),done
@@ -283,6 +288,16 @@ c:locale_game:GM_COMMAND_SET_SKILL,/set skill - adds the given number of skill p
 c:locale_game:GM_COMMAND_SETSKILLOTHER_59,/setskillother 59 - gives someone the given skill at P,,/setskillother 59 - giver nogen den angivne færdighed på P,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_R,/r - restores all SP and HP,,/r - genopretter al SP og HP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_A,/a - gives someone the given level,,/a - giver nogen det angivne niveau,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SONG_1,/xmas_song 1 - the Christmas song plays,,/xmas_song 1 - julesangen spiller,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SONG_0,/xmas_song 0 - the song stops,,/xmas_song 0 - sangen stopper,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_BOOM_1,/xmas_boom 1 - Night,,/xmas_boom 1 - Nat,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_BOOM_0,/xmas_boom 0 - Day,,/xmas_boom 0 - Dag,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_0,/xmas_tree 0 - Christmas OFF,,/xmas_tree 0 - Jul FRA,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_1,/xmas_tree 1 - first Christmas stage.,,/xmas_tree 1 - første juletrin.,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_2,/xmas_tree 2 - second Christmas stage.,,/xmas_tree 2 - andet juletrin.,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_3,/xmas_tree 3 - third Christmas stage.,,/xmas_tree 3 - tredje juletrin.,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SANTA_1,/xmas_santa 1 - Santa Claus on,,/xmas_santa 1 - Julemanden til,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SANTA_0,/xmas_santa 0 - Santa Claus off,,/xmas_santa 0 - Julemanden fra,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_OPEN,/open - starts the OX event,,/open - starter OX-eventet,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_MSPD_0,/mspd 0 - 1000 - walking speed,,/mspd 0 - 1000 - ganghastighed,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAXHP,/set_maxhp - refills HP,,/set_maxhp - fylder HP op,client: game texts (localeInfo),done
@@ -684,18 +699,3 @@ c:locale_game:GMP_NOTICE_CHAT,In chat,,I chatten,client: game texts (localeInfo)
 c:locale_game:GMP_NOTICE_GM,As GM,,Som GM,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_BIG,Big,,Stor,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_MAP,This map only,,Kun dette kort,client: game texts (localeInfo),done
-c:locale_game:GMP_ERR_NO_TEXT,Enter the notice text,,Indtast meddelelsens tekst,client: game texts (localeInfo),done
-c:locale_game:GMP_HDR_EVENTS,Events (empire bonus),,Events (rigsbonus),client: game texts (localeInfo),done
-c:locale_game:GMP_EV_EXP,Exp %,,EXP %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_DROP,Drop %,,Drop %,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_YANG,Yang %,,Yang %,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_HOURS,Hours,,Timer,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_ALL,All,,Alle,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_SHINSOO,Shinsoo,,Shinsoo,client: game texts (localeInfo),check
-c:locale_game:GMP_EMPIRE_CHUNJO,Chunjo,,Chunjo,client: game texts (localeInfo),check
-c:locale_game:GMP_EMPIRE_JINNO,Jinno,,Jinno,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_START,Start event,,Start event,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_STOP,Stop events,,Stop events,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_HINT,"Extra percent, e.g. 100 = double. Empty/0 = unchanged.",,"Ekstra procent, f.eks. 100 = dobbelt. Tom/0 = uændret.",client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STARTED,Event started,,Event startet,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOPPED,Events stopped,,Events stoppet,client: game texts (localeInfo),done

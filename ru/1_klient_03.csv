@@ -165,6 +165,7 @@ c:locale_game:GM_PANEL_AI_CHAT_HELP,"The line over a bot's head (hunting, off to
 c:locale_game:GM_PANEL_AI_BOOKS,Skill books without the day's wait,,Книги умений без суточного ожидания,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_BOOKS_HELP,"The game makes a character wait about a day between two reads of the same skill, so a bot needs a month to read a skill from M1 to G1, and the books pile up in its bag meanwhile. On: a bot reads a book the moment it has one - the game itself is the only brake. Off: the game's daily wait, unchanged.",,"Игра заставляет персонажа ждать около суток между двумя прочтениями одного умения, поэтому боту нужен месяц, чтобы поднять умение с M1 до G1, а книги тем временем копятся в сумке. Вкл.: бот читает книгу, как только она у него появляется, - тормозит только сама игра. Выкл.: обычное суточное ожидание игры.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_NIGHT,Night/snow after 22:00,,Ночь/снег после 22:00,client: game texts (localeInfo),done
+c:locale_game:GM_PANEL_AI_NIGHT_HELP,"Between 22:00 and 05:59 of the server's clock the core raises the night flag - the same one a GM sets with /xmas_snow 1 - and lowers it in the morning. The client shows the night sky and, as the flag is the Christmas one, snow.",,,client: game texts (localeInfo),new
 c:locale_game:GM_PANEL_AI_SCRAP,Scrap keepers,,Торговцы хламом,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_SCRAP_HELP,"The share of stall keepers that put their weak upgrades (+0 to +3) on the counter for pennies instead of selling them to an NPC - scrap for burning at the blacksmith, as on hard servers. Off by default.",,"Доля торговцев, которые выставляют свои слабые улучшения (от +0 до +3) на прилавок за гроши, вместо того чтобы продать их NPC, - материал для сжигания у кузнеца, как на сложных серверах. По умолчанию выключено.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_REST,Resting in town,,Отдых в городе,client: game texts (localeInfo),done
@@ -205,6 +206,8 @@ c:locale_game:GM_COMMAND_SKI_121,/ski 121 - Leadership,,/ski 121 - Лидерс�
 c:locale_game:GM_COMMAND_SKI_131,/ski 131 - Call Horse,,/ski 131 - Призыв лошади,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_124,/ski 124 - Mining,,/ski 124 - Добыча руды,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_125,/ski 125 - Item Creation,,/ski 125 - Создание предметов,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_0,/xmas 0 - Day,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_1,/xmas 1 - Night,,,client: game texts (localeInfo),new
 c:locale_game:GM_COMMAND_INV,/inv - invisibility,,/inv - невидимость,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_DC,/dc - kicks someone from the server,,/dc - выкидывает игрока с сервера,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_WARP,/warp - moves the GM to a player,,/warp - перемещает GM к игроку,client: game texts (localeInfo),done
@@ -216,6 +219,8 @@ c:locale_game:GM_COMMAND_GO_M,/go m - teleport to Hwang Temple,,/go m - теле
 c:locale_game:GM_COMMAND_GO_F,/go f - teleport to Doyyumhwan,,/go f - телепорт в Доюмхван,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TR,/go tr - teleport to Ghost Wood,,/go tr - телепорт в Призрачный лес,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TRENT2,/go trent2 - teleport to Red Forest,,/go trent2 - телепорт в Красный лес,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SNOW_0,/xmas_snow 0 - snow off,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SNOW_1,/xmas_snow 1 - snow on,,,client: game texts (localeInfo),new
 c:locale_game:GM_COMMAND_SET_MAX_HP,/set max_hp - raises HP,,/set max_hp - повышает HP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAX_SP,/set max_sp - raises SP,,/set max_sp - повышает SP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_N,/n - a message at the top of the screen,,/n - сообщение вверху экрана,client: game texts (localeInfo),done
@@ -283,6 +288,16 @@ c:locale_game:GM_COMMAND_SET_SKILL,/set skill - adds the given number of skill p
 c:locale_game:GM_COMMAND_SETSKILLOTHER_59,/setskillother 59 - gives someone the given skill at P,,/setskillother 59 - даёт игроку указанное умение на P,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_R,/r - restores all SP and HP,,/r - полностью восстанавливает SP и HP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_A,/a - gives someone the given level,,/a - даёт игроку указанный уровень,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SONG_1,/xmas_song 1 - the Christmas song plays,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SONG_0,/xmas_song 0 - the song stops,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_BOOM_1,/xmas_boom 1 - Night,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_BOOM_0,/xmas_boom 0 - Day,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_0,/xmas_tree 0 - Christmas OFF,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_1,/xmas_tree 1 - first Christmas stage.,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_2,/xmas_tree 2 - second Christmas stage.,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_3,/xmas_tree 3 - third Christmas stage.,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SANTA_1,/xmas_santa 1 - Santa Claus on,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SANTA_0,/xmas_santa 0 - Santa Claus off,,,client: game texts (localeInfo),new
 c:locale_game:GM_COMMAND_OPEN,/open - starts the OX event,,/open - запускает событие OX,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_MSPD_0,/mspd 0 - 1000 - walking speed,,/mspd 0 - 1000 - скорость ходьбы,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAXHP,/set_maxhp - refills HP,,/set_maxhp - восполняет HP,client: game texts (localeInfo),done
@@ -684,18 +699,3 @@ c:locale_game:GMP_NOTICE_CHAT,In chat,,В чат,client: game texts (localeInfo)
 c:locale_game:GMP_NOTICE_GM,As GM,,От имени GM,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_BIG,Big,,Крупно,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_MAP,This map only,,Только эта карта,client: game texts (localeInfo),done
-c:locale_game:GMP_ERR_NO_TEXT,Enter the notice text,,Введи текст объявления,client: game texts (localeInfo),done
-c:locale_game:GMP_HDR_EVENTS,Events (empire bonus),,События (бонус королевства),client: game texts (localeInfo),done
-c:locale_game:GMP_EV_EXP,Exp %,,EXP %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_DROP,Drop %,,Дроп %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_YANG,Yang %,,Янг %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_HOURS,Hours,,Часы,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_ALL,All,,Все,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_SHINSOO,Shinsoo,,Шинсу,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_CHUNJO,Chunjo,,Чонджо,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_JINNO,Jinno,,Джинно,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_START,Start event,,Запустить событие,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOP,Stop events,,Остановить события,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_HINT,"Extra percent, e.g. 100 = double. Empty/0 = unchanged.",,"Дополнительный процент, например 100 = вдвое. Пусто/0 = без изменений.",client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STARTED,Event started,,Событие запущено,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOPPED,Events stopped,,События остановлены,client: game texts (localeInfo),done

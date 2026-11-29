@@ -1,4 +1,19 @@
 id,english,polski,translation,notes,status
+c:locale_game:GMP_ERR_NO_TEXT,Enter the notice text,,Introduce el texto del anuncio,client: game texts (localeInfo),done
+c:locale_game:GMP_HDR_EVENTS,Events (empire bonus),,Eventos (Bonificación de imperio),client: game texts (localeInfo),done
+c:locale_game:GMP_EV_EXP,Exp %,,Exp %,client: game texts (localeInfo),check
+c:locale_game:GMP_EV_DROP,Drop %,,Drop %,client: game texts (localeInfo),check
+c:locale_game:GMP_EV_YANG,Yang %,,Yang %,client: game texts (localeInfo),check
+c:locale_game:GMP_EV_HOURS,Hours,,Horas,client: game texts (localeInfo),done
+c:locale_game:GMP_EMPIRE_ALL,All,,Todo,client: game texts (localeInfo),done
+c:locale_game:GMP_EMPIRE_SHINSOO,Shinsoo,,Shinsoo,client: game texts (localeInfo),check
+c:locale_game:GMP_EMPIRE_CHUNJO,Chunjo,,Chunjo,client: game texts (localeInfo),check
+c:locale_game:GMP_EMPIRE_JINNO,Jinno,,Jinno,client: game texts (localeInfo),check
+c:locale_game:GMP_EV_START,Start event,,Iniciar evento,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_STOP,Stop events,,Detener eventos,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_HINT,"Extra percent, e.g. 100 = double. Empty/0 = unchanged.",,"Porcentaje extra, ej. 100 = doble. Vacío/0 = sin cambios.",client: game texts (localeInfo),done
+c:locale_game:GMP_EV_STARTED,Event started,,Evento iniciado,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_STOPPED,Events stopped,,Eventos detenidos.,client: game texts (localeInfo),done
 c:locale_game:GMP_ERR_EVENT_EMPTY,"Enter an Exp, Drop or Yang percent",,"Introduce un porcentaje de Exp, Drop o Yang",client: game texts (localeInfo),done
 c:locale_game:GMP_HDR_WORLD,World,,Mundo,client: game texts (localeInfo),done
 c:locale_game:GMP_NIGHT,Night,,Noche,client: game texts (localeInfo),done
@@ -684,18 +699,3 @@ c:locale_interface:CONFIG_MUTLISAMPLING_LEVEL3,8x,8x,8x,client: window texts (ui
 c:locale_interface:LANGUAGE_OPTION_DEFAULT,Polski,Polski,Polski,client: window texts (uiScriptLocale),check
 c:locale_interface:LANGUAGE_OPTION_ENGLISH,English,English,English,client: window texts (uiScriptLocale),check
 c:locale_interface:CREDENTIALS_SAVE,Save,Zapisz,Guardar,client: window texts (uiScriptLocale),done
-c:locale_interface:CREDENTIALS_LOAD,Connect,Połącz,Conectar,client: window texts (uiScriptLocale),done
-c:locale_interface:CREDENTIALS_DELETE,Delete,Usuń,Eliminar,client: window texts (uiScriptLocale),done
-c:locale_interface:BUTTON_HOMEPAGE,Website,Strona WWW,Sitio web,client: window texts (uiScriptLocale),done
-c:locale_interface:CLASS_INFO_TITLE,Available Classes,Dostępne profesje,Clases disponibles,client: window texts (uiScriptLocale),done
-c:locale_interface:CLASS_INFO_TOOLTIP,(Hover over an icon),(Najedź myszką na ikonę),(Pasa el cursor sobre un ícono),client: window texts (uiScriptLocale),done
-c:locale_interface:PLAYER_STATS_TITLE,Statistics,Statystyki,Estadísticas,client: window texts (uiScriptLocale),done
-c:locale_interface:PLAYER_STATS_GENERAL,General,Ogólne,General,client: window texts (uiScriptLocale),check
-c:locale_interface:PLAYER_STATS_CURRENT_SESSION,Current session,Obecna sesja,Sesión Actual,client: window texts (uiScriptLocale),done
-c:locale_interface:PLAYER_STATS_RESET_SESSION,Reset,Wyzeruj,Restablecer,client: window texts (uiScriptLocale),done
-c:locale_interface:GAMEMASTER_WHIPSER_TITLE,You are talking to a |cffffb514Game Master|r.,Rozmawiasz z |cffffb514Mistrzem Gry|r.,Estás hablando con un |cffffb514Game Master|r.,client: window texts (uiScriptLocale) | keep: |c...|r colour codes,done
-c:locale_interface:GAMEMASTER_WHIPSER_TIP1,- Ask your question directly.,"- Zadawaj pytania od razu, bez wstępów.",Haz tu pregunta directamente.,client: window texts (uiScriptLocale),done
-c:locale_interface:GAMEMASTER_WHIPSER_TIP2,- Keep your message brief and clear.,- Pisz krótko i konkretnie.,Mantén tu mensaje breve y claro.,client: window texts (uiScriptLocale),done
-c:locale_interface:GAMEMASTER_WHIPSER_TIP3,- Please wait patiently for a reply.,- Czekaj cierpliwie na odpowiedź.,"Por favor, espera pacientemente una respuesta.",client: window texts (uiScriptLocale),done
-c:locale_interface:MAINTENANCE_DIALOG_TITLE,Maintenance,Prace konserwacyjne,Mantenimiento,client: window texts (uiScriptLocale),done
-c:locale_interface:MAINTENANCE_DIALOG_INFO1,A service interruption has been scheduled.,Zaplanowana została przerwa w dostępie do usług.,Se ha programado una interrupción del servicio.,client: window texts (uiScriptLocale),done
