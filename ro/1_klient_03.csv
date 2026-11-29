@@ -165,6 +165,7 @@ c:locale_game:GM_PANEL_AI_CHAT_HELP,"The line over a bot's head (hunting, off to
 c:locale_game:GM_PANEL_AI_BOOKS,Skill books without the day's wait,,Carti de abilitate fara asteptarea zilnica,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_BOOKS_HELP,"The game makes a character wait about a day between two reads of the same skill, so a bot needs a month to read a skill from M1 to G1, and the books pile up in its bag meanwhile. On: a bot reads a book the moment it has one - the game itself is the only brake. Off: the game's daily wait, unchanged.",,"Jocul face un personaj sa astepte aproximativ o zi intre doua citiri ale aceleiasi abilitati, asa ca un bot are nevoie de o luna ca sa duca o abilitate de la M1 la G1, iar cartile se aduna intre timp in rucsac. Pornit: botul citeste o carte imediat ce o are - singura frana este jocul insusi. Oprit: asteptarea zilnica a jocului, neschimbata.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_NIGHT,Night/snow after 22:00,,Noapte/zapada dupa 22:00,client: game texts (localeInfo),done
+c:locale_game:GM_PANEL_AI_NIGHT_HELP,"Between 22:00 and 05:59 of the server's clock the core raises the night flag - the same one a GM sets with /xmas_snow 1 - and lowers it in the morning. The client shows the night sky and, as the flag is the Christmas one, snow.",,"Intre 22:00 si 05:59 dupa ceasul serverului, nucleul ridica steagul de noapte - acelasi pe care un GM il seteaza cu /xmas_snow 1 - si il coboara dimineata. Clientul arata cerul de noapte si, fiindca steagul este cel de Craciun, zapada.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_SCRAP,Scrap keepers,,Colectori de fier vechi,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_SCRAP_HELP,"The share of stall keepers that put their weak upgrades (+0 to +3) on the counter for pennies instead of selling them to an NPC - scrap for burning at the blacksmith, as on hard servers. Off by default.",,"Proportia de negustori care isi pun imbunatatirile slabe (+0 pana la +3) pe taraba pentru cativa banuti in loc sa le vanda unui NPC - material de ars la fierar, ca pe serverele grele. Oprit implicit.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_REST,Resting in town,,Odihna in oras,client: game texts (localeInfo),done
@@ -205,6 +206,8 @@ c:locale_game:GM_COMMAND_SKI_121,/ski 121 - Leadership,,/ski 121 - Conducere,cli
 c:locale_game:GM_COMMAND_SKI_131,/ski 131 - Call Horse,,/ski 131 - Cheama calul,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_124,/ski 124 - Mining,,/ski 124 - Minerit,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_125,/ski 125 - Item Creation,,/ski 125 - Crearea obiectelor,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_0,/xmas 0 - Day,,/xmas 0 - Zi,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_1,/xmas 1 - Night,,/xmas 1 - Noapte,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_INV,/inv - invisibility,,/inv - invizibilitate,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_DC,/dc - kicks someone from the server,,/dc - da pe cineva afara de pe server,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_WARP,/warp - moves the GM to a player,,/warp - muta GM-ul la un jucator,client: game texts (localeInfo),done
@@ -216,6 +219,8 @@ c:locale_game:GM_COMMAND_GO_M,/go m - teleport to Hwang Temple,,/go m - teleport
 c:locale_game:GM_COMMAND_GO_F,/go f - teleport to Doyyumhwan,,/go f - teleport la Doyyumhwan,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TR,/go tr - teleport to Ghost Wood,,/go tr - teleport in Padurea Fantomelor,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TRENT2,/go trent2 - teleport to Red Forest,,/go trent2 - teleport in Padurea Rosie,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SNOW_0,/xmas_snow 0 - snow off,,/xmas_snow 0 - zapada oprita,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SNOW_1,/xmas_snow 1 - snow on,,/xmas_snow 1 - zapada pornita,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAX_HP,/set max_hp - raises HP,,/set max_hp - mareste PV,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAX_SP,/set max_sp - raises SP,,/set max_sp - mareste PM,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_N,/n - a message at the top of the screen,,/n - un mesaj in partea de sus a ecranului,client: game texts (localeInfo),done
@@ -283,6 +288,16 @@ c:locale_game:GM_COMMAND_SET_SKILL,/set skill - adds the given number of skill p
 c:locale_game:GM_COMMAND_SETSKILLOTHER_59,/setskillother 59 - gives someone the given skill at P,,/setskillother 59 - da cuiva abilitatea data la P,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_R,/r - restores all SP and HP,,/r - reface toate PM si PV,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_A,/a - gives someone the given level,,/a - da cuiva nivelul dat,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SONG_1,/xmas_song 1 - the Christmas song plays,,/xmas_song 1 - porneste cantecul de Craciun,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SONG_0,/xmas_song 0 - the song stops,,/xmas_song 0 - opreste cantecul,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_BOOM_1,/xmas_boom 1 - Night,,/xmas_boom 1 - Noapte,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_BOOM_0,/xmas_boom 0 - Day,,/xmas_boom 0 - Zi,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_0,/xmas_tree 0 - Christmas OFF,,/xmas_tree 0 - Craciun OPRIT,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_1,/xmas_tree 1 - first Christmas stage.,,/xmas_tree 1 - prima etapa de Craciun.,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_2,/xmas_tree 2 - second Christmas stage.,,/xmas_tree 2 - a doua etapa de Craciun.,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_TREE_3,/xmas_tree 3 - third Christmas stage.,,/xmas_tree 3 - a treia etapa de Craciun.,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SANTA_1,/xmas_santa 1 - Santa Claus on,,/xmas_santa 1 - Mos Craciun pornit,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SANTA_0,/xmas_santa 0 - Santa Claus off,,/xmas_santa 0 - Mos Craciun oprit,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_OPEN,/open - starts the OX event,,/open - porneste evenimentul OX,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_MSPD_0,/mspd 0 - 1000 - walking speed,,/mspd 0 - 1000 - viteza de mers,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAXHP,/set_maxhp - refills HP,,/set_maxhp - umple PV,client: game texts (localeInfo),done
@@ -684,18 +699,3 @@ c:locale_game:GMP_NOTICE_CHAT,In chat,,In chat,client: game texts (localeInfo),c
 c:locale_game:GMP_NOTICE_GM,As GM,,Ca GM,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_BIG,Big,,Mare,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_MAP,This map only,,Doar aceasta harta,client: game texts (localeInfo),done
-c:locale_game:GMP_ERR_NO_TEXT,Enter the notice text,,Introduceti textul anuntului,client: game texts (localeInfo),done
-c:locale_game:GMP_HDR_EVENTS,Events (empire bonus),,Evenimente (bonus regat),client: game texts (localeInfo),done
-c:locale_game:GMP_EV_EXP,Exp %,,Exp %,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_DROP,Drop %,,Drop %,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_YANG,Yang %,,Yang %,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_HOURS,Hours,,Ore,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_ALL,All,,Toate,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_SHINSOO,Shinsoo,,Shinsoo,client: game texts (localeInfo),check
-c:locale_game:GMP_EMPIRE_CHUNJO,Chunjo,,Chunjo,client: game texts (localeInfo),check
-c:locale_game:GMP_EMPIRE_JINNO,Jinno,,Jinno,client: game texts (localeInfo),check
-c:locale_game:GMP_EV_START,Start event,,Porneste evenimentul,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOP,Stop events,,Opreste evenimentele,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_HINT,"Extra percent, e.g. 100 = double. Empty/0 = unchanged.",,"Procent suplimentar, de ex. 100 = dublu. Gol/0 = neschimbat.",client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STARTED,Event started,,Eveniment pornit,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOPPED,Events stopped,,Evenimente oprite,client: game texts (localeInfo),done

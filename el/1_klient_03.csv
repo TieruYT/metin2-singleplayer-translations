@@ -165,6 +165,7 @@ c:locale_game:GM_PANEL_AI_CHAT_HELP,"The line over a bot's head (hunting, off to
 c:locale_game:GM_PANEL_AI_BOOKS,Skill books without the day's wait,,Βιβλία ικανοτήτων χωρίς την ημερήσια αναμονή,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_BOOKS_HELP,"The game makes a character wait about a day between two reads of the same skill, so a bot needs a month to read a skill from M1 to G1, and the books pile up in its bag meanwhile. On: a bot reads a book the moment it has one - the game itself is the only brake. Off: the game's daily wait, unchanged.",,"Το παιχνίδι βάζει έναν χαρακτήρα να περιμένει περίπου μία μέρα ανάμεσα σε δύο αναγνώσεις της ίδιας ικανότητας, οπότε ένα bot χρειάζεται έναν μήνα για να πάει μια ικανότητα από M1 σε G1, και στο μεταξύ τα βιβλία στοιβάζονται στην τσάντα του. Ενεργό: το bot διαβάζει ένα βιβλίο μόλις το αποκτήσει - το μόνο φρένο είναι το ίδιο το παιχνίδι. Ανενεργό: η ημερήσια αναμονή του παιχνιδιού, αμετάβλητη.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_NIGHT,Night/snow after 22:00,,Νύχτα/χιόνι μετά τις 22:00,client: game texts (localeInfo),done
+c:locale_game:GM_PANEL_AI_NIGHT_HELP,"Between 22:00 and 05:59 of the server's clock the core raises the night flag - the same one a GM sets with /xmas_snow 1 - and lowers it in the morning. The client shows the night sky and, as the flag is the Christmas one, snow.",,,client: game texts (localeInfo),new
 c:locale_game:GM_PANEL_AI_SCRAP,Scrap keepers,,Πωλητές σκραπ,client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_SCRAP_HELP,"The share of stall keepers that put their weak upgrades (+0 to +3) on the counter for pennies instead of selling them to an NPC - scrap for burning at the blacksmith, as on hard servers. Off by default.",,"Το ποσοστό των πωλητών πάγκου που βάζουν τις αδύναμες αναβαθμίσεις τους (+0 έως +3) στον πάγκο για ψίχουλα αντί να τις πουλήσουν σε NPC - υλικό για κάψιμο στον σιδερά, όπως στους δύσκολους διακομιστές. Απενεργοποιημένο από προεπιλογή.",client: game texts (localeInfo),done
 c:locale_game:GM_PANEL_AI_REST,Resting in town,,Ξεκούραση στην πόλη,client: game texts (localeInfo),done
@@ -205,6 +206,8 @@ c:locale_game:GM_COMMAND_SKI_121,/ski 121 - Leadership,,/ski 121 - Ηγεσία,
 c:locale_game:GM_COMMAND_SKI_131,/ski 131 - Call Horse,,/ski 131 - Κάλεσμα αλόγου,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_124,/ski 124 - Mining,,/ski 124 - Εξόρυξη,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SKI_125,/ski 125 - Item Creation,,/ski 125 - Κατασκευή αντικειμένων,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_0,/xmas 0 - Day,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_1,/xmas 1 - Night,,,client: game texts (localeInfo),new
 c:locale_game:GM_COMMAND_INV,/inv - invisibility,,/inv - αορατότητα,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_DC,/dc - kicks someone from the server,,/dc - αποβάλλει κάποιον από τον διακομιστή,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_WARP,/warp - moves the GM to a player,,/warp - μεταφέρει τον GM σε έναν παίκτη,client: game texts (localeInfo),done
@@ -216,6 +219,8 @@ c:locale_game:GM_COMMAND_GO_M,/go m - teleport to Hwang Temple,,/go m - τηλε
 c:locale_game:GM_COMMAND_GO_F,/go f - teleport to Doyyumhwan,,/go f - τηλεμεταφορά στο Ντογιουμχουάν,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TR,/go tr - teleport to Ghost Wood,,/go tr - τηλεμεταφορά στο Δάσος των Φαντασμάτων,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_GO_TRENT2,/go trent2 - teleport to Red Forest,,/go trent2 - τηλεμεταφορά στο Κόκκινο Δάσος,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SNOW_0,/xmas_snow 0 - snow off,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SNOW_1,/xmas_snow 1 - snow on,,,client: game texts (localeInfo),new
 c:locale_game:GM_COMMAND_SET_MAX_HP,/set max_hp - raises HP,,/set max_hp - αυξάνει τα HP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAX_SP,/set max_sp - raises SP,,/set max_sp - αυξάνει τα SP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_N,/n - a message at the top of the screen,,/n - μήνυμα στο πάνω μέρος της οθόνης,client: game texts (localeInfo),done
@@ -283,6 +288,16 @@ c:locale_game:GM_COMMAND_SET_SKILL,/set skill - adds the given number of skill p
 c:locale_game:GM_COMMAND_SETSKILLOTHER_59,/setskillother 59 - gives someone the given skill at P,,/setskillother 59 - δίνει σε κάποιον την ορισμένη ικανότητα σε P,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_R,/r - restores all SP and HP,,/r - αποκαθιστά όλα τα SP και HP,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_A,/a - gives someone the given level,,/a - δίνει σε κάποιον το ορισμένο επίπεδο,client: game texts (localeInfo),done
+c:locale_game:GM_COMMAND_XMAS_SONG_1,/xmas_song 1 - the Christmas song plays,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SONG_0,/xmas_song 0 - the song stops,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_BOOM_1,/xmas_boom 1 - Night,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_BOOM_0,/xmas_boom 0 - Day,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_0,/xmas_tree 0 - Christmas OFF,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_1,/xmas_tree 1 - first Christmas stage.,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_2,/xmas_tree 2 - second Christmas stage.,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_TREE_3,/xmas_tree 3 - third Christmas stage.,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SANTA_1,/xmas_santa 1 - Santa Claus on,,,client: game texts (localeInfo),new
+c:locale_game:GM_COMMAND_XMAS_SANTA_0,/xmas_santa 0 - Santa Claus off,,,client: game texts (localeInfo),new
 c:locale_game:GM_COMMAND_OPEN,/open - starts the OX event,,/open - ξεκινά την εκδήλωση OX,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_MSPD_0,/mspd 0 - 1000 - walking speed,,/mspd 0 - 1000 - ταχύτητα βαδίσματος,client: game texts (localeInfo),done
 c:locale_game:GM_COMMAND_SET_MAXHP,/set_maxhp - refills HP,,/set_maxhp - γεμίζει τα HP,client: game texts (localeInfo),done
@@ -684,18 +699,3 @@ c:locale_game:GMP_NOTICE_CHAT,In chat,,Στη συνομιλία,client: game te
 c:locale_game:GMP_NOTICE_GM,As GM,,Ως GM,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_BIG,Big,,Μεγάλο,client: game texts (localeInfo),done
 c:locale_game:GMP_NOTICE_MAP,This map only,,Μόνο αυτός ο χάρτης,client: game texts (localeInfo),done
-c:locale_game:GMP_ERR_NO_TEXT,Enter the notice text,,Πληκτρολόγησε το κείμενο της ανακοίνωσης,client: game texts (localeInfo),done
-c:locale_game:GMP_HDR_EVENTS,Events (empire bonus),,Εκδηλώσεις (μπόνους βασιλείου),client: game texts (localeInfo),done
-c:locale_game:GMP_EV_EXP,Exp %,,EXP %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_DROP,Drop %,,Πτώση %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_YANG,Yang %,,Yang %,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_HOURS,Hours,,Ώρες,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_ALL,All,,Όλα,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_SHINSOO,Shinsoo,,Σίνσου,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_CHUNJO,Chunjo,,Τσούντζο,client: game texts (localeInfo),done
-c:locale_game:GMP_EMPIRE_JINNO,Jinno,,Τζίνο,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_START,Start event,,Έναρξη εκδήλωσης,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOP,Stop events,,Διακοπή εκδηλώσεων,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_HINT,"Extra percent, e.g. 100 = double. Empty/0 = unchanged.",,"Επιπλέον ποσοστό, π.χ. 100 = διπλάσιο. Κενό/0 = αμετάβλητο.",client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STARTED,Event started,,Η εκδήλωση ξεκίνησε,client: game texts (localeInfo),done
-c:locale_game:GMP_EV_STOPPED,Events stopped,,Οι εκδηλώσεις σταμάτησαν,client: game texts (localeInfo),done

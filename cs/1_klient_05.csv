@@ -1,4 +1,19 @@
 id,english,polski,translation,notes,status
+c:locale_interface:CREDENTIALS_LOAD,Connect,Połącz,Připojit,client: window texts (uiScriptLocale),done
+c:locale_interface:CREDENTIALS_DELETE,Delete,Usuń,Smazat,client: window texts (uiScriptLocale),done
+c:locale_interface:BUTTON_HOMEPAGE,Website,Strona WWW,Web,client: window texts (uiScriptLocale),done
+c:locale_interface:CLASS_INFO_TITLE,Available Classes,Dostępne profesje,Dostupné třídy,client: window texts (uiScriptLocale),done
+c:locale_interface:CLASS_INFO_TOOLTIP,(Hover over an icon),(Najedź myszką na ikonę),(Najeď myší na ikonu),client: window texts (uiScriptLocale),done
+c:locale_interface:PLAYER_STATS_TITLE,Statistics,Statystyki,Statistiky,client: window texts (uiScriptLocale),done
+c:locale_interface:PLAYER_STATS_GENERAL,General,Ogólne,Obecné,client: window texts (uiScriptLocale),done
+c:locale_interface:PLAYER_STATS_CURRENT_SESSION,Current session,Obecna sesja,Aktuální relace,client: window texts (uiScriptLocale),done
+c:locale_interface:PLAYER_STATS_RESET_SESSION,Reset,Wyzeruj,Obnovit,client: window texts (uiScriptLocale),done
+c:locale_interface:GAMEMASTER_WHIPSER_TITLE,You are talking to a |cffffb514Game Master|r.,Rozmawiasz z |cffffb514Mistrzem Gry|r.,Mluvíš s |cffffb514Game Masterem|r.,client: window texts (uiScriptLocale) | keep: |c...|r colour codes,done
+c:locale_interface:GAMEMASTER_WHIPSER_TIP1,- Ask your question directly.,"- Zadawaj pytania od razu, bez wstępów.",- Polož svou otázku přímo.,client: window texts (uiScriptLocale),done
+c:locale_interface:GAMEMASTER_WHIPSER_TIP2,- Keep your message brief and clear.,- Pisz krótko i konkretnie.,- Piš stručně a jasně.,client: window texts (uiScriptLocale),done
+c:locale_interface:GAMEMASTER_WHIPSER_TIP3,- Please wait patiently for a reply.,- Czekaj cierpliwie na odpowiedź.,- Trpělivě počkej na odpověď.,client: window texts (uiScriptLocale),done
+c:locale_interface:MAINTENANCE_DIALOG_TITLE,Maintenance,Prace konserwacyjne,Údržba,client: window texts (uiScriptLocale),done
+c:locale_interface:MAINTENANCE_DIALOG_INFO1,A service interruption has been scheduled.,Zaplanowana została przerwa w dostępie do usług.,Byla naplánována odstávka služeb.,client: window texts (uiScriptLocale),done
 c:locale_interface:MAINTENANCE_DIALOG_INFO2,We apologize for the inconvenience.,Przepraszamy za wszelkie niedogodności.,Omlouváme se za nepříjemnosti.,client: window texts (uiScriptLocale),done
 c:locale_interface:CAPTCHA_REQUEST_NEW_IMAGE,Request a new code (up to 2 times),Poproś o nowy kod (max 2 razy),Požádat o nový kód (až 2krát),client: window texts (uiScriptLocale),done
 c:locale_interface:CAPTCHA_TIP1,|cfff58742NOTICE!|r Security check!,|cfff58742UWAGA!|r Kontrola bezpieczeństwa!,|cfff58742POZOR!|r Bezpečnostní kontrola!,client: window texts (uiScriptLocale) | keep: |c...|r colour codes,done
@@ -391,6 +406,9 @@ c:wiki_game:WIKI_FISHING_ROD_RANGE,%s to %s,%s do %s,%s až %s,client: the in-ga
 c:wiki_game:WIKI_FISHING_BONUS,catch bonus %d or more,premia połowu od %d,bonus k úlovku %d nebo více,client: the in-game Wiki | keep: %d,done
 c:wiki_game:WIKI_FISHING_SETUP,Catch bonus = rod + bait; %s with %s is enough.,Premia połowu = wędka + przynęta; wystarczy %s i %s.,Bonus k úlovku = prut + návnada; stačí %s s %s.,client: the in-game Wiki | keep: %s %s,done
 c:wiki_game:WIKI_FISHING_POOL_NOTE,Default pool; a world may have its own fishing settings.,Pula domyślna; świat może mieć własne ustawienia połowu.,Výchozí sada; svět může mít vlastní nastavení rybaření.,client: the in-game Wiki,done
+c:wiki_game:WIKI_SOURCE_NONE,No assigned source.,Brak przypisanego źródła.,Žádný přiřazený zdroj.,client: the in-game Wiki,done
+c:pbt:bd0f98923434,You earned a renewal of the title: %s,Zdobyles odnowienie tytulu: %s,Získal jsi obnovení titulu: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
+c:pbt:a5287ad9d7a4,You earned the title: %s,Zdobyles tytul: %s,Získal jsi titul: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
 c:pbt:6be29a6de503,[Fishing] ,[Lowienie] ,[Fishing] ,"client: our windows (companion, Auto Hunt, status lines)",check
 c:pbt:5ad3706308ce,combat settings,ustawienia walki,nastavení boje,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:a3138da54f72,Could not save the Auto Hunt shortcut.,Nie udało się zapisać skrótu Auto Łowów.,Zkratku automatického lovu nelze uložit.,"client: our windows (companion, Auto Hunt, status lines)",done
@@ -401,15 +419,23 @@ c:pbt:52b4f13a5a39,Drag onto a quickbar slot.,Przeciągnij na wybrane pole paska
 c:pbt:8c778e7cd1f6,The assigned key starts / stops hunting.,Klawisz skrótu włącza / wyłącza łowy.,Přiřazená klávesa spouští / zastavuje lov.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:7c043c232308,Autologin: again in %d s (try %d),Autologin: ponownie za %d s (próba %d),Automatické přihlášení: znovu za %d s (pokus %d),"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d",done
 c:pbt:77dfd2135f4d,Cancel,Anuluj,Zrušit,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:e9579d7c6045,Summons %s. A seal for 7 days of use (168 hours). The time runs only while the seal is worn and stops when you log out. It gives no extra bonuses. Right click: put it on or take it off.,Przywoluje %s. Pieczec na 7 dni uzywania (168 godzin). Czas uplywa tylko przy zalozonej pieczeci i zatrzymuje sie po wylogowaniu. Nie daje dodatkowych bonusow. PPM: zaloz lub zdejmij.,"Přivolá %s. Pečeť na 7 dní používání (168 hodin). Čas běží jen, když je pečeť nasazená, a při odhlášení se zastaví. Nedává žádné bonusy navíc. Pravé tlačítko: nasadit nebo sundat.","client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
-c:pbt:a47f8adcd225,For game masters only.,Dostepna wylacznie dla GM.,Jen pro game mastery.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:ab7b4e435ccd,The time counts while the seal is worn.,Czas naliczany przy zalozonej pieczeci.,"Čas běží, dokud je pečeť nasazená.","client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:2b9418aefafc,Right click: put the seal on or take it off.,PPM: zaloz / zdejmij pieczec.,Pravé tlačítko: nasadit nebo sundat pečeť.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:4283cc417472,A seal for game masters only.,Pieczec dostepna wylacznie dla GM.,Pečeť jen pro game mastery.,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:1784225e50ab,Summons %s. Right click: put on / take off.,Przywoluje %s. PPM: zaloz / zdejmij.,Přivolá %s. Pravé tlačítko: nasadit / sundat.,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
+c:pbt:790ee8643cc2,Rudolph the Reindeer,Renifera Rudolfa,soba Rudolpha,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:f110d87ab17c,the Ice Reindeer,Lodowego Renifera,ledového soba,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:bf4beda8105b,the Christmas Dragon,Swiatecznego Smoka,vánočního draka,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:e314f11a61d8,"Summons Bambi for 2 hours. The bonuses work only while Bambi is out. Once the town is decorated, monsters within 15 levels of you can drop Socks. Right click: summon or dismiss.",Przywoluje Bambi na 2 godziny. Bonusy dzialaja tylko przy przywolanym Bambi. Po ukonczeniu dekoracji umozliwia drop Skarpetek z potworow w zakresie +/-15 poziomow. PPM: przywolaj lub odwolaj.,"Přivolá Bambiho na 2 hodiny. Bonusy působí jen tehdy, když je Bambi přivolaný. Jakmile je město vyzdobené, mohou z příšer do 15 úrovní od tebe padat ponožky. Pravé tlačítko: přivolat nebo odvolat.","client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:9aea075e9e85,Christmas mulled wine. Strengthens your character for 30 minutes. The active effect and its time left are shown in the top left corner. A second mulled wine does not add to the first.,Swiateczny grzaniec. Po uzyciu wzmacnia postac na 30 minut. Aktywny efekt oraz pozostaly czas zobaczysz w lewym gornym rogu. Efekt nie kumuluje sie z kolejnym grzancem.,Vánoční svařené víno. Na 30 minut posílí tvou postavu. Aktivní účinek a zbývající čas uvidíš v levém horním rohu. Další svařené víno se s prvním nesčítá.,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:3d0185dc8c39,The spirit of Christmas sealed in a snow globe,Zamkniety duch swiat w snieznej kuli,Vánoční duch uzavřený ve sněžítku,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:e40b44d34c6e,%d day,%d dzien,%d den,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:0e3dee7646e2,%d days,%d dni,%d dní,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:8776304c8164,%d h,%d godz.,%d h,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:22cb980ab05c,%d min,%d min,%d min,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",check
+c:pbt:bf2593e85e46,Time left: %s,Pozostaly czas: %s,Zbývající čas: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
 c:pbt:e8bd86936448,Lasts: %d min,Czas dzialania: %d min,Trvání: %d min,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
 c:pbt:e3f59d402540,Movement speed +%d,Szybkosc ruchu +%d,Rychlost pohybu +%d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
 c:pbt:48ee2f6c9dc1,Attack +%d%%,Atak +%d%%,Útok +%d%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
 c:pbt:25664e0e3cb9,Experience +%d%%,Doswiadczenie +%d%%,Zkušenosti +%d%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:46692eca8a9e,Bambi,Bambi,Bambi,"client: our windows (companion, Auto Hunt, status lines)",check
 c:pbt:ec7cc1838f39,Level %d,Poziom %d,Úroveň %d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
 c:pbt:b1c76ffc943d,Coordinates: %.2f %.2f %.2f | Texture memory: %d MB,Wspolrzedne: %.2f %.2f %.2f | Pamiec tekstur: %d MB,Souřadnice: %.2f %.2f %.2f | Paměť textur: %d MB,"client: our windows (companion, Auto Hunt, status lines) | keep: %.2f %.2f %.2f %d",done
 c:pbt:8e1f3ea2f38b,Limit: %d FPS | Logic: %d Hz | Work: %.2f ms | Present: %.2f ms | Wait: %.2f ms,Limit: %d FPS | Logika: %d Hz | Praca: %.2f ms | Present: %.2f ms | Pauza: %.2f ms,Limit: %d FPS | Logika: %d Hz | Práce: %.2f ms | Zobrazení: %.2f ms | Čekání: %.2f ms,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d %.2f %.2f %.2f",done
@@ -562,6 +588,30 @@ c:pbt:d2b8c352eb49,No pricing data,Brak danych do wyceny,Žádné cenové údaje
 c:pbt:dbd81b70bf69,"Sample: loaded offers (filters, limit 6000)","Probka: wczytane oferty (filtry, limit 6000)","Vzorek: načtené nabídky (filtry, limit 6000)","client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:aa1c659ef96a,Wish list: type an exact name from the suggestions in the Name field.,Lista zyczen: wpisz w polu Nazwa dokladna nazwe z podpowiedzi.,Seznam přání: napiš do pole Název přesný název z nabídky.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:09991353366e,Buy %s for %s?,Kupic %s za %s?,Koupit %s za %s?,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %s",done
+c:pbt:ec11068d7a38,Summon your pet with its seal,Przywołaj zwierzaka z pieczęci,Přivolej svého mazlíčka jeho pečetí,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:0056d527b161,Evolve,Ewoluuj,Vyvinout,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:8329333edc54,Evolution materials,Materiały ewolucji,Materiály k evoluci,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:04a212215ef9,Confirm,Zatwierdź,Potvrdit,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:70b24b4c2031,Evolution needs your pet at level %d.,Ewolucja wymaga %d. poziomu zwierzaka.,Evoluce vyžaduje mazlíčka na úrovni %d.,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:ba8b44b7b69a,"Use food, an elixir or a skill book.","Użyj karmy, eliksiru lub księgi umiejętności.","Použij krmivo, elixír nebo knihu dovedností.","client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:cfda4fc28bde,Skill level %d / 20,Poziom umiejętności %d / 20,Úroveň dovednosti %d / 20,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:4d3c57dbebd5,%s +%d%s  (max. +%d%s),%s +%d%s  (maks. +%d%s),%s +%d%s  (max. +%d%s),"client: our windows (companion, Auto Hunt, status lines) | keep: %s %d %s %d %s",check
+c:pbt:ad37ba4af078,Exp. %d%%,Dośw. %d%%,EXP %d%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:5200bdfc01a1,HP,PŻ,HP,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:1cb0057036c4,Strong vs monsters,Silny na potwory,Silný proti příšerám,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:04b7b26c8ca2,Critical,Krytyk,Kritický zásah,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:1040f381950d,Level %d required,Wymagany poziom %d,Vyžadována úroveň %d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
+c:pbt:c9e8e4a4f505,Extra slots unlock at your pet's level 115.,Dodatkowe pola odblokujesz na 115. poziomie zwierzaka.,Další pole se odemknou na 115. úrovni mazlíčka.,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:6143e62d6abb,Unlock the next slot for a scroll and 5 books of each kind?,Odblokować kolejne miejsce za zwój i 5 ksiąg każdego typu?,Odemknout další pole za svitek a 5 knih od každého druhu?,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:8950169bc13a,Pet's name,Imię zwierzaka,Jméno mazlíčka,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:da795709672e,Hatching a pet,Wykluwanie zwierzaka,Líhnutí mazlíčka,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:4db2d9518fa3,Costs 100 000 Yang,Koszt 100 000 Yang,Cena 100 000 Yang,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:9ba0ed10dbb2,Naming is free,Bezpłatne nadanie imienia,Pojmenování je zdarma,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:662f358ecc03,Hatch,Wykluj,Vylíhnout,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:efc007a393f6,Save,Zapisz,Uložit,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:932bd9eefef8,A name starts with a letter and has 2 to 16 characters.,Imię musi zaczynać się od litery i mieć od 2 do 16 znaków.,Jméno začíná písmenem a má 2 až 16 znaků.,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:21275b202bd4,Evolution : %s,Ewolucja : %s,Evoluce : %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
+c:pbt:33d7a3be803e,Experience : %.2f%%,Doświadczenie : %.2f%%,Zkušenosti : %.2f%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %.2f",done
 c:pbt:2e5a6dec9ac1,The Dragon Stone Alchemy has been switched on.,Alchemia Smoczych Kamieni została włączona.,Alchymie dračích kamenů byla zapnuta.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:a6a715c268e4,The Dragon Stone Alchemy has been switched off in this world.,Alchemia Smoczych Kamieni została wyłączona na tym świecie.,Alchymie dračích kamenů byla v tomto světě vypnuta.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:1476e3bb5bb5,%d min ago,%d min temu,před %d min,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
@@ -637,6 +687,8 @@ c:pbt:a6fe095b1637,Could not save favorites. Check permissions on the client cac
 c:pbt:5b76cca6e1cb,Item included in sorting again.,Przedmiot ponownie podlega sortowaniu.,Předmět je znovu zahrnut do řazení.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:e35dc9e7d6d6,Item excluded from sorting.,Przedmiot wykluczony z sortowania.,Předmět vyloučen z řazení.,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:18c9173fa511,Could not load the favorites star. Sorting protection still works.,Nie udało się wczytać gwiazdki ulubionych. Ochrona sortowania nadal działa.,Hvězdičku oblíbených nelze načíst. Ochrana proti řazení stále funguje.,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:35898ea77503,Advent Calendar,Kalendarz Adwentowy,Adventní kalendář,"client: our windows (companion, Auto Hunt, status lines)",done
+c:pbt:08a1ae060546,Christmas Magic,Magia Swiat,Kouzlo Vánoc,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:c2549723119a,Surprise,Niespodzianka,Překvapení,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:35cf8b34bb55,Unwrap,Rozpakuj,Rozbalit,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:7d7c11d9f258,One gift per account,Jeden prezent na konto,Jeden dárek na účet,"client: our windows (companion, Auto Hunt, status lines)",done
@@ -647,55 +699,3 @@ c:pbt:b564001a58dc,Missed,Minelo,Zmeškáno,"client: our windows (companion, Aut
 c:pbt:24345a14377f,Today,Dzisiaj,Dnes,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:65640c6577c9,December,Grudzien,Prosinec,"client: our windows (companion, Auto Hunt, status lines)",done
 c:pbt:2b292c497184,%d December,%d grudnia,%d. prosince,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
-c:pbt:908f227b0dd6,GM TEST - a separate test claim,TEST GM - osobny odbior testowy,TEST GM - samostatné testovací vyzvednutí,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:3fe2ff1262a6,Gifts arrive in your account's Item Shop storage.,Nagrody odbierzesz w magazynie Item-Shop konta.,Dárky přijdou do skladu obchodu s předměty tvého účtu.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:faf95485b7eb,You will see what it holds once opened.,Zawartosc poznasz po otwarciu.,"Co obsahuje, uvidíš po otevření.","client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:4ae461d4bc8a,Opening the chest...,Otwieranie skrzyni...,Otevírání truhly...,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:0ffec8cf0939,This account has its gift.,Prezent odebrano na koncie.,Tento účet už svůj dárek má.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:7a9e12726fb8,Amount: %d,Ilosc: %d,Množství: %d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
-c:pbt:b0270b2c1f8c,The claim was not confirmed.,Nie potwierdzono odbioru.,Vyzvednutí nebylo potvrzeno.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:288edef357b4,Try again in a moment.,Sprobuj ponownie za chwile.,Zkus to za chvíli znovu.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:3ca358cfce77,Starts on 1 December.,Start: 1 grudnia.,Začíná 1. prosince.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:c6fd4c2dcddc,The calendar is over.,Kalendarz zakonczony.,Kalendář skončil.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:ede159f81022,The day to claim it has passed.,Termin odbioru minal.,Den pro vyzvednutí už minul.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:423ddf5d0e68,Available from %d December.,Dostepny od %d grudnia.,K dispozici od %d. prosince.,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
-c:pbt:03486141d611,Requires the Orc Teeth,Wymagane Zeby Orka,Vyžaduje skřetí zuby,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:6fa4783d976d,from the Biologist (task finished).,u Biologa (zadanie ukonczone).,od biologa (úkol dokončen).,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:c84005600b5f,The gift is not ready yet.,Prezent jeszcze niedostepny.,Dárek ještě není připraven.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:a2d80aba065d,Today's chest is waiting!,Dzisiejsza skrzynia czeka!,Dnešní truhla čeká!,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:7f90ae94e1b2,Left: %dh %dm %ds,Pozostalo: %dh %dm %ds,Zbývá: %d h %d m %d s,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d %d",done
-c:pbt:55a02da80660,One chest a day per account. The gift is a surprise.,Jedna skrzynia dziennie na konto. Nagroda jest niespodzianka.,Jedna truhla denně na účet. Dárek je překvapení.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:8297bb17c6aa,Got it!,Zrozumiano!,Rozumím!,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:29939303c0ae,The offer has changed. Open the shop again.,Oferta zmienila sie. Otworz sklep ponownie.,Nabídka se změnila. Otevři obchod znovu.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:1f28a36329d8,The purchase failed. Open the shop again.,Zakup nie powiodl sie. Otworz sklep ponownie.,Nákup se nezdařil. Otevři obchod znovu.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:9fa07507c3d1,Buy part of a stack,Kup czesc stosu,Koupit část balíku,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:fe2c3f97aa0d,Quantity:,Ile sztuk:,Množství:,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:ee8df12b6c3a,To pay for %d pcs.: %s,Do zaplaty za %d szt.: %s,K zaplacení za %d ks: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %s",done
-c:pbt:af17da72a33f,In the stack: %d pcs.,Dostepne: %d szt.,V balíku: %d ks,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",done
-c:pbt:7fcd8d44c6f2,Suggested,Sugerowana,Doporučená,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:5d398eef3ecc,Minimum,Minimalna,Minimum,"client: our windows (companion, Auto Hunt, status lines)",check
-c:pbt:a8df2fec28d8,Maximum,Maksymalna,Maximální,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:b887ba2a5f48,Median,Mediana,Medián,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:d1c69a859a96,Last,Ostatnia,Poslední,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:09af574c7f20,Inactive,Nieaktywna,Neaktivní,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:3f6ef31cfaf2,Prices,Ceny,Ceny,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:b950d7402bcc,Reprice all items,Zmien ceny wszystkich,Přecenit všechny předměty,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:230e30fc83cd,"Choose a pricing mode above first (e.g. Median), then click ""Reprice all items"". No prices were changed.","Najpierw wybierz tryb ceny powyzej (np. Mediana), potem kliknij ""Zmien ceny wszystkich"". Nie zmieniono cen.","Nejdřív nahoře vyber způsob ocenění (např. Medián), pak klikni na ""Přecenit všechny předměty"". Žádné ceny se nezměnily.","client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:3431a9ec66d6,The bots suggest: ,Sugestia botow: ,Boti navrhují: ,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:b2c2d6014043,The bots have no price for this item yet.,Boty nie maja jeszcze wyceny tego przedmiotu.,Boti pro tento předmět zatím nemají cenu.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:9b4f5ba1cceb,Median of the bots' prices: %s (1 sample),Mediana cen botow: %s (1 probka),Medián cen botů: %s (1 vzorek),"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
-c:pbt:4bc578791bc3,Median of the bots' prices: %s (samples: %d),Mediana cen botow: %s (probki: %d),Medián cen botů: %s (vzorky: %d),"client: our windows (companion, Auto Hunt, status lines) | keep: %s %d",done
-c:pbt:c280bdbbdac8,Too few sales for a median.,Za malo sprzedazy do wyliczenia mediany.,Příliš málo prodejů pro medián.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:bfde4a5f4f11,No sales yet - this is the base price.,Brak historii transakcji - pokazana cena bazowa.,Zatím žádné prodeje - toto je základní cena.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:220cf7c6efa7,The market for such a stack: %s - %s,Rynek dla takiego stosu: %s - %s,Trh pro takový balík: %s - %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %s",done
-c:pbt:ca0b88b87313,The market: no comparable offers.,Rynek: brak porownywalnych ofert.,Trh: žádné srovnatelné nabídky.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:324b5a543908,Last sale by the bots: %s,Ostatnia sprzedaz botow: %s,Poslední prodej botů: %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",done
-c:pbt:8b7e7133a00e,Last sale by the bots: no data.,Ostatnia sprzedaz botow: brak danych.,Poslední prodej botů: žádná data.,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:f8e7920f8695,no limit,bez limitu,bez limitu,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:78c2a68ee063,"Your client %s is older[ENTER]than the server requires (%s).[ENTER]To update, close the game and run[ENTER]Aktualizuj.bat in the client folder[ENTER](or your launcher, if you have it).","Twój klient %s jest starszy[ENTER]niż wymaga serwer (%s).[ENTER]Zaktualizuj go: zamknij grę i uruchom[ENTER]Aktualizuj.bat w folderze klienta[ENTER](albo launcher, jeśli go masz).","Tvůj klient %s je starší,[ENTER]než server vyžaduje (%s).[ENTER]Pro aktualizaci zavři hru a spusť[ENTER]Aktualizuj.bat ve složce klienta[ENTER](nebo spouštěč, pokud ho máš).","client: our windows (companion, Auto Hunt, status lines) | keep: %s %s; [ENTER] = new line",done
-c:pbt:2a9cbcb43195,Boss on map,Boss na mapie,Boss na mapě,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:566a380d9943,Click: hide the EXP percentage,Kliknij: ukryj procent EXP,Kliknutí: skrýt procento EXP,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:7d114188ff34,Click: show the EXP percentage,Kliknij: pokaż procent EXP,Kliknutí: zobrazit procento EXP,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:20e40e8f033c,FPS counter,Licznik FPS,Počítadlo FPS,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:ca6fcaed995c,Map name,Nazwa mapy,Název mapy,"client: our windows (companion, Auto Hunt, status lines)",done
-c:pbt:2f57a118f41c,Hold Enter,Ulepsz. Enterem,Drž Enter,"client: our windows (companion, Auto Hunt, status lines)",done

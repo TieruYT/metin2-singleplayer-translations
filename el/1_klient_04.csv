@@ -1,4 +1,19 @@
 id,english,polski,translation,notes,status
+c:locale_game:GMP_ERR_NO_TEXT,Enter the notice text,,Πληκτρολόγησε το κείμενο της ανακοίνωσης,client: game texts (localeInfo),done
+c:locale_game:GMP_HDR_EVENTS,Events (empire bonus),,Εκδηλώσεις (μπόνους βασιλείου),client: game texts (localeInfo),done
+c:locale_game:GMP_EV_EXP,Exp %,,EXP %,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_DROP,Drop %,,Πτώση %,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_YANG,Yang %,,Yang %,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_HOURS,Hours,,Ώρες,client: game texts (localeInfo),done
+c:locale_game:GMP_EMPIRE_ALL,All,,Όλα,client: game texts (localeInfo),done
+c:locale_game:GMP_EMPIRE_SHINSOO,Shinsoo,,Σίνσου,client: game texts (localeInfo),done
+c:locale_game:GMP_EMPIRE_CHUNJO,Chunjo,,Τσούντζο,client: game texts (localeInfo),done
+c:locale_game:GMP_EMPIRE_JINNO,Jinno,,Τζίνο,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_START,Start event,,Έναρξη εκδήλωσης,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_STOP,Stop events,,Διακοπή εκδηλώσεων,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_HINT,"Extra percent, e.g. 100 = double. Empty/0 = unchanged.",,"Επιπλέον ποσοστό, π.χ. 100 = διπλάσιο. Κενό/0 = αμετάβλητο.",client: game texts (localeInfo),done
+c:locale_game:GMP_EV_STARTED,Event started,,Η εκδήλωση ξεκίνησε,client: game texts (localeInfo),done
+c:locale_game:GMP_EV_STOPPED,Events stopped,,Οι εκδηλώσεις σταμάτησαν,client: game texts (localeInfo),done
 c:locale_game:GMP_ERR_EVENT_EMPTY,"Enter an Exp, Drop or Yang percent",,"Πληκτρολόγησε ποσοστό EXP, πτώσης ή Yang",client: game texts (localeInfo),done
 c:locale_game:GMP_HDR_WORLD,World,,Κόσμος,client: game texts (localeInfo),done
 c:locale_game:GMP_NIGHT,Night,,Νύχτα,client: game texts (localeInfo),done
@@ -684,18 +699,3 @@ c:locale_interface:CONFIG_MUTLISAMPLING_LEVEL3,8x,8x,8x,client: window texts (ui
 c:locale_interface:LANGUAGE_OPTION_DEFAULT,Polski,Polski,Polski,client: window texts (uiScriptLocale),done
 c:locale_interface:LANGUAGE_OPTION_ENGLISH,English,English,English,client: window texts (uiScriptLocale),done
 c:locale_interface:CREDENTIALS_SAVE,Save,Zapisz,Αποθήκευση,client: window texts (uiScriptLocale),done
-c:locale_interface:CREDENTIALS_LOAD,Connect,Połącz,Σύνδεση,client: window texts (uiScriptLocale),done
-c:locale_interface:CREDENTIALS_DELETE,Delete,Usuń,Διαγραφή,client: window texts (uiScriptLocale),done
-c:locale_interface:BUTTON_HOMEPAGE,Website,Strona WWW,Ιστότοπος,client: window texts (uiScriptLocale),done
-c:locale_interface:CLASS_INFO_TITLE,Available Classes,Dostępne profesje,Διαθέσιμες κλάσεις,client: window texts (uiScriptLocale),done
-c:locale_interface:CLASS_INFO_TOOLTIP,(Hover over an icon),(Najedź myszką na ikonę),(Πέρασε τον δείκτη πάνω από ένα εικονίδιο),client: window texts (uiScriptLocale),done
-c:locale_interface:PLAYER_STATS_TITLE,Statistics,Statystyki,Στατιστικά,client: window texts (uiScriptLocale),done
-c:locale_interface:PLAYER_STATS_GENERAL,General,Ogólne,Γενικά,client: window texts (uiScriptLocale),done
-c:locale_interface:PLAYER_STATS_CURRENT_SESSION,Current session,Obecna sesja,Τρέχουσα συνεδρία,client: window texts (uiScriptLocale),done
-c:locale_interface:PLAYER_STATS_RESET_SESSION,Reset,Wyzeruj,Επαναφορά,client: window texts (uiScriptLocale),done
-c:locale_interface:GAMEMASTER_WHIPSER_TITLE,You are talking to a |cffffb514Game Master|r.,Rozmawiasz z |cffffb514Mistrzem Gry|r.,Μιλάς με έναν |cffffb514Game Master|r.,client: window texts (uiScriptLocale) | keep: |c...|r colour codes,done
-c:locale_interface:GAMEMASTER_WHIPSER_TIP1,- Ask your question directly.,"- Zadawaj pytania od razu, bez wstępów.",- Κάνε την ερώτησή σου απευθείας.,client: window texts (uiScriptLocale),done
-c:locale_interface:GAMEMASTER_WHIPSER_TIP2,- Keep your message brief and clear.,- Pisz krótko i konkretnie.,- Κράτα το μήνυμά σου σύντομο και σαφές.,client: window texts (uiScriptLocale),done
-c:locale_interface:GAMEMASTER_WHIPSER_TIP3,- Please wait patiently for a reply.,- Czekaj cierpliwie na odpowiedź.,- Περίμενε υπομονετικά απάντηση.,client: window texts (uiScriptLocale),done
-c:locale_interface:MAINTENANCE_DIALOG_TITLE,Maintenance,Prace konserwacyjne,Συντήρηση,client: window texts (uiScriptLocale),done
-c:locale_interface:MAINTENANCE_DIALOG_INFO1,A service interruption has been scheduled.,Zaplanowana została przerwa w dostępie do usług.,Έχει προγραμματιστεί διακοπή υπηρεσίας.,client: window texts (uiScriptLocale),done

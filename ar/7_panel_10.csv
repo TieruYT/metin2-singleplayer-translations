@@ -1,0 +1,60 @@
+id,english,polski,translation,notes,status
+p:c211475dbf8b,"items: an empty place between commas (e.g. ""50255,,3"") - the db core cannot read such a cost and will not start","items: puste miejsce między przecinkami (np. „50255,,3”) - rdzeń db nie wczyta takiego kosztu i nie wstanie","العناصر: مكان فارغ بين فاصلتين (مثلًا ""50255,,3"") - لا تستطيع نواة db قراءة تكلفة كهذه ولن تبدأ","panel: module text / panel: editsql/safety.py | the classic web panel (browser, UTF-8: any letter)",done
+p:54203b2ac9ef,items: item %d is in the cost twice - add the counts together,items: przedmiot %d jest w koszcie dwa razy - połącz ilości,العناصر: العنصر %d موجود مرتين في التكلفة - اجمع الكميات,"panel: module text / panel: editsql/safety.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",done
+p:d96deacb66a3,"items: the cost is numbers only, separated by commas (vnum,count,...), and there is: %s","items: koszt to same liczby rozdzielone przecinkami (vnum,ilość,...), a jest: %s","العناصر: التكلفة أرقام فقط تفصلها فواصل (vnum,count,...)، والموجود: %s","panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",done
+p:2925e89d2f51,"items: the cost's last item has no count (vnum,count pairs are needed)","items: ostatni przedmiot kosztu nie ma ilości (potrzebne pary vnum,ilość)","العناصر: آخر عنصر في التكلفة بلا كمية (يلزم أزواج vnum,count)","panel: module text / panel: editsql/safety.py | the classic web panel (browser, UTF-8: any letter)",done
+p:72f8a60e7e3b,items: the count of item %d must be 1 to %d (it is %d),items: ilość przedmiotu %d musi być od 1 do %d (jest %d),العناصر: يجب أن تكون كمية العنصر %d من 1 إلى %d (هي %d),"panel: module text / panel: editsql/safety.py | keep: %d %d %d | the classic web panel (browser, UTF-8: any letter)",done
+p:e60023d25923,male model,model męski,,"panel: module text / panel: editsql/custom_assets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1d06a0d76f00,model,model,,"panel: module text / panel: editsql/custom_assets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6f8a820c2765,monster drops: custom settings,drop potwora: własne ustawienia,,"panel: module text / panel: editsql/mob_drop_editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:341e03b54d73,mount model,model wierzchowca,,"panel: module text / panel: editsql/custom_assets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:cdf8d39efbfc,no action,brak akcji,,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c48682a70a0e,no known quest (pc.open_special_shop(%s)),żaden znany quest (pc.open_special_shop(%s)),لا توجد مهمة معروفة (pc.open_special_shop(%s)),"panel: module text / panel: editsql/modules.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",done
+p:2980ef2bd72f,nothing drops from a monster (this only works when a chest is opened),,,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ed1436c6c899,per kill,,,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9063850877f6,percent of the current value,procent obecnej wartości,نسبة مئوية من القيمة الحالية,"panel: module text / panel: editsql/bulk.py | the classic web panel (browser, UTF-8: any letter)",done
+p:2ff2febef2da,publication,zastosowanie,,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:69992f174744,removed,,,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:df6ad19037c9,run,biegu,,"panel: module text / panel: editsql/custom_assets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:569131271065,set to,ustaw na,تعيين إلى,"panel: module text / panel: editsql/bulk.py | the classic web panel (browser, UTF-8: any letter)",done
+p:dc0520a023cf,shop - a click opens the NPC's shop (world.shop),sklep - kliknięcie otwiera sklep NPC (world.shop),,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c7ed76d8f420,special shop row,wiersz sklepu specjalnego,صف متجر خاص,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",done
+p:c3ee02e3501b,"talk - no engine action, only a quest answers","rozmowa - bez akcji silnika, odpowiada tylko quest",,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f2402887562e,the shop in the Demon Tower,sklep w Wieży Demonów,المتجر في برج الشياطين,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",done
+p:24265334eb68,"the talk, for item 50736",rozmowa z przedmiotem 50736,المحادثة، مقابل العنصر 50736,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",done
+p:ecf73ff4ccdf,this field takes only “set to”,to pole przyjmuje tylko „ustaw na”,هذا الحقل يقبل “تعيين إلى” فقط,"panel: module text / panel: editsql/bulk.py | the classic web panel (browser, UTF-8: any letter)",done
+p:ca8fed171f5a,this is not a number,to nie jest liczba,هذا ليس رقمًا,"panel: module text / panel: editsql/bulk.py | the classic web panel (browser, UTF-8: any letter)",done
+p:c79f989e9942,unknown - the game core aborts on it,nieznana - rdzeń gry się na niej wyłącza,,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f32b67c7e263,value,wartość,القيمة,"panel: module text / panel: editsql/bulk.py | the classic web panel (browser, UTF-8: any letter)",done
+p:dc90adb3b2b6,via s{n},,,"panel: module text | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:79e7b1290ab6,"vnum,count pairs, 4 at most","pary vnum,ilość, najwyżej 4","أزواج vnum,count، 4 كحد أقصى","panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",done
+p:ebd7e39efb90,vnum: row #%s already exists - pick a free number,vnum: wiersz #%s już istnieje - wybierz wolny numer,vnum: الصف #%s موجود بالفعل - اختر رقمًا متاحًا,"panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",done
+p:df06b147f778,walk,chodu,,"panel: module text / panel: editsql/custom_assets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f98a60640bc6,weight 0 – never drawn,,,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ed5ff9702b36,world-data\world-data.json is missing or this is not a world data package. Extract the whole archive again.,,,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:05524477967d,{count} of {total} selected,Wybrano {count} z {total},,"panel: module text / panel: editsql/item_workspace.py | keep: {count} {total} | the classic web panel (browser, UTF-8: any letter)",new
+p:a1ad2e34ef79,{selected} of {total} seals selected,Wybrano {selected} z {total} pieczęci,,"panel: module text / panel: editsql/custom_mount_sets.py | keep: {selected} {total} | the classic web panel (browser, UTF-8: any letter)",new
+p:b40d87b2c9b4,{}% Chance for EXP Bonus,,,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:d64c30ef8b1e,{}% Chance for piercing Hits,,,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:18355efb8afe,{}% Chance to drop double Yang,,,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:40cc6bc4371b,{}% Chance to drop double the Items,,,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:65f0bfe783a9,{}% Chance to get back SP when hit,,,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:93e4878a3fc0,{}% Chance to reflect close combat hits  ,,,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:86121fa0fb6a,{}% Chance to restore SP,,,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:23bf2ccc08d8,"{}% Chance, to restore HP",,,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:bf39f24d7dd1,{}% chance to rob SP,,,"panel: module text | keep: % c; {} | the classic web panel (browser, UTF-8: any letter)",new
+p:aa37d499688d,{}% damage  will be absorbed by HP,,,"panel: module text | keep: % d; {} | the classic web panel (browser, UTF-8: any letter)",new
+p:ff1adb6a25f8,{}% damage will be absorbed by SP,,,"panel: module text | keep: % d; {} | the classic web panel (browser, UTF-8: any letter)",new
+p:8a35442ebedb,— no change —,— bez zmian —,— بلا تغيير —,"panel: module text / panel: editsql/bulk.py | the classic web panel (browser, UTF-8: any letter)",done
+p:aed6ddd38038,"“Fishing pass”, from level 30","„Karta Wędkarska”, od 30 poziomu",“تصريح الصيد”، من المستوى 30,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",done
+p:82d2812e1ca4,“Open the shop”,„Otwórz sklep”,“افتح المتجر”,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",done
+p:3c3cea677b5b,“Open the shop” at an NPC of the character's kingdom,„Otwórz sklep” u NPC królestwa postaci,“افتح المتجر” عند NPC من مملكة الشخصية,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",done
+p:cc59d0d3bdbf,“Open the shop” at the herbalist,„Otwórz sklep” u zielarza,“افتح المتجر” عند العشّاب,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",done
+p:a7491b97020b,“Open the shop” during the Valentine's event,„Otwórz sklep” w czasie walentynek,“افتح المتجر” أثناء حدث عيد الحب,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",done
+p:6594c996aea0,“Open the shop”; the offer changes every 12 hours,„Otwórz sklep”; oferta zmienia się co 12 godzin,“افتح المتجر”؛ يتغير العرض كل 12 ساعة,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",done
+p:9c413d181260,"“Percent of the current value”: 110 raises by 10%, 50 halves it (whole numbers are rounded). A field marked * takes “set to” only.","„Procent obecnej wartości”: 110 podnosi o 10%, 50 obniża o połowę (liczby całkowite zaokrąglane). Pole z * przyjmuje tylko „ustaw na”.",“نسبة مئوية من القيمة الحالية”: 110 تزيد بنسبة 10%، و50 تنصّفها (تُقرَّب الأعداد الصحيحة). الحقل المعلَّم بـ * يقبل “تعيين إلى” فقط.,"panel: module text / panel: editsql/bulk.py | the classic web panel (browser, UTF-8: any letter)",done
+p:d1a41a825af8,“Preview the new row” saves nothing yet.,„Podgląd nowego wiersza” niczego jeszcze nie zapisuje.,“معاينة الصف الجديد” لا تحفظ شيئًا بعد.,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",done
+p:d47fd5cb7892,"“Time Elixirs”, while the Dragon Stone Alchemy is on and the character has unlocked it","„Eliksiry Czasu”, gdy Smocza Alchemia jest włączona i postać ją odblokowała",“إكسيرات الوقت”، أثناء تفعيل خيمياء أحجار التنين وبعد أن تفتحها الشخصية,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",done
+p:e6dd0bc6338e,… and %d more,… i %d więcej,… و%d أخرى,"panel: module text / panel: editsql/bulk.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",done
+p:facab2479ec1,…and {n} more,,,"panel: module text | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:252aa6f4746d,← Rates,← Stawki,,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
