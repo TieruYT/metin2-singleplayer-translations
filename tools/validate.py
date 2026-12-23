@@ -19,6 +19,8 @@ file of the same name in template/:
     |E..|e codes;
   - no tab or control character, and a new line only where the English has
     one or the notes say "new lines allowed";
+  - a command keeps its switches (--update), a launcher text that is a line of
+    a script (echo "...") stays one, a NAME_IN_CAPITALS is left alone;
   - every letter is in the Windows code page the game draws the language in
     (the launcher's sheet and the web panel's take any letter: UTF-8; a text
     the notes mark "ASCII letters only" uses plain letters alone), and
@@ -80,6 +82,14 @@ HTML_TAG = re.compile(r'</?[A-Za-z][^<>]*>')
 # The sheets shown by a program of their own, which draws any letter (UTF-8),
 # not by the game client and its one code page.
 UTF8_SHEETS = ('6_launcher', '7_panel')
+# A launcher text that is a line of a script (echo "...", title ...): it runs
+# on the player's computer or VPS, so nothing but its words may change.
+SCRIPT_LINE = re.compile(r'^(\s*)(echo|title)(\s+)(.*)$', re.S)
+SCRIPT_VALUE = re.compile(r'\$\((?:[^()"]|"[^"]*")*\)|\$\{[^}]*\}|\$\w+', re.A)
+# What a player types or a program compares: a command's switches, and a text
+# that is a name in capitals (FUN_WEAPON30).
+SWITCH = re.compile(r'(?<![\w-])--[a-z][a-z-]+', re.A)
+NAME = re.compile(r'^[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+$')
 # The classic web panel's sheet: HTML and Python's %-formatting.
 PANEL_SHEET = '7_panel'
 
@@ -126,8 +136,36 @@ def codes(text):
     return sorted(c[:2].lower() if c.startswith('|c') else c for c in CODE.findall(text))
 
 
+def script_problem(english, text):
+    """The rule of a launcher text that is a line of a script."""
+    source = SCRIPT_LINE.match(english)
+    if not source:
+        return None
+    ours = SCRIPT_LINE.match(text)
+    if not ours or ours.group(1) != source.group(1) or ours.group(2) != source.group(2):
+        return 'a line of a script: begin it with %r as the English does' % (source.group(1) + source.group(2) + ' ')
+    body = ours.group(4)
+    if source.group(4).startswith('"'):
+        if len(body) < 2 or not (body.startswith('"') and body.endswith('"')):
+            return 'a line of a script: keep the straight quotes "..." round the text'
+        inside = body[1:-1]
+        if sorted(SCRIPT_VALUE.findall(inside)) != sorted(SCRIPT_VALUE.findall(source.group(4)[1:-1])):
+            return 'a line of a script: keep the $values of the English exactly'
+        if re.search(r'["`$\\\r\n]', SCRIPT_VALUE.sub('', inside)):
+            return 'a line of a script: no quote, backtick, $ or backslash of its own'
+        return None
+    if re.search(r'[^\x20-\x7e]', body) or re.search(r'[&|<>^%"]', body):
+        return 'a line of a command window: plain letters a-z, none of & | < > ^ % "'
+    return None
+
+
 def problem(english, notes, text, codepage, panel=False):
     """Why `text` cannot be the translation of `english`, or None."""
+    if NAME.match(english) and text != english:
+        return 'a name the program reads, not a text: leave it as %s, or empty' % english
+    if sorted(set(SWITCH.findall(text))) != sorted(set(SWITCH.findall(english))):
+        return 'command switches %s, the English has %s (copy a command exactly)' % (
+            ' '.join(SWITCH.findall(text)) or 'none', ' '.join(SWITCH.findall(english)) or 'none')
     multiline = '\n' in english or 'new lines allowed' in notes
     if not multiline and ('\n' in text or '\r' in text):
         return 'a new line in a one-line text (use [ENTER] only if the English has it)'
@@ -300,7 +338,10 @@ def validate_language(code, template, report, base=None):
             stats[1] += 1
             # A row whose English column is empty (a few bot chat lines exist
             # only in Polish) is checked against the Polish text instead.
-            why = problem(t_english if t_english.strip() else t_polski, t_notes, text, sheet_codepage, panel)
+            source = t_english if t_english.strip() else t_polski
+            why = problem(source, t_notes, text, sheet_codepage, panel)
+            if not why and m.group('sheet') == '6_launcher':
+                why = script_problem(source, text)
             if why:
                 if base and before.get(rid) == text:
                     report.old += 1
