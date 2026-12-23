@@ -1,0 +1,701 @@
+id,english,polski,translation,notes,status
+c:locale_interface:CREDENTIALS_LOAD,Connect,Połącz,登录,client: window texts (uiScriptLocale),new
+c:locale_interface:CREDENTIALS_DELETE,Delete,Usuń,删除,client: window texts (uiScriptLocale),new
+c:locale_interface:BUTTON_HOMEPAGE,Website,Strona WWW,官网,client: window texts (uiScriptLocale),new
+c:locale_interface:CLASS_INFO_TITLE,Available Classes,Dostępne profesje,可选职业,client: window texts (uiScriptLocale),new
+c:locale_interface:CLASS_INFO_TOOLTIP,(Hover over an icon),(Najedź myszką na ikonę),(鼠标悬停查看),client: window texts (uiScriptLocale),new
+c:locale_interface:PLAYER_STATS_TITLE,Statistics,Statystyki,统计,client: window texts (uiScriptLocale),new
+c:locale_interface:PLAYER_STATS_GENERAL,General,Ogólne,概览,client: window texts (uiScriptLocale),new
+c:locale_interface:PLAYER_STATS_CURRENT_SESSION,Current session,Obecna sesja,本次登录,client: window texts (uiScriptLocale),new
+c:locale_interface:PLAYER_STATS_RESET_SESSION,Reset,Wyzeruj,重置,client: window texts (uiScriptLocale),new
+c:locale_interface:GAMEMASTER_WHIPSER_TITLE,You are talking to a |cffffb514Game Master|r.,Rozmawiasz z |cffffb514Mistrzem Gry|r.,你正在与|cffffb514游戏管理员|r对话。,client: window texts (uiScriptLocale) | keep: |c...|r colour codes,new
+c:locale_interface:GAMEMASTER_WHIPSER_TIP1,- Ask your question directly.,"- Zadawaj pytania od razu, bez wstępów.",请直接说明问题。,client: window texts (uiScriptLocale),new
+c:locale_interface:GAMEMASTER_WHIPSER_TIP2,- Keep your message brief and clear.,- Pisz krótko i konkretnie.,请简明描述情况。,client: window texts (uiScriptLocale),new
+c:locale_interface:GAMEMASTER_WHIPSER_TIP3,- Please wait patiently for a reply.,- Czekaj cierpliwie na odpowiedź.,请耐心等待回复。,client: window texts (uiScriptLocale),new
+c:locale_interface:MAINTENANCE_DIALOG_TITLE,Maintenance,Prace konserwacyjne,服务器维护,client: window texts (uiScriptLocale),new
+c:locale_interface:MAINTENANCE_DIALOG_INFO1,A service interruption has been scheduled.,Zaplanowana została przerwa w dostępie do usług.,服务器将进行停机维护。,client: window texts (uiScriptLocale),new
+c:locale_interface:MAINTENANCE_DIALOG_INFO2,We apologize for the inconvenience.,Przepraszamy za wszelkie niedogodności.,给您带来不便，敬请谅解。,client: window texts (uiScriptLocale),new
+c:locale_interface:CAPTCHA_REQUEST_NEW_IMAGE,Request a new code (up to 2 times),Poproś o nowy kod (max 2 razy),更换验证码(最多2次),client: window texts (uiScriptLocale),new
+c:locale_interface:CAPTCHA_TIP1,|cfff58742NOTICE!|r Security check!,|cfff58742UWAGA!|r Kontrola bezpieczeństwa!,|cfff58742注意！|r 需要安全验证,client: window texts (uiScriptLocale) | keep: |c...|r colour codes,new
+c:locale_interface:CAPTCHA_TIP2,A Game Master has requested verification.,Mistrz Gry wymaga weryfikacji poprzez wpisanie,游戏管理员要求进行验证。,client: window texts (uiScriptLocale),new
+c:locale_interface:CAPTCHA_TIP3,Please enter the CAPTCHA code correctly,kodu Captcha. Proszę o jego poprawne,请正确输入验证码，,client: window texts (uiScriptLocale),new
+c:locale_interface:CAPTCHA_TIP4,to continue playing.,wprowadzenie aby móc kontynuować rozgrywkę.,验证通过后即可继续游戏。,client: window texts (uiScriptLocale),new
+c:locale_interface:CAPTCHA_TIP5,Entering an incorrect code may result,Błędne podanie kodu może skutkować,输入错误可能导致,client: window texts (uiScriptLocale),new
+c:locale_interface:CAPTCHA_TIP6,in a permanent account ban.,stałą blokadą konta.,账号被永久封禁。,client: window texts (uiScriptLocale),new
+c:locale_interface:SPRINT_ONBOARDING,Try the Sprint skill!,Sprawdź umiejętność Sprintu!,试试疾跑技能！,client: window texts (uiScriptLocale),new
+c:locale_interface:GM_TARGET_TITLE,GM: Player Preview,,GM玩家资料,client: window texts (uiScriptLocale),new
+c:locale_interface:GM_TARGET_ACCOUNT_PLACEHOLDER,Account: ACCOUNT_NAME),,账号(账号名),client: window texts (uiScriptLocale),new
+c:locale_interface:GM_TARGET_VIEW,Preview,,查看,client: window texts (uiScriptLocale),new
+c:locale_interface:GM_BAN_DURATION,Ban duration,,封禁时长,client: window texts (uiScriptLocale),new
+c:locale_interface:GM_BAN_DAYS_PLACEHOLDER,in days,,单位为天,client: window texts (uiScriptLocale),new
+c:locale_interface:GM_BAN_WHY,WHY?!,,封禁原因,client: window texts (uiScriptLocale),new
+c:locale_interface:GM_BAN_REASON_PLACEHOLDER,Enter a reason...,,请填写原因...,client: window texts (uiScriptLocale),new
+c:locale_interface:GM_BAN_BUTTON,Ban,,封禁,client: window texts (uiScriptLocale),new
+c:locale_interface:GM_CAPTCHA_TIME_PLACEHOLDER,Time left: 30s,,剩余30秒,client: window texts (uiScriptLocale),new
+c:locale_interface:GM_CAPTCHA_PLAYER_PLACEHOLDER,Nick: PLAYER_NAME (pid: |cff5af22c99999|r),,角色名(编号 |cff5af22c99999|r),client: window texts (uiScriptLocale) | keep: |c...|r colour codes,new
+c:locale_interface:GM_CAPTCHA_CODE_PLACEHOLDER,Code: |cffffa826CAPTCHA_CODE|r,,验证码：|cffffa826CAPTCHA_CODE|r,client: window texts (uiScriptLocale) | keep: |c...|r colour codes,new
+c:locale_interface:CAPTCHA_DIALOG_TITLE,Enter the CAPTCHA code,,请输入验证码,client: window texts (uiScriptLocale),new
+c:locale_interface:CAPTCHA_TIME_PLACEHOLDER,Left: 45s,,剩余45秒,client: window texts (uiScriptLocale),new
+c:locale_interface:CAPTCHA_CODE_LABEL,Code:,,验证码,client: window texts (uiScriptLocale),new
+c:locale_interface:CAPTCHA_ATTEMPTS_PLACEHOLDER,Attempts left: 3,,剩余3次,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_WINDOW_TITLE,Item Shop,,商城,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_WINDOW_CURRENCY_DC,DC,,龙币,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_WINDOW_CURRENCY_DM,DM,,龙章,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_WINDOW_BUY_CONFIRM,Confirm purchase,,确认购买,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_WINDOW_BUY_1,Buy 1,,买1个,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_WINDOW_BUY_5,Buy 5,,买5个,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_WINDOW_BUY_10,Buy 10,,买10个,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_ITEM_TITLE_PLACEHOLDER,Enchant Item (Pack of 4),,物品附魔(4个装),client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_ITEM_TIME_PLACEHOLDER,Ends in xxx,,剩余时间待定,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_ITEM_SOLD_OUT,Sold out.,,已售罄,client: window texts (uiScriptLocale),new
+c:locale_interface:BUSY_ACTION_GATHERING_DOTS,Gathering...,,正在采集...,client: window texts (uiScriptLocale),new
+c:locale_interface:CRAFTING_FILTER_DEFAULT,Filter,,筛选,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_MUSIC,Music,,音乐,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SOUND_EFFECTS,Sound effects,,音效,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SCALE_PLACEHOLDER,Scale (1.0),,缩放(1.0),client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_SETTINGS,Settings,,设置,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_RULES,Rules,,游戏规则,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_VERSION_PLACEHOLDER,Version: xxx,,版本待定,client: window texts (uiScriptLocale),new
+c:locale_interface:POTION_RECHARGE_SLOT,Elixir slot,,药剂栏位,client: window texts (uiScriptLocale),new
+c:locale_interface:PRIVATE_SHOP_NAME_PLACEHOLDER,Enter a shop name...,,输入商店名称...,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_TIME_LEFT_PLACEHOLDER,Left 23:59:59,,剩余23时59分59秒,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEM_EXCHANGE_WINDOW_TITLE,Exchange,,兑换,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEM_EXCHANGE_WINDOW_RESULT,Result,,结果,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_BONUSES_BUTTON,Bonuses,,附加属性,client: window texts (uiScriptLocale),new
+c:locale_game_ikashop:IKASHOP_MONEY_INPUT_DIALOG_TITLE,Insert Price,,插入价格,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_QUESTION_DIALOG_CONTINUE_TEXT,Continue,,继续,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_QUESTION_DIALOG_CANCEL_TEXT,Cancel,,取消,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_BOARD_TITLE,Trade Hub,,贸易中心,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_SAFEBOX_OPEN_BUTTON_TEXT,Open Safebox Board,,打开保险箱板,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_PRIVATE_OFFER_OPEN_BUTTON_TEXT,Open Private Offers Board,,打开私有报价界面,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_AUCTION_OPEN_BUTTON_TEXT,Open Auction Board,,公开拍卖平台,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_SEARCH_SHOP_BUTTON_TEXT,Open Search Shop (|Eshortcut/ctrl.tga|e + S),,打开店铺搜索（|Eshortcut/ctrl.tga|e + S）,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_DURATION_INCREASE_BUTTON_TEXT,Restore Duration,,恢复时长,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_CANCEL_SHOP_BUTTON_TEXT,Cancel Shop,,取消商店,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_SHOP_EXPIRED_DURATION,|cFFFF9999|hExhausted duration|r,,|cFFFF9999|h有效期已结束|r,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_INVALID_ITEM_PRICE,Inserted an invalid price.,,输入的价格无效。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_INCREASE_DURATION_NO_MONEY,You don't have enough money to complete the request.,,你的资金不足以完成该请求。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_INCREASE_DURATION_QUESTION,The operation will cost |cFFFFFF99|h{}|r. Do you want to continue?,,本次操作将消耗|cFFFFFF99|h{}|r。确定继续吗？,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_CANNOT_SELL_ITEM,You cannot sell this item.,,你无法出售该物品。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_CANNOT_SELL_ITEM_EXPIRED_SHOP,The store is closed. You cannot sell items.,,商店已经关闭了，无法出售商品。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_CANNOT_SELL_ITEM_NO_SPACE,You have run out of available space. Unable to sell the item.,,你的可用空间已用完。无法出售该物品。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_SELL_ITEM_TOOLTIP,|Eshortcut/mright.tga|e Sell Item,,|Eshortcut/mright.tga|e 出售物品,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_EDIT_ITEM_TOOLTIP,|Eshortcut/mleft.tga|e + |Eshortcut/shift.tga|e Edit Price,,|Eshortcut/mleft.tga|e + |Eshortcut/shift.tga|e 修改价格,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_REMOVE_ITEM_TOOLTIP,|Eshortcut/mright.tga|e Remove Item,,|Eshortcut/mright.tga|e 下架物品,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_CANCEL_SHOP_QUESTION,All items that cannot be placed in your Inventory will be moved to the Shopping Safebox. Do You want to continue?,,所有无法放入背包的物品都会被移动到购物安全箱。你是否要继续？,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_BUSINESS_NO_AUCTION_CREATE_AUCTION_QUESTION,You do not own any auctions. Would you like to create an Auction now?,,你目前没有任何拍卖活动。想要立即创建一项拍卖活动吗？,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SAFEBOX_BOARD_TITLE,Shopping Safebox,,购物储物箱,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SAFEBOX_CLAIM_MONEY_BUTTON_TEXT,Claim Money,,领取资金,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SAFEBOX_CLAIM_ITEMS_BUTTON_TEXT,Claim Items,,领取物品,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SAFEBOX_CLAIM_ITEM_TOOLTIP,|Eshortcut/mleft.tga|e Claim Item,,|Eshortcut/mleft.tga|e 领取物品,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_SAFEBOX_CLAIM_ALL_ITEMS_QUESTION,Do you want to transfer all items to your inventory?,,你希望将所有物品转移到你的背包中吗？,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_AUCTION_BOARD_TITLE,Auction,,拍卖,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_AUCTION_CREATE_BOARD_TITLE,Select Item,,选择物品,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_AUCTION_CREATE_REMOVE_ITEM,|Eshortcut/mleft.tga|e Remove Item,,|Eshortcut/mleft.tga|e 移除物品,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_ACUTION_CREATE_CREATE_BUTTON,Create,,创建,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_ACUTION_CANCEL_AUCTION_BUTTON,Cancel,,取消,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_AUCTION_CANNOT_CANCEL,You cannot cancel the auction if it has received bids.,,如果拍卖已经开始，那么是无法取消此次拍卖的。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_AUCTION_CANCEL_AUCTION_QUESTION,The item will be transferred to the Shopping Safebox. Are you sure you want to close the auction?,,该物品将被转移到购物安全箱。你确定要关闭拍卖吗？,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_AUCTION_MIN_BID,Min. Raise,,最低提款额,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_MY_AUCTION_CREATION_DURATION,|cFFFFFF88Three Days|h|r,,|cFFFFFF88三天|h|r,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_DATETIME_TODAY,Today {:02d}:{:02d},,今天 {:02d}:{:02d},client: offline shop and market | keep: {:02d},new
+c:locale_game_ikashop:IKASHOP_DATETIME_YESTERDAY,Yesterday {:02d}:{:02d},,昨天 {:02d}:{:02d},client: offline shop and market | keep: {:02d},new
+c:locale_game_ikashop:IKASHOP_DATETIME_TOMORROW,Tomorrow {:02d}:{:02d},,明天：{:02d}:{:02d},client: offline shop and market | keep: {:02d},new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_BOARD_TITLE,Search Shop,,搜索店铺,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_SEARCH_BUTTON_TEXT,Search,,搜索,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_AUCTION_LIST_BUTTON_TEXT,Auctions,,拍卖,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_HISTORY_BUTTON_TEXT,History,,历史,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_RESET_FILTER_BUTTON_TEXT,Cancel Filters,,取消筛选条件,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_HEADER,Type,,打字/输入,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_HEADER,Sub-type,,子类型,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_SELECT_AN_ELEMENT,Select...,,选择……,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_WEAPON,Weapon,,武器,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_ARMOR,Armor,,盔甲,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_JEWEL,Jewel,,珠宝,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_COSTUME,Costume,,服装,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_PET,Pet,,宠物,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_MOUNT,Mount,,坐骑,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_ALCHEMY,Alchemy,,炼金术,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_BOOK,Book,,书籍,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_STONE,Stone,,石头,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_MINERALS,Mineral,,矿石,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_TYPE_FISH,Fish,,鱼,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_SWORD,Sword,,短刀,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_TWOHANDED,Two Hand Sword,,双手持剑,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_BLADE,Blade,,刀片,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_DAGGER,Dagger,,匕首,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_BOW,Bow,,木弓,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_BELL,Bell,,铃铛,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_FAN,Fan,,白扇,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_WEAPON_CLAW,Claw,,爪子,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_WARRIOR,Warrior Armor,,猛将装甲,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_SURA,Sura Armor,,修罗装甲,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_ASSASSIN,Ninja Armor,,刺客护甲,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_SHAMAN,Shaman Armor,,神女护甲,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_ARMOR_WOLFMAN,Wolfman Armor,,狼人装甲,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_HELM,Helm,,头盔,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_SHIELD,Shield,,盾牌,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_EAR,Earrings,,耳环,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_NECK,Necklace,,项链,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_WRIST,Wrist,,手腕,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_JEWEL_SHOES,Shoes,,鞋子,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_COSTUME_BODY,Body,,身体,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_COSTUME_WEAPON,Weapon,,武器,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_COSTUME_HAIR,Hairs,,毛发,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_COSTUME_SASH,Sash,,腰带,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_PET_EGGS,Eggs,,鸡蛋,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_SUBTYPE_PET_SEALS,Seal,,盖章,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_PRICE_MIN_HEADER,Price Min:,,最低价格：,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_PRICE_MAX_HEADER,Price Max:,,价格上限：,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_LEVEL_MIN_HEADER,Lv. Min:,,最低等级：,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_LEVEL_MAX_HEADER,Lv. Max:,,LV. 马克斯：,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_SASH_ABSORB_HEADER,Sash Abs.:,,萨什·阿布斯：,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ALCHEMY_GRADE_HEADER,Alchemy Grade:,,炼金术等级：,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_SASH_GRADE_VALUE0,10% or more,,10%及以上,client: offline shop and market | keep: % o,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_SASH_GRADE_VALUE1,15% or more,,15%及以上,client: offline shop and market | keep: % o,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_SASH_GRADE_VALUE2,20% or more,,20%及以上,client: offline shop and market | keep: % o,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_SASH_GRADE_VALUE3,25% only,,仅25%,client: offline shop and market | keep: % o | shown as written: % is a percent sign here,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_DRAGON_SOUL_GRADE_NORMAL,Normal,,正常,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_DRAGON_SOUL_GRADE_BRILLIANT,Brillant,,才华横溢,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_DRAGON_SOUL_GRADE_RARE,Rare,,稀有物品,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_DRAGON_SOUL_GRADE_ANCIENT,Ancient,,古代,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_DRAGON_SOUL_GRADE_LEGENDARY,Legendary,,传奇人物,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_BUY_BUTTON_TEXT,Buy,,购买,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_OFFER_BUTTON_TEXT,Offer,,报价,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_OPEN_SHOP_BUTTON_TEXT,Open Shop,,打开商店,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_OPEN_AUCTION_BUTTON_TEXT,Open Auction,,公开拍卖,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_NO_FILTER_USED,Use at least one filter to start the search.,,至少使用一种过滤器来进行搜索。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_ITEM_NAME_AUCTION,(Auction),,（拍卖）,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_HISTORY_WHAT_FORMAT,Searched Name : |cFFFFFF99|h{}|r (found {} items),,搜索名称为|cFFFFFF99|h{}|r，共找到{}件物品,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_SEARCH_SHOP_HISTORY_INFO_BUTTON_TEXT,Show Filter Informations,,显示过滤信息,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SHOP_NAME_FORMAT,{}'s Shop,,{}的商店,client: offline shop and market | keep: {},new
+c:locale_game_ikashop:IKASHOP_SHOP_GUEST_BUY_ITEM_TOOLTIP,|Eshortcut/mleft.tga|e Buy,,|Eshortcut/mleft.tga|e 购买,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_SHOP_GUEST_EXPIRED,The shop is no longer available.,,该商店已经不再营业了。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SHOP_GUEST_OFFER_ITEM_TOOLTIP,|Eshortcut/shift.tga|e + |Eshortcut/mleft.tga|e Private Offer,,|Eshortcut/shift.tga|e + |Eshortcut/mleft.tga|e 私下出价,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_SHOP_GUEST_BUY_ITEM_QUESTION,Do you want to buy |cFFFFFF99|h{}|r sold at |cFFFFFF99|h{}|r?,,确定购买|cFFFFFF99|h{}|r吗？售价为|cFFFFFF99|h{}|r。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_SHOP_GUEST_INVALID_OFFER_PRICE,You entered an invalid price.,,你输入的价格无效，请重新输入正确的价格。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SHOP_GUEST_OFFER_MUST_BE_LOWER_THAN_PRICE,The bid must be lower than the sale price.,,出价必须低于出售价格。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SHOP_GUEST_OFFER_MUST_BE_HIGHER_THAN_PCT_OF_PRICE,The bid cannot be lower than |cFFFFFF99|h{}%|r of the sale price.,,出价不得低于售价的|cFFFFFF99|h{}%|r。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_SHOP_GUEST_OFFER_NOT_ENOUGH_MONEY,You do not have enough money to offer this amount.,,你的资金不足以支付这笔款项。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SHOP_GUEST_MAKE_OFFER_ITEM_PRICE_TOO_LOW,Cannot make private offers for item that costs less than 10.000 yangs.,,"售价低于10,000金币的物品无法私下出价。",client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_ACUTION_GUEST_RAISE_AUCTION_BUTTON,Raise,,提高,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_AUCTION_GUEST_MIN_RAISE_REQUIRED,You cannot offer less than the min. raise.,,你提供的金额不得低于最低筹集金额。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_AUCTION_GUEST_NOT_ENOUGH_MONEY,You do not have enough money to offer this amount.,,你的资金不足以支付这笔款项。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_AUCTION_GUEST_NAME_FORMAT,{}'s Auction,,{}拍卖会,client: offline shop and market | keep: {},new
+c:locale_game_ikashop:IKASHOP_AUCTION_LIST_BOARD_TITLE,Auction List,,拍卖列表,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_OFFER_LIST_BOARD_TITLE,Offer List,,提供列表,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_OFFER_LIST_DENY_OFFER_BUTTON_TEXT,Deny,,拒绝,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_OFFER_LIST_CANCEL_OFFER_BUTTON_TEXT,Cancel,,取消,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_OFFER_LIST_ACCEPT_OFFER_BUTTON_TEXT,Accept,,接受,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_OFFER_LIST_ACCEPT_OFFER_QUESTION,By accepting the offer you will receive the price offered in exchange for the item. Do you want to accept the offer?,,接受这个报价后，你将获得所报价金额的物品。你是否希望接受这个报价？,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_OFFER_LIST_CANCEL_OFFER_QUESTION,The offer will be deleted. Do you want to continue?,,该报价将被删除。你是否希望继续操作？,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_GENERIC_LIST_EMPTY_HEADER,The list is Empty.,,列表为空。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_HISTORY_FILTER_LIST_BOARD_TITLE,Filters History,,过滤历史记录,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_SAFEBOX_RECV_ITEM,Item inserted into the shopping safebox.,,物品被放入了购物保险箱里。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_PRIVATE_OFFER_CREATED,Offer successfully created.,,提交成功。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_DO_NOW,You cannot perform this operation right now.,,你目前无法执行此操作。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_CREATE_SHOP_ON_WRONG_PLACE,You cannot create a shop in this place.,,在这个地方是无法创建商店的。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_GENERIC_ERROR,Something went wrong. (Generic error),,出现了一些问题。（通用错误信息）,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_BUY_NOT_ENOUGH_MONEY,You do not have enough yang to complete the purchase.,,你的金币数量不足以完成购买。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_BUY_PRICE_CHANGED,"The price has been changed, please check the new price and try again.",,价格已经发生变化，请查看新的价格后再进行购买。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_MOVE_CLOSED_SHOP,You cannot move a closed shop.,,你不能关闭一家商店。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_ADD_USED_ITEM,This item is not available for sale at this time.,,该物品目前无法出售。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_ADD_SEALED_ITEM,This item is not available for sale at this time.,,该物品目前无法出售。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_SEARCH_COOLDOWN_STILL_ACTIVED,Wait 5 seconds between searches.,,每次搜索之间请等待5秒钟。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CREATE_OFFER_COOLDOWN_STILL_ACTIVED,Wait 10 seconds between one offer created and another.,,在创建每个报价之间，请等待10秒钟。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_SAFEBOX_CANNOT_GET_ITEM,You do not have enough space to collect the item.,,你的存储空间不足以存放该物品。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_CREATE_AUCTION_WRONG_PLACE,You cannot create an auction in this place.,,在这个地方是无法创建拍卖活动的。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_CREATE_AUCTION_ITEM_SEALED,This item is not available for sale at this time.,,该物品目前无法出售。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_PLEASE_SLOW_DOWN,Too many actions in a short time. Please wait a while and try again.,,短时间内执行了过多的操作。请稍后再试。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_PENDING_PRIVATE_OFFER_LIMIT,You have reached the limit of pending private offers.,,你已达到接受私人报价的最大数量限制。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_PENDING_PRIVATE_OFFER_ALREADY_EXIST,You have already made an offer for this item.,,你已经对该物品提出了报价。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_SAFEBOX_FULL,Your shopping safebox is too full. To proceed you must first lighten it.,,你的购物储物箱已经装得太满了。为了继续操作，你必须先将其中的物品取出。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_SERVER_POPUP_MESSAGE_CANNOT_RAISE_OVER_YOURSELF,You are already the highest bidder in this auction.,,你已经是这次拍卖中出价最高的人了。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_PRO_SHOP_GUEST_BUY_ALL_ITEM_TOOLTIP,|Eshortcut/ctrl.tga|e + |Eshortcut/mleft.tga|e Buy all those at this price,,|Eshortcut/ctrl.tga|e + |Eshortcut/mleft.tga|e 买下此价格的全部物品,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_SHOP_GUEST_BUY_ALL_ITEMS_QUESTION,Do you want to buy all |cFFFFFF99|h{}|r sold at |cFFFFFF99|h{}|r?,,确定购买所有售价符合条件的|cFFFFFF99|h{}|r吗？单价为|cFFFFFF99|h{}|r。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_BOARD_TITLE,Notifications,,通知/提示信息,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_SELLER_SOLD_ITEM,You sold |cFFFFFF99|h{}|r for |cFFFFFF99|h{}|r.,,你出售了|cFFFFFF99|h{}|r，获得|cFFFFFF99|h{}|r。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_SELLER_NEW_OFFER_ON_ITEM,You have received an offer for |cFFFFFF99|h{}|r.,,有人为你的|cFFFFFF99|h{}|r出价了。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_SELLER_SHOP_EXPIRED,Your shop has been closed!,,你的商店已经关闭了！,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_SELLER_ITEM_EXPIRED,Your |cFFFFFF99|h{}|r has expired and has been removed from your shop.,,|cFFFFFF99|h{}|r已过期并下架。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_SELLER_AUCTION_NEW_OFFER,Your auction of |cFFFFFF99|h{}|r has received a new bid.,,你的拍品|cFFFFFF99|h{}|r收到新出价。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_SELLER_AUCTION_EXPIRED,Your auction of |cFFFFFF99|h{}|r has expired.,,你的拍品|cFFFFFF99|h{}|r已到期。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_SELLER_AUCTION_SOLD,Your |cFFFFFF99|h{}|r auction has ended. |cFFFFFF99|h{}|r purchased the item for |cFFFFFF99|h{}|r yangs.,,拍品|cFFFFFF99|h{}|r竞拍结束，|cFFFFFF99|h{}|r以|cFFFFFF99|h{}|r金币购得。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_SELLER_OFFER_CANCELLED,The offer for |cFFFFFF99|h{}|r was cancelled by the bidder.,,买家已取消对|cFFFFFF99|h{}|r的报价。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_BUYER_OFFER_DENIED,Your offer of |cFFFFFF99|h{}|r for |cFFFFFF99|h{}|r was rejected by the seller.,,报价|cFFFFFF99|h{}|r购买|cFFFFFF99|h{}|r，已被卖家拒绝。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_BUYER_OFFER_ACCEPTED,Your offer of |cFFFFFF99|h{}|r for |cFFFFFF99|h{}|r has been accepted.,,报价|cFFFFFF99|h{}|r购买|cFFFFFF99|h{}|r，已被接受。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_BUYER_OFFER_EXPIRED,Your offer of |cFFFFFF99|h{}|r for |cFFFFFF99|h{}|r has been canceled.,,报价|cFFFFFF99|h{}|r购买|cFFFFFF99|h{}|r，已取消。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_BUYER_AUCTION_BUY,You won the auction of |cFFFFFF99|h{}|r by paying |cFFFFFF99|h{}|r.,,你拍下|cFFFFFF99|h{}|r，支付|cFFFFFF99|h{}|r。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_BUYER_AUCTION_RAISE,|cFFFFFF99|h{}|r has outbid you for |cFFFFFF99|h{}|r.,,|cFFFFFF99|h{}|r对|cFFFFFF99|h{}|r的出价已超过你。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_NOTIFICATION_BUYER_AUCTION_LOST,|cFFFFFF99|h{}|r won the auction of |cFFFFFF99|h{}|r for |cFFFFFF99|h{}|r.,,|cFFFFFF99|h{}|r拍下|cFFFFFF99|h{}|r，成交价|cFFFFFF99|h{}|r。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_BUSINESS_NOTIFICATION_OPEN_BUTTON_TEXT,Open Notification Board,,打开通知,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_PRO_BUSINESS_REMOVE_ALL_SIMILAR_ITEM_TOOLTIP,|Eshortcut/mright.tga|e + |Eshortcut/ctrl.tga|e Remove all similar Items,,|Eshortcut/mright.tga|e + |Eshortcut/ctrl.tga|e 下架全部同类物品,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_BUSINESS_REMOVE_ALL_SIMILAR_ITEMS_QUESTION,All |cFFFFFF99|h{}|r will be moved to Inventory or Shopping Safebox. Do You want to continue?,,所有|cFFFFFF99|h{}|r将移至背包或商店保管箱。确定继续吗？,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_BUSINESS_EDIT_ALL_SIMILAR_ITEM_TOOLTIP,|Eshortcut/mleft.tga|e + |Eshortcut/ctrl.tga|e Edit Price of all similar Items.,,|Eshortcut/mleft.tga|e + |Eshortcut/ctrl.tga|e 修改全部同类物品的价格,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_PRO_SHOP_RANGE_VIEW_HEADER,Shop view,,查看商店,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_PRO_BUSINESS_MOVE_SHOP_BUTTON_TEXT,Shop Repositioning,,移动商店,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_PRO_BUSINESS_MOVE_SHOP_NO_MONEY,You don't have enough money.,,余额不足。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_PRO_BUSINESS_MOVE_SHOP_QUESTION,Do you want to move the shop to your current location? The operation will cost |cFFFFFF99|h{}|r.,,确定将店铺迁到你所在的位置吗？本次迁移需花费|cFFFFFF99|h{}|r。,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_PRICE_AVERAGE_REQUESTING,Average Price: |cFF99FF99|hRequesting...|r,,均价 |cFF99FF99|h查询中...|r,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_PRICE_AVERAGE_NOT_AVAILABLE,Average Price: |cFFFF9999|hNot available|r,,均价 |cFFFF9999|h暂无数据|r,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_PRICE_AVERAGE_VALUE,Average Price: |cFFFFFF99|h{}|r,,平均价格：|cFFFFFF99|h{}|r,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_PRICE_AVERAGE_EMOJI,|Eikashop/ultimate/average.png|e |cFFFFFF99|h{}|r,,|Eikashop/ultimate/average.png|e |cFFFFFF99|h{}|r,client: offline shop and market | keep: {}; |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_PRICE_AVERAGE_NOT_AVAILABLE_EMOJI,|Eikashop/ultimate/average.png|e |cFFFF9999|hUnknown|r,,|Eikashop/ultimate/average.png|e |cFFFF9999|h未知|r,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_SHOP_SKIN_BOARD_TITLE,Shop Decorations,,商店装饰,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_SHOP_SKIN_NAME,Shop Decoration n.{},,商店装饰编号{},client: offline shop and market | keep: {},new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_SHOP_SKIN_USAGE_QUESTION,Using it the item will be destroyed and change the appearance of your shop for 15 days. Do you want to continue?,,使用后消耗该物品，商店外观将改变15天。确定继续？,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_SHOP_PRIVATE_KEY_MULTIUSE_TOOLTIP,|Eshortcut/mright.tga|e + |Eshortcut/ctrl.tga|e Use x10,,|Eshortcut/mright.tga|e + |Eshortcut/ctrl.tga|e 连续使用 10 次,client: offline shop and market | keep: |c...|r colour codes,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_PREMIUM_AFFECT_DESCRIPTION,Search Shop Premium,,高级商店搜索,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_SORT_BY_PRICE_CHECKBOX,Sort by price,,按价格排序,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_SORT_BY_PRICE_PREMIUM_FEATURE,The Search Shop Premium is required to use this feature.,,此功能需要开通高级商店搜索。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_PRIVATE_SHOP_KEY_SHOP_FULL_UNLOCKED,You have already unlocked all the slots in the shop.,,全部商店栏位已解锁。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_SEARCH_SHOP_PREMIUM_ALREADY_ACTIVE,Search Shop Premium is already active.,,高级商店搜索已生效。,client: offline shop and market,new
+c:locale_game_ikashop:IKASHOP_ULTIMATE_NOTIFICATION_SELLER_DECORATION_EXPIRED,Your |cFFFFFF99|hShop Decoration|r is expired.,,|cFFFFFF99|h商店装饰|r已过期。,client: offline shop and market | keep: |c...|r colour codes,new
+c:wiki_game:WIKI_100,Level 101+,Poziom 101+,101级以上,client: the in-game Wiki,new
+c:wiki_game:WIKI_1_75,Lv 1-75,Poziom 1-75,1至75级,client: the in-game Wiki,new
+c:wiki_game:WIKI_76_100,Lv 76-100,Poziom 76-100,76至100级,client: the in-game Wiki,new
+c:wiki_game:WIKI_ACCESSORIES,Accessories,Biżuteria i pasy,饰品,client: the in-game Wiki,new
+c:wiki_game:WIKI_ALCHEMY,Dragon Stone Alchemy,Alchemia,龙魂炼金,client: the in-game Wiki,new
+c:wiki_game:WIKI_ALCHEMY_NOTE,"The Alchemist and the Dragon Stone window (refining, upgrading)","Alchemik i okno Smoczych Kamieni (szlifowanie, ulepszanie)",炼金术士与龙魂界面(精炼、升级),client: the in-game Wiki,new
+c:wiki_game:WIKI_ALL,All,Wszystkie,全部,client: the in-game Wiki,new
+c:wiki_game:WIKI_ALL_CLASSES,All classes,Wszystkie,全职业,client: the in-game Wiki,new
+c:wiki_game:WIKI_ALL_ITEMS,Items,Przedmioty,物品,client: the in-game Wiki,new
+c:wiki_game:WIKI_AVAIBLE_AT,Available from,Dostępny u,获取条件,client: the in-game Wiki,new
+c:wiki_game:WIKI_BACK,Back,Wstecz,返回,client: the in-game Wiki,new
+c:wiki_game:WIKI_BIOLOG,Biolog,Biolog,生物学家,client: the in-game Wiki,new
+c:wiki_game:WIKI_BOSSES,Bosses,Bossowie,首领,client: the in-game Wiki,new
+c:wiki_game:WIKI_BOSSES_EVENT,Event Bosses,Bossowie eventowi,活动首领,client: the in-game Wiki,new
+c:wiki_game:WIKI_CATEGORY,Category,Kategoria,类别,client: the in-game Wiki,new
+c:wiki_game:WIKI_CHESTS,Chests,Skrzynie,宝箱,client: the in-game Wiki,new
+c:wiki_game:WIKI_CHESTS_ALTERNATIVE,Alternative chests,Pozostałe skrzynie,其他宝箱,client: the in-game Wiki,new
+c:wiki_game:WIKI_CHESTS_BOSS,Boss chests,Skrzynie bossów,首领宝箱,client: the in-game Wiki,new
+c:wiki_game:WIKI_CHESTS_EVENT,Event chests,Skrzynie eventowe,活动宝箱,client: the in-game Wiki,new
+c:wiki_game:WIKI_CHEST_ALL,all at once,wszystko naraz,全部获得,client: the in-game Wiki,new
+c:wiki_game:WIKI_CHEST_ONE,one at random,losowo jeden,随机获得一项,client: the in-game Wiki,new
+c:wiki_game:WIKI_COMMON_NOTE,"This lists assigned mob drops. Other drops depend on level, rank, quests and world settings.","Lista obejmuje drop przypisany potworowi. Inny drop zależy od poziomu, rangi, zadań i ustawień świata.",这里只列专属掉落。其他掉落受等级、品阶、任务和世界设置影响。,client: the in-game Wiki,new
+c:wiki_game:WIKI_CONTENTS,Contents,Zawartość,内含物品,client: the in-game Wiki,new
+c:wiki_game:WIKI_CONTENT_INFO,Content of %s,Zawartość: %s,%s的内容,client: the in-game Wiki | keep: %s,new
+c:wiki_game:WIKI_COSTUME,Costume,Kostiumy,时装,client: the in-game Wiki,new
+c:wiki_game:WIKI_COSTUMES,Costumes,Kostiumy,时装,client: the in-game Wiki,new
+c:wiki_game:WIKI_COSTUME_HAIR,Hair,Fryzury,发型,client: the in-game Wiki,new
+c:wiki_game:WIKI_COSTUME_SASH,Sash,Szarfa,肩带,client: the in-game Wiki,new
+c:wiki_game:WIKI_CREDIT,Wiki: Kiciamol | Metin2 Singleplayer,Wiki: Kiciamol | Metin2 Singleplayer,倚天2单机版 · 游戏百科,client: the in-game Wiki,new
+c:wiki_game:WIKI_DAMAGE,Damage: %d - %d,Obrażenia: %d - %d,伤害 %d - %d,client: the in-game Wiki | keep: %d %d,new
+c:wiki_game:WIKI_DROP,Drop,Drop,掉落,client: the in-game Wiki,new
+c:wiki_game:WIKI_DROPLIST_INFO,Droplist of %s,Drop z: %s,%s的掉落,client: the in-game Wiki | keep: %s,new
+c:wiki_game:WIKI_DROP_COUNT,%d items,%d przedmiotów,共%d件,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_DS_ADD,Additional (%d-%d drawn from the list):,Dodatkowe (losowo %d-%d z listy):,额外奖励(抽取%d至%d项),client: the in-game Wiki | keep: %d %d,new
+c:wiki_game:WIKI_DS_BASIC,Basic (always):,Podstawowe (zawsze):,必得奖励,client: the in-game Wiki,new
+c:wiki_game:WIKI_DS_BONUS,Bonuses,Bonusy,附加属性,client: the in-game Wiki,new
+c:wiki_game:WIKI_DS_NO_ADD,Additional: none at this grade,Dodatkowe: brak na tej klasie kamienia,当前品阶无额外奖励,client: the in-game Wiki,new
+c:wiki_game:WIKI_DS_RANGE,value +0 > +%d,wartość +0 > +%d,数值 +0 至 +%d,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_DS_STEP,step %d,stopień %d,第%d步,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_EQUIPMENT,Equipment,Ekwipunek,装备,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_ARMOR,Armor,Zbroje,防具,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_BELT,Belt,Pasy,腰带,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_BRACELET,Bracelet,Bransolety,手镯,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_EARRING,Earrings,Kolczyki,耳环,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_HELMET,Helmets,Hełmy,头盔,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_NECKLACE,Necklace,Naszyjniki,项链,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_SHIELD,Shields,Tarcze,盾牌,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_SHOES,Shoes,Buty,鞋子,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_TALISMAN,Talisman,Talizmany,护符,client: the in-game Wiki,new
+c:wiki_game:WIKI_EQUIPMENT_WEAPONS,Weapons,Bronie,武器,client: the in-game Wiki,new
+c:wiki_game:WIKI_EXP,Experience,Doświadczenie,经验值,client: the in-game Wiki,new
+c:wiki_game:WIKI_EXPAND,Expand,Powiększ,展开,client: the in-game Wiki,new
+c:wiki_game:WIKI_FOOTER,Base chances from the server files - Ctrl+Alt+RMB opens the page in the browser,Szanse bazowe z plików serwera · Ctrl+Alt+PPM otwiera stronę w przeglądarce,服务器基础概率。按Ctrl+Alt+右键可在浏览器查看。,client: the in-game Wiki,new
+c:wiki_game:WIKI_GOLD_EXP,Yang: %d - %d | EXP: %d,Yang: %d - %d | EXP: %d,金币 %d - %d | 经验 %d,client: the in-game Wiki | keep: %d %d %d,new
+c:wiki_game:WIKI_HP,Max. HP: %d,Maks. PZ: %d,生命上限 %d,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_IMPROVEMENT_INFO,Improvement info by %s,Ulepszanie: %s,%s的强化资料,client: the in-game Wiki | keep: %s,new
+c:wiki_game:WIKI_ITEMSHOP,ItemShop,ItemShop,商城,client: the in-game Wiki,new
+c:wiki_game:WIKI_ITEMSHOP_DROP,%s - %s,%s - %s,%s - %s,client: the in-game Wiki | keep: %s %s,new
+c:wiki_game:WIKI_ITEM_NAME,Item Name,Nazwa przedmiotu,物品名称,client: the in-game Wiki,new
+c:wiki_game:WIKI_JOB_ASSASSIN,Ninja,Ninja,刺客,client: the in-game Wiki,new
+c:wiki_game:WIKI_JOB_SHAMAN,Shaman,Szaman,神女,client: the in-game Wiki,new
+c:wiki_game:WIKI_JOB_SURA,Sura,Sura,修罗,client: the in-game Wiki,new
+c:wiki_game:WIKI_JOB_WARRIOR,Warrior,Wojownik,猛将,client: the in-game Wiki,new
+c:wiki_game:WIKI_LEVEL_MOB_TEXT,Level %d,Poziom %d,%d级,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_LEVEL_SHORT,Level %d,Poziom %d,%d级,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_LEVEL_TEXT,Level %d - Refine Range %d~%d,Poziom %d - zakres ulepszeń %d~%d,%d级 强化%d至%d,client: the in-game Wiki | keep: %d %d %d,new
+c:wiki_game:WIKI_LEVEL_TEXT2,Level %d~%d - Refine Range %d~%d,Poziom %d~%d - zakres ulepszeń %d~%d,%d至%d级 强化%d至%d,client: the in-game Wiki | keep: %d %d %d %d,new
+c:wiki_game:WIKI_LIVES_ON,Found on:,Występuje:,所在地图,client: the in-game Wiki,new
+c:wiki_game:WIKI_LOAD_ERROR,Cannot open Wikipedia. Error details were saved to syserr.txt.,Nie można otworzyć Wikipedii. Szczegóły błędu zapisano w syserr.txt.,无法打开百科，详情已记入syserr.txt。,client: the in-game Wiki,new
+c:wiki_game:WIKI_METINSTONE,Metinstone,Kamienie Metin,陨石,client: the in-game Wiki,new
+c:wiki_game:WIKI_MOB_NAME,Mob Name,Nazwa potwora,怪物名称,client: the in-game Wiki,new
+c:wiki_game:WIKI_MONSTER,Monster,Potwory,怪物,client: the in-game Wiki,new
+c:wiki_game:WIKI_MOUNT,Mount,Wierzchowce,坐骑,client: the in-game Wiki,new
+c:wiki_game:WIKI_NO_DROP,No drop of its own - only the common drop by level.,Brak własnego dropu - tylko wspólny drop z poziomu.,没有专属掉落，仅按等级提供通用掉落。,client: the in-game Wiki,new
+c:wiki_game:WIKI_ORIGIN,Origin,Pochodzenie,来源,client: the in-game Wiki,new
+c:wiki_game:WIKI_ORIGIN_TITLE,Where to get it,Skąd zdobyć,获取方式,client: the in-game Wiki,new
+c:wiki_game:WIKI_OTHER_DROP_WAY,Other acquisition paths,Pozostałe sposoby zdobycia,其他来源,client: the in-game Wiki,new
+c:wiki_game:WIKI_PET,Pet,Zwierzaki,宠物,client: the in-game Wiki,new
+c:wiki_game:WIKI_REFINE_COST,Cost: %d Yang | Chance: %d%%,Koszt: %d Yang | Szansa: %d%%,费用 %d金币 | 成功率 %d%%,client: the in-game Wiki | keep: %d %d,new
+c:wiki_game:WIKI_REFINE_UNKNOWN,Recipe data is unavailable.,Brak danych o tej recepturze.,暂无配方数据。,client: the in-game Wiki,new
+c:wiki_game:WIKI_RESET,Clear,Wyczyść,清空,client: the in-game Wiki,new
+c:wiki_game:WIKI_RESULTS,Results: %d,Wyniki: %d,共%d条结果,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_SEARCH,Search,Szukaj,搜索,client: the in-game Wiki,new
+c:wiki_game:WIKI_SEARCH_HINT,Search...,Szukaj...,搜索...,client: the in-game Wiki,new
+c:wiki_game:WIKI_SECTION_ITEMS,ITEMS,PRZEDMIOTY,物品,client: the in-game Wiki,new
+c:wiki_game:WIKI_SECTION_WORLD,WORLD,ŚWIAT,世界,client: the in-game Wiki,new
+c:wiki_game:WIKI_SHINING,Shining,Efekty,光效,client: the in-game Wiki,new
+c:wiki_game:WIKI_SHRINK,Shrink,Pomniejsz,收起,client: the in-game Wiki,new
+c:wiki_game:WIKI_SNAPSHOT_NOTE,Wiki data comes with the client. Target and chest drop previews use the current world.,Dane Wiki z paczki klienta. Podgląd dropu w oknie celu i skrzyni uwzględnia bieżący świat.,百科使用客户端数据，目标和宝箱掉落预览使用当前世界数据。,client: the in-game Wiki,new
+c:wiki_game:WIKI_SORT,Sort:,Sortuj:,排序,client: the in-game Wiki,new
+c:wiki_game:WIKI_SORT_LEVEL,level,poziom,等级,client: the in-game Wiki,new
+c:wiki_game:WIKI_SORT_NAME,name,nazwa,名称,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_CHEST,Chest,Skrzynia,宝箱,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_COMMON,Rank and level dependent drop,Drop zależny od rangi i poziomu,按品阶和等级掉落,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_CRAFT,Crafting,Wytwarzanie,制作,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_FISHING,Fishing,Łowienie ryb,钓鱼,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_ITEMSHOP,ItemShop,ItemShop,商城,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_MOB,Monster,Potwór,怪物,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_QUEST,Quest or reward,Zadanie lub nagroda,任务或奖励,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_REFINE,Refining,Ulepszanie,强化,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_SHOP,NPC shop,Sklep NPC,商人出售,client: the in-game Wiki,new
+c:wiki_game:WIKI_STATICS_INFO,Statistics: %s,Statystyki: %s,统计 %s,client: the in-game Wiki | keep: %s,new
+c:wiki_game:WIKI_STATICS_INFO_DEFENSES,Defenses:,Odporności:,防御,client: the in-game Wiki,new
+c:wiki_game:WIKI_STATICS_INFO_DMG,Min. Dmg:%d | Max. Dmg:%d | Max HP: %d,Min. obrażenia: %d | Maks. obrażenia: %d | Maks. PZ: %d,最低伤害%d | 最高伤害%d | 生命上限%d,client: the in-game Wiki | keep: %d %d %d,new
+c:wiki_game:WIKI_STATICS_INFO_TYPE,Genus: %s | Sub-genus: %s,Rodzaj: %s | Podrodzaj: %s,种族 %s | 亚种 %s,client: the in-game Wiki | keep: %s %s,new
+c:wiki_game:WIKI_STATICS_INFO_YNG,Min. Yang:%d | Max. Yang:%d | EXP: %d,Min. Yang: %d | Maks. Yang: %d | EXP: %d,最少金币%d | 最多金币%d | 经验%d,client: the in-game Wiki | keep: %d %d %d,new
+c:wiki_game:WIKI_STAT_EXP,Exp,Dośw.,经验,client: the in-game Wiki,new
+c:wiki_game:WIKI_STAT_HP,HP,PŻ,生命,client: the in-game Wiki,new
+c:wiki_game:WIKI_STAT_LEVEL,Level,Poziom,等级,client: the in-game Wiki,new
+c:wiki_game:WIKI_STAT_SOURCES,Sources,Źródła,来源,client: the in-game Wiki,new
+c:wiki_game:WIKI_STAT_YANG,Yang,Yang,金币,client: the in-game Wiki,new
+c:wiki_game:WIKI_SYSTEMS,Systems,Systemy,系统,client: the in-game Wiki,new
+c:wiki_game:WIKI_TAG_BOSS,BOSS,BOSS,首领,client: the in-game Wiki,new
+c:wiki_game:WIKI_TAG_KING,KING,KRÓL,王者,client: the in-game Wiki,new
+c:wiki_game:WIKI_TAG_METIN,METIN,METIN,陨石,client: the in-game Wiki,new
+c:wiki_game:WIKI_TAG_MINIBOSS,MINIBOSS,MINIBOSS,小首领,client: the in-game Wiki,new
+c:wiki_game:WIKI_TITLE,Wiki System,Wikipedia,游戏百科,client: the in-game Wiki,new
+c:wiki_game:WIKI_TYPE_ACCESSORY,Jewellery,Biżuteria,首饰,client: the in-game Wiki,new
+c:wiki_game:WIKI_TYPE_ALCHEMY,Alchemy,Alchemia,炼金,client: the in-game Wiki,new
+c:wiki_game:WIKI_TYPE_ARMOR,Equipment,Ekwipunek,装备,client: the in-game Wiki,new
+c:wiki_game:WIKI_TYPE_CHEST,Chest,Skrzynia,宝箱,client: the in-game Wiki,new
+c:wiki_game:WIKI_TYPE_COSTUME,Costume,Kostium,时装,client: the in-game Wiki,new
+c:wiki_game:WIKI_TYPE_QUEST,Quest item,Przedmiot questowy,任务物品,client: the in-game Wiki,new
+c:wiki_game:WIKI_TYPE_UNIQUE,Unique,Unikat,特殊物品,client: the in-game Wiki,new
+c:wiki_game:WIKI_TYPE_USE,Usable,Używalny,可使用,client: the in-game Wiki,new
+c:wiki_game:WIKI_TYPE_WEAPON,Weapon,Broń,武器,client: the in-game Wiki,new
+c:wiki_game:WIKI_UNAVAILABLE,Wikipedia requires a complete client update.,Wikipedia wymaga pełnej aktualizacji klienta.,请完整更新客户端后使用百科。,client: the in-game Wiki,new
+c:wiki_game:WIKI_UNAVAILABLE_TEXT,The Costumes section is not available yet.,Sekcja Kostiumy jest na razie niedostępna.,时装分类尚未开放。,client: the in-game Wiki,new
+c:wiki_game:WIKI_UNAVAILABLE_TITLE,Unavailable,Niedostępne,不可用,client: the in-game Wiki,new
+c:wiki_game:WIKI_UNKOWN_ITEM,Unknown item: %d,Nieznany przedmiot: %d,未知物品 %d,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_UNKOWN_MOB,Unknown Mob: %d,Nieznany potwór: %d,未知怪物 %d,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_UPGRADE_COSTS,Next Item,Następny poziom,下一件物品,client: the in-game Wiki,new
+c:wiki_game:WIKI_YANG_COSTS,Yang costs,Koszt Yang,金币消耗,client: the in-game Wiki,new
+c:wiki_game:WIKI_LEVEL_NOTE,Chance for a character at most 1 level above the monster.,Szansa dla postaci najwyżej 1 poziom wyżej od potwora.,角色等级至多比怪物高1级时的概率。,client: the in-game Wiki,new
+c:wiki_game:WIKI_LEVEL_TABLE,"5 levels above: 92%, 10: 50% (boss, Metin: 30%), 15+: 1%.","Wyżej o 5 poz.: 92%, o 10: 50% (boss, metin: 30%), o 15+: 1%.",高5级为92%，高10级为50%(首领、陨石为30%)，高15级以上为1%。,client: the in-game Wiki,new
+c:wiki_game:WIKI_GUIDES,Guides,Poradniki,指南,client: the in-game Wiki,new
+c:wiki_game:WIKI_GUIDE_HINT,Rules and tips,Zasady i wskazówki,规则与技巧,client: the in-game Wiki,new
+c:wiki_game:WIKI_GUIDE_SNAPSHOT,Local beta rules,Zasady lokalnej wersji testowej,单机测试规则,client: the in-game Wiki,new
+c:wiki_game:WIKI_HAIRSTYLES,Hairstyles,Fryzury,发型,client: the in-game Wiki,new
+c:wiki_game:WIKI_LOCATIONS,Spawn locations,Miejsca występowania,刷新地点,client: the in-game Wiki,new
+c:wiki_game:WIKI_MORE_POINTS,and %d more locations,i %d innych punktów,另有%d处,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_SORT_GUIDE,order,kolejność,顺序,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_WHEEL,Wheel of Fortune (ItemShop),Koło Fortuny (ItemShop),幸运转盘(商城),client: the in-game Wiki,new
+c:wiki_game:WIKI_EVENTS,Event,Event,活动,client: the in-game Wiki,new
+c:wiki_game:WIKI_OTHER,Other,Inne,其他,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_EVENT,Server event (when active),Event serwerowy (gdy aktywny),服务器活动(开启时),client: the in-game Wiki,new
+c:wiki_game:WIKI_MOONLIGHT,Moonlight event: drops depend on the event settings.,Event Blasku Księżyca: drop zależy od ustawień eventu.,月光活动的掉率取决于活动设置。,client: the in-game Wiki,new
+c:wiki_game:WIKI_TANAKA,Yonah: 1 Tanaka Ear for 1 Purple Ebony Chest.,Yonah: 1 Ucho Tanaki za 1 Fioletową Hebanową Szkatułkę.,向约纳提交1只田中之耳可换1个紫檀宝箱。,client: the in-game Wiki,new
+c:wiki_game:WIKI_FISHING_ANY_ROD,any fishing rod,dowolna wędka,任意鱼竿,client: the in-game Wiki,new
+c:wiki_game:WIKI_FISHING_ROD_OR_BETTER,%s or better,%s lub lepsza,%s或更好,client: the in-game Wiki | keep: %s,new
+c:wiki_game:WIKI_FISHING_ROD_OR_WEAKER,%s or weaker,%s lub słabsza,%s或更低,client: the in-game Wiki | keep: %s,new
+c:wiki_game:WIKI_FISHING_ROD_RANGE,%s to %s,%s do %s,%s至%s,client: the in-game Wiki | keep: %s %s,new
+c:wiki_game:WIKI_FISHING_BONUS,catch bonus %d or more,premia połowu od %d,钓鱼加成至少%d,client: the in-game Wiki | keep: %d,new
+c:wiki_game:WIKI_FISHING_SETUP,Catch bonus = rod + bait; %s with %s is enough.,Premia połowu = wędka + przynęta; wystarczy %s i %s.,钓鱼加成等于鱼竿加鱼饵，%s配%s即可。,client: the in-game Wiki | keep: %s %s,new
+c:wiki_game:WIKI_FISHING_POOL_NOTE,Default pool; a world may have its own fishing settings.,Pula domyślna; świat może mieć własne ustawienia połowu.,默认鱼池，当前世界可能另有钓鱼设置。,client: the in-game Wiki,new
+c:wiki_game:WIKI_SOURCE_NONE,No assigned source.,Brak przypisanego źródła.,暂无指定来源。,client: the in-game Wiki,new
+c:pbt:bd0f98923434,You earned a renewal of the title: %s,Zdobyles odnowienie tytulu: %s,称号已续期，%s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:a5287ad9d7a4,You earned the title: %s,Zdobyles tytul: %s,获得称号，%s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:6be29a6de503,[Fishing] ,[Lowienie] ,[钓鱼] ,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:5ad3706308ce,combat settings,ustawienia walki,战斗设置,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a3138da54f72,Could not save the Auto Hunt shortcut.,Nie udało się zapisać skrótu Auto Łowów.,无法保存自动狩猎快捷键。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b6c37aaf88b8,Auto Hunt - toggle on / off,Auto Łowy - włącz / wyłącz,开关自动狩猎,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1c1ba981a6a0,Works with the window closed.,Działa także przy zamkniętym oknie.,关闭窗口后仍会继续运行。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:845abf2b9eee,Auto Hunt - shortcut,Auto Łowy - skrót,自动狩猎快捷键,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:52b4f13a5a39,Drag onto a quickbar slot.,Przeciągnij na wybrane pole paska.,拖到快捷栏的空位。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8c778e7cd1f6,The assigned key starts / stops hunting.,Klawisz skrótu włącza / wyłącza łowy.,按绑定的快捷键开始或停止狩猎。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:7c043c232308,Autologin: again in %d s (try %d),Autologin: ponownie za %d s (próba %d),%d秒后自动重连（第%d次尝试）,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d",new
+c:pbt:77dfd2135f4d,Cancel,Anuluj,取消,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1784225e50ab,Summons %s. Right click: put on / take off.,Przywoluje %s. PPM: zaloz / zdejmij.,召唤%s。右键装备或卸下。,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:790ee8643cc2,Rudolph the Reindeer,Renifera Rudolfa,驯鹿鲁道夫,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f110d87ab17c,the Ice Reindeer,Lodowego Renifera,冰雪驯鹿,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:bf4beda8105b,the Christmas Dragon,Swiatecznego Smoka,圣诞龙,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e314f11a61d8,"Summons Bambi for 2 hours. The bonuses work only while Bambi is out. Once the town is decorated, monsters within 15 levels of you can drop Socks. Right click: summon or dismiss.",Przywoluje Bambi na 2 godziny. Bonusy dzialaja tylko przy przywolanym Bambi. Po ukonczeniu dekoracji umozliwia drop Skarpetek z potworow w zakresie +/-15 poziomow. PPM: przywolaj lub odwolaj.,召唤小鹿斑比，持续2小时。仅在召唤期间生效。城镇完成节日装饰后，与自身等级相差不超过15级的怪物有机会掉落袜子。右键召唤或收回。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:9aea075e9e85,Christmas mulled wine. Strengthens your character for 30 minutes. The active effect and its time left are shown in the top left corner. A second mulled wine does not add to the first.,Swiateczny grzaniec. Po uzyciu wzmacnia postac na 30 minut. Aktywny efekt oraz pozostaly czas zobaczysz w lewym gornym rogu. Efekt nie kumuluje sie z kolejnym grzancem.,圣诞热红酒，强化角色30分钟。左上角显示当前效果与剩余时间，重复使用不会叠加。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:3d0185dc8c39,The spirit of Christmas sealed in a snow globe,Zamkniety duch swiat w snieznej kuli,封存在水晶球中的圣诞祝福,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e40b44d34c6e,%d day,%d dzien,%d天,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:0e3dee7646e2,%d days,%d dni,%d天,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:8776304c8164,%d h,%d godz.,%d小时,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:22cb980ab05c,%d min,%d min,%d分钟,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:bf2593e85e46,Time left: %s,Pozostaly czas: %s,剩余时间 %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:e8bd86936448,Lasts: %d min,Czas dzialania: %d min,持续%d分钟,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:e3f59d402540,Movement speed +%d,Szybkosc ruchu +%d,移动速度 +%d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:48ee2f6c9dc1,Attack +%d%%,Atak +%d%%,攻击 +%d%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:25664e0e3cb9,Experience +%d%%,Doswiadczenie +%d%%,经验值 +%d%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:46692eca8a9e,Bambi,Bambi,斑比,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:ec7cc1838f39,Level %d,Poziom %d,%d级,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:b1c76ffc943d,Coordinates: %.2f %.2f %.2f | Texture memory: %d MB,Wspolrzedne: %.2f %.2f %.2f | Pamiec tekstur: %d MB,坐标 %.2f %.2f %.2f | 纹理显存 %d MB,"client: our windows (companion, Auto Hunt, status lines) | keep: %.2f %.2f %.2f %d",new
+c:pbt:8e1f3ea2f38b,Limit: %d FPS | Logic: %d Hz | Work: %.2f ms | Present: %.2f ms | Wait: %.2f ms,Limit: %d FPS | Logika: %d Hz | Praca: %.2f ms | Present: %.2f ms | Pauza: %.2f ms,限制：%d FPS | 逻辑频率：%d Hz | 执行时间：%.2f 毫秒 | 当前时间：%.2f 毫秒 | 等待时间：%.2f 毫秒,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d %.2f %.2f %.2f",new
+c:pbt:42a069f5dbd3,Render: %d FPS | Render time: %.2f (%d) ms | Triangles: %d,Obraz: %d FPS | Renderowanie: %.2f (%d) ms | Trojkaty: %d,渲染情况：%d FPS | 渲染时间：%.2f (%d) 毫秒 | 渲染出的三角形数量：%d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %.2f %d %d",new
+c:pbt:e0049a66519c,On,Wł.,开,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e3de5ab0ca4c,Off,Wył.,关,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:977473534cff,In storage: %d (with your inventory: %d),W magazynie: %d (razem z ekwipunkiem: %d),存储中：%d（在你的背包中共有：%d）,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d",new
+c:pbt:93f89e6ca207,The game server is older than the client and crafting does not reach into your storage - update the server.,Serwer gry jest starszy niż klient i wytwarzanie nie sięga do magazynu - zaktualizuj serwer.,游戏服务器比客户端更古老，而且制作功能无法访问你的存储资源——请更新服务器。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:bfe0eea5d810,The storage did not answer in time - try again.,Magazyn nie odpowiedział na czas - spróbuj jeszcze raz.,存储系统未能及时响应——请重新尝试一次。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0a3465fb1b3d,From the storage into your inventory: %s,Z magazynu do ekwipunku: %s,从存储区复制到你的背包中：%s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:30e3eece8c0b,Crafting takes materials from your storage only at an NPC in a first or second village.,Materiały z magazynu bierze tylko wytwarzanie u NPC w pierwszej i drugiej wiosce.,在第一个或第二个村庄中的某个NPC处，你可以获得制作所需材料。不过，这些材料的获取过程需要花费一些时间。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:67ceb5da793e,Crafting reaches into your storage once you have opened it at the storekeeper (with its password).,"Wytwarzanie sięga do magazynu dopiero, gdy raz otworzysz go u Dozorcy (hasłem).",在仓库老人处输入密码打开仓库后，制作物品时就能直接使用仓库中的材料。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:22da85e39458,Not enough materials - even with your storage.,Za mało materiałów - nawet razem z magazynem.,可用的材料远远不够——即使有储存空间的话也是如此。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:11ba9614e761,No room in your inventory for the materials from your storage.,Brak miejsca w ekwipunku na materiały z magazynu.,你的物品清单中已没有足够的空间来存放从储物空间获取的材料了。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:76f26a2fe775,Your storage is busy - close other windows and try again.,Magazyn jest teraz zajęty - zamknij inne okna i spróbuj jeszcze raz.,你的存储系统正在繁忙中，请关闭其他窗口后再次尝试。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:2fcaa9b3fe31,You cannot do that while dead.,Nie możesz tego zrobić po śmierci.,在死亡的状态下，你是无法做出那种行为的。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a9319a6c2c6b,Your storage is not available now.,Magazyn jest teraz niedostępny.,你的存储空间当前无法使用。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:4287907dd0c8,The database did not confirm the save - open your storage at the storekeeper and check.,Baza nie potwierdziła zapisu - otwórz magazyn u Dozorcy i sprawdź.,数据库并未确认保存情况——请前往仓库老人那里检查你的存储情况。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1aeeb6edee77,The materials could not be taken from your storage - nothing was moved.,Nie udało się wziąć materiałów z magazynu - nic nie zostało przeniesione.,那些材料无法从你的储存处取出——实际上没有任何物品被移动过。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c06f646d9939,Your storage does not have enough of it either: %s,Magazyn też nie ma dosyć: %s,你的存储空间也不足了：%s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:2585bcdd1947,Price: low to high,Cena: rosnaco,价格：从低到高,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:d1fbecd113d3,Price: high to low,Cena: malejaco,价格：从高到低,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:ab5d6fd63898,Price per piece,Cena za sztuke,每件的价格,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:257c1c4b5f9a,Name A-Z,Nazwa A-Z,名称升序,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:851085e076f7,Seller A-Z,Sprzedawca A-Z,卖家A-Z,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f0e6ea4e867f,Quantity: low to high,Ilosc: rosnaco,数量：从少到多,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8fc208b783fb,Quantity: high to low,Ilosc: malejaco,数量：从高到低,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f3eff5cf2cf1,Max. HP,Max PZ,生命值最大值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8c3e41c399c1,Max. SP,Max PM,最大魔法值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:636fe3e9cb87,Vitality (VIT),Witalnosc (WIT),活力指数（VIT）,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a7281c4f2ca8,Intelligence (INT),Inteligencja (INT),智力/ 智力 (INT),"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6094f7875c9b,Strength (STR),Sila (STR),力量（STR）,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8d36f7565c7f,Dexterity (DEX),Zrecznosc (DEX),敏捷性（DEX）,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8022d81e1777,Skill damage,Obrazenia umiejetnosci,技能伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:9d65da196313,Casting speed,Szybkosc zaklec,取景速度,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1859d2ecc83a,HP regeneration,Regeneracja PZ,生命值恢复,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:dc639c9f8c21,SP regeneration,Regeneracja PM,魔法值恢复,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1c9fc679ecbc,Poison chance,Szansa na otrucie,中毒的可能性,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:4cbe056eea2b,Stun chance,Szansa na omdlenie,令人惊叹的机会,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b67fe86797b7,Slow chance,Szansa na spowolnienie,缓慢的机会,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0bc5da17b8c1,Strong against humans,Bonus vs ludzie,对人类具有强大的攻击性,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e725b7de0e1b,Strong against animals,Bonus vs zwierzeta,非常讨厌动物,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:14eeaba651b2,Strong against orcs,Bonus vs orki,能够对抗鬼族,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:add50ad3790e,Strong against mystics,Bonus vs mistycy,非常反对神秘主义思想,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6a7baaaf6972,Strong against undead,Bonus vs nieumarli,能够抵抗不死生物,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:72dc316c9115,Strong against devils,Bonus vs diably,能够对抗恶魔,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8ed3ab48c971,SP drain chance,Szansa na odebranie PM,吸取内力概率,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:7b9622cd8c25,Resistance: swords,Odpornosc: miecze,抵抗：剑与盾,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b4f08eb14c54,Resistance: two-handed,Odpornosc: dwureczne,抵抗：双手操作,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:22bad5489e1d,Resistance: daggers,Odpornosc: sztylety,抵抗：匕首,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:5d6ef4e2edd3,Resistance: bells,Odpornosc: dzwony,抵抗：钟声,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:4bd43dce2d93,Resistance: fans,Odpornosc: wachlarze,抵抗：粉丝们,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:4ede4c7f92cf,Reflect melee attacks,Odbicie ciosow,请让我进行近战攻击吧,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0a7762fec465,Reflect arrows,Odbicie strzal,反射箭头,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:42f7e65f7bc7,Poison resistance,Odpornosc: trucizna,抗毒性能力,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:735dd8dd9f14,Slow immunity,Odpornosc na spowolnienie,缓慢的免疫力,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:06d345299406,Max. stamina,Maks. wytrzymalosc,最大耐力值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c397934852e4,Stamina regeneration,Regeneracja wytrzymalosci,耐力恢复,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:3cde07e488af,Skill duration,Czas umiejetnosci,技能持续时间,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:5b5aafe6b9e2,Experience,Doswiadczenie,经验值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:cf60b418759b,Average damage,Srednie obrazenia,平均伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0e3525a8d295,Attack speed,Szybkosc ataku,攻击速度,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:5ca5d6e2ac48,Movement speed,Szybkosc ruchu,移动速度,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:76708ebaa8bd,Attack value,Wartosc ataku,攻击力,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a154f2bb86d0,Critical hit chance,Szansa na krytyk,暴击概率,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f9cb5d9c7d36,Piercing hit chance,Szansa na przebicie,穿透命中概率,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:82dd2cdf36f9,Block,Blok,屏蔽,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:5f1a7e1f69f3,Dodge,Unik,躲避,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:76011ffe0cfe,Stun immunity,Odpornosc na omdlenia,震惊免疫,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:7f5845c604b4,Resistance: arrows,Odpornosc: strzaly,抵抗：箭矢,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:edaa00bf94d6,Resistance: magic,Odpornosc: magia,抵抗：魔法,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:d3d4b20be256,HP absorption,Kradziez PZ,生命值吸收,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:600f7953e765,SP absorption,Kradziez PM,内力吸收,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a585108c5260,Yang drop bonus,Bonus do yang,金币属性加成,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:9b0b5a5aca35,Strong against monsters,Bonus vs potwory,能够对抗怪物,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:befebe89c1fe,Strong against Warriors,Bonus vs Wojownik,对猛将伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c2f0b70872a8,Strong against Ninjas,Bonus vs Ninja,对刺客伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:d3e149af80b0,Strong against Suras,Bonus vs Sura,对修罗非常强大,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:ea365cedf015,Strong against Shamans,Bonus vs Szaman,对神女伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:062864d36bdc,Resistance: Warriors,Odpornosc: Wojownik,猛将抗性,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:2a5ea337bdfd,Resistance: Ninjas,Odpornosc: Ninja,刺客抗性,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1756ae438081,Resistance: Suras,Odpornosc: Sura,抵抗：修罗,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:3dcc671eaf88,Resistance: Shamans,Odpornosc: Szaman,神女抗性,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:79507f7119f9,Resistance: fire,Odpornosc: ogien,抵抗：火焰,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8a869ea083a3,Resistance: lightning,Odpornosc: blyskawice,抵抗：闪电般的战斗精神,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:016c1c54129c,Resistance: wind,Odpornosc: wiatr,抵抗：风的力量,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b19a20795ce4,Double experience chance,Szansa na podwojny exp,双重体验的机会,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:d827ea154c18,Item drop bonus,Bonus do dropu,物品属性加成,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:60c837fe2ac2,%s (max. %d),%s (maks. %d),%s（最大%d）,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %d",new
+c:pbt:7ceca51fcafe,Buy,Kup,购买,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:63fc03bc6359,- none -,- brak -,- 无 -,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:96e578211aa2,Filters,Filtry,筛选,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:810bcfb5e00b,Bonus filters,Filtry bonusow,属性加成滤镜,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6f88322a15e6,"Up to 5 bonuses at once, each with a minimum value:","Do 5 bonusow naraz, kazdy z minimalnym progiem:",最多可同时获得5个附加属性，每个附加属性的最低价值如下：,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:080b8441c2fa,Min. number of bonuses:,Min. liczba bonusow:,最低附加属性数量：,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0d5fda95e394,Ranges,Zakresy,范围/数值区间,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:7eb0cee888ab,Min,Od,最小值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a95e85aed563,Max,Do,最大值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:7c7f5d049fad,Level,Poziom,等级,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e261b29a7d99,Item count,Liczba sztuk,物品数量,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:5d223669691d,Refine (+0..+9),Ulepszenie (+0..+9),优化程度：+0到 +9,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:41ff354b2b33,Class,Klasa,职业,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:945eda39d82d,Warrior,Wojownik,猛将,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6f6596271da8,Shaman,Szaman,神女,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8a754c61c2ce,Gender,Plec,性别,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b7c17e97d3d6,Female,Kobieta (K),女性,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:3f3a489c72de,Male,Mezczyzna (M),男性,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:cfea419c3b4e,Apply,Zastosuj,应用,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:719ea396ad92,Clear,Wyczysc,清空,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e5e1fba99a26,Enter a number or leave the field empty.,Wpisz liczbe albo pozostaw puste pole.,请输入一个数字，或者保持该字段为空。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0d2108ba7d8c,"Invalid range (min <= max, refine 0..9).","Niepoprawny zakres (min <= max, ulepszenie 0..9).",无效的数值范围（最小值应小于等于最大值，请设定为0到9之间的数值）。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0e774b481000,Bonus minimum: 1..32767 (empty = 1).,Prog bonusu: 1..32767 (puste = 1).,属性加成最低值：1..32767（空值等于1）。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:75b98050b8fe,Bonus count: 0..7 (empty = 0).,Liczba bonusow: 0..7 (puste = 0).,属性加成数量：0到7（为空时值为0）。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:01ebc3233b38,Seller: %s,Sprzedawca: %s,卖家：%s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:0f5b883c5608,Bonuses: %d,Bonusy: %d,附加属性：%d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:a7ba36524805,%s / pc.,%s / szt.,%s / 个人计算机。,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:7e194c858b1b,Flea Market,Dom Towarowy,交易市场,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:71dd2eff9b4d,Name:,Nazwa:,名字：,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:bce06414177f,Search,Szukaj,搜索,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6d38465ea070,Clear item name,Wyczysc nazwe przedmiotu,清除物品名称,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:56e3badc4e6c,Refresh,Odswiez,刷新,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:412226715c56,Clear filters,Wyczysc filtry,清除过滤器中的内容,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:2a1e071a74fe,Animations (on/off),Animacje (wl./wyl.),动画（开/关）,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:98b2e774fca7,"Add to the wish list: the name, the least plus from Filters, ""to:"" a piece","Dodaj do listy zyczen: nazwa, min. plus z Filtrow, ""do:"" za sztuke",添加到愿望清单中：名称、来自“滤镜”功能的最小加分项，以及“目标”：一件物品。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:72856d01751b,WL,LZ,心愿单,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:62784b04f81f,Wish list,Lista zyczen,愿望清单,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c4d63e4c56f1,From:,Od:,发送者：,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:ba1cfdcd865f,to:,do:,收件人：,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:ecdda59aea5e,Item,Przedmiot,物品,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:44f6af694554,Quantity,Ilosc,数量,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:3e8248e32edf,Price,Cena,价格,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8c1049470218,Buy selected,Kup wybrane,选择购买,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:80202a6c9379,Filters (%d),Filtry (%d),过滤器 (%d),"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:2d4218ad7781,Select offers to buy,"Zaznacz oferty po lewej, aby kupic",选择要购买的优惠信息,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f335acb67021,Selected: %d | %s,Zaznaczone: %d | %s,选中项：%d | %s,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %s",new
+c:pbt:20b908f50fa9,Buy (%d),Kup (%d),购买（%d）,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:2d578ce90be9,Buy all selected offers,Kup wszystkie zaznaczone oferty,购买所有选定的商品,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:9bca3675c7a3,Buy %d selected offers for %s?,Kupic %d zaznaczonych ofert za %s?,确定购买选中的%d件商品吗？共需%s。,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %s",new
+c:pbt:2cbb37b29c96,Bought %d of %d - no room in the inventory.,Kupiono %d z %d - brak miejsca w ekwipunku.,购买了%d份%d商品——背包中已经没有空间存放了。,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d",new
+c:pbt:535dba3605a0,Loading offers... %d received,Wczytywanie ofert... pobrano %d,正在处理报价……已收到%d份报价,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:3b670edfad63,Showing %d offers (the limit) - narrow the search to see the rest.,"Pokazano %d ofert (limit) - zawez wyszukiwanie, zeby zobaczyc reszte.",显示%d条优惠信息（达到上限了）——请缩小搜索范围以查看其余信息。,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:d98ef4a5e439,Offers: %d (matching the filters: %d),Ofert: %d (pasuje do filtrow: %d),提供的内容有：%d条（符合筛选条件的有：%d条）,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d",new
+c:pbt:ed92ad7614ac,Loading offers...,Wczytywanie ofert...,正在加载报价信息……,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:7fb235da99b3,No offers match the filters,Brak ofert spelniajacych kryteria,没有符合条件的推荐方案满足这些筛选条件的要求,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6e2baf47193a,Average: %s / pc.,Srednia: %s / szt.,平均值：%s / 个人电脑。,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:72cf236c9b3d,Cheapest offers: %d / 20,Najtansze oferty: %d / 20,最便宜的优惠信息：%d / 20,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:b12ceb2d133d,Partial estimate - loading offers,Wycena czesciowa - trwa wczytywanie,初步估算——加载报价,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:eb8f544f7270,Few offers - indicative estimate,Mala liczba ofert - wycena orientacyjna,报价很少——仅为预估数值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:d2b8c352eb49,No pricing data,Brak danych do wyceny,没有定价数据,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:dbd81b70bf69,"Sample: loaded offers (filters, limit 6000)","Probka: wczytane oferty (filtry, limit 6000)",样本：已加载的优惠信息（筛选条件，限制数量为6000条）,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:aa1c659ef96a,Wish list: type an exact name from the suggestions in the Name field.,Lista zyczen: wpisz w polu Nazwa dokladna nazwe z podpowiedzi.,愿望清单：在“名称”字段中从建议列表中输入一个具体的名称。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:09991353366e,Buy %s for %s?,Kupic %s za %s?,为%s购买%s吗？,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %s",new
+c:pbt:ec11068d7a38,Summon your pet with its seal,Przywołaj zwierzaka z pieczęci,使用它的印章来召唤你的宠物吧,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0056d527b161,Evolve,Ewoluuj,进化,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8329333edc54,Evolution materials,Materiały ewolucji,可进化材料,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:04a212215ef9,Confirm,Zatwierdź,确认,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:70b24b4c2031,Evolution needs your pet at level %d.,Ewolucja wymaga %d. poziomu zwierzaka.,进化需要你处于%d等级。,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:ba8b44b7b69a,"Use food, an elixir or a skill book.","Użyj karmy, eliksiru lub księgi umiejętności.",使用食物、灵药或技能修炼书。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:cfda4fc28bde,Skill level %d / 20,Poziom umiejętności %d / 20,技能等级为%d / 20,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:4d3c57dbebd5,%s +%d%s  (max. +%d%s),%s +%d%s  (maks. +%d%s),%s +%d%s (最多 +%d%s),"client: our windows (companion, Auto Hunt, status lines) | keep: %s %d %s %d %s",new
+c:pbt:ad37ba4af078,Exp. %d%%,Dośw. %d%%,经验值%d%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:5200bdfc01a1,HP,PŻ,生命,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1cb0057036c4,Strong vs monsters,Silny na potwory,强者 vs 怪物,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:04b7b26c8ca2,Critical,Krytyk,关键性时刻,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1040f381950d,Level %d required,Wymagany poziom %d,需要等级为%d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:c9e8e4a4f505,Extra slots unlock at your pet's level 115.,Dodatkowe pola odblokujesz na 115. poziomie zwierzaka.,额外的插槽会在你的宠物达到等级115时解锁。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6143e62d6abb,Unlock the next slot for a scroll and 5 books of each kind?,Odblokować kolejne miejsce za zwój i 5 ksiąg każdego typu?,解锁下一个插槽，可以获得一个卷轴以及各类型各5本书籍。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8950169bc13a,Pet's name,Imię zwierzaka,宠物的名字,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:da795709672e,Hatching a pet,Wykluwanie zwierzaka,孵化宠物,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:4db2d9518fa3,Costs 100 000 Yang,Koszt 100 000 Yang,"需花费100,000金币","client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:9ba0ed10dbb2,Naming is free,Bezpłatne nadanie imienia,命名是免费的,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:662f358ecc03,Hatch,Wykluj,舱口,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:efc007a393f6,Save,Zapisz,保存,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:932bd9eefef8,A name starts with a letter and has 2 to 16 characters.,Imię musi zaczynać się od litery i mieć od 2 do 16 znaków.,一个名称以字母开头，包含2到16个字符。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:21275b202bd4,Evolution : %s,Ewolucja : %s,进化过程：%s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:33d7a3be803e,Experience : %.2f%%,Doświadczenie : %.2f%%,经验值：%.2f%%,"client: our windows (companion, Auto Hunt, status lines) | keep: %.2f",new
+c:pbt:2e5a6dec9ac1,The Dragon Stone Alchemy has been switched on.,Alchemia Smoczych Kamieni została włączona.,龙魂石炼金术已经启动。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a6a715c268e4,The Dragon Stone Alchemy has been switched off in this world.,Alchemia Smoczych Kamieni została wyłączona na tym świecie.,这个世界的龙魂石炼金术已经关闭了。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1476e3bb5bb5,%d min ago,%d min temu,%d分钟前,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:58da3110e0aa,%d h ago,%d godz. temu,%d小时前,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:64e8c23a3eb2,%d d ago,%d dni temu,%d天前,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:21fadc2ab284, (+%d or more), (od +%d), (+%d或更多),"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:ab9668847d8c,", up to %s each",", do %s/szt.",，每件最多%s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:f553feb0496a,"%s - %s each, %s, %s","%s - %s/szt., %s, %s",%s中的%s项，共%s个，涉及%s个文件,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %s %s %s",new
+c:pbt:894ac47dfa47,"Wish list: %s is cheaper now, %s each (sold by %s). Look for it in the Flea Market.","Lista zyczen: potanialo %s, teraz %s/szt. (sprzedaje %s). Szukaj w Domu Towarowym.",愿望清单上还有：%s商品现在更便宜了，每件售价%s，由%s出售。请到跳蚤市场寻找这些商品吧。,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %s %s",new
+c:pbt:b7519293d145,Wish list: %s is on the market for %s each (sold by %s). Look for it in the Flea Market.,Lista zyczen: na rynku jest %s za %s/szt. (sprzedaje %s). Szukaj w Domu Towarowym.,愿望清单：%s商品正在市场上出售，单价为%s，销售商为%s。请在跳蚤市场寻找这些商品。,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %s %s",new
+c:pbt:d53aeea37112,Wish list: added %s,Lista zyczen: dodano %s,愿望清单：添加了%s,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:28b0cab3cbd9,The wish list is full (%d entries). Remove one to add another.,"Lista zyczen jest pelna (%d pozycji). Usun cos, aby dodac nowe.",愿望清单已经满了（共有%d项）。请删除一项，以便添加更多条目。,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:63f75130b52d,This item cannot be added to the wish list.,Tego przedmiotu nie mozna dodac do listy zyczen.,该物品无法添加到愿望清单中。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:d6a796000188,The Flea Market is switched off in this world.,Dom Towarowy jest wylaczony na tym swiecie.,在这个世界里，跳蚤市场已经关闭了。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f059d5f00cc1,Remove from the list,Usun z listy,从列表中移除,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:df251b06eefd,Find,Szukaj,寻找,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b026dcc3771a,Look for it in the Flea Market,Szukaj w Domu Towarowym,可以在跳蚤市场找到它,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:2422bc09e6de,"To add: type the name in the Flea Market and click ""+"".","Dodaj: wpisz nazwe w Domu Towarowym i kliknij ""+"".",在集市中输入物品名称，点击“+”即可添加。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c4367c6352ed,"The least plus comes from Filters, ""to:"" is the highest price a piece.","Najmniejszy plus z Filtrow, ""do:"" to najwyzsza cena za sztuke.",在“过滤器”选项中，得分最低的是“to：”，这一选项表示单品的最高价格。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:d6760f296a78,Clear the hits,Wyczysc trafienia,清除这些命中记录,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:bbfa773e5a63,Close,Zamknij,关闭,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6c1fa969b47d,Wanted (%d/%d),Szukane (%d/%d),通缉对象：%d/%d,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d",new
+c:pbt:8b6ab2ac369f,Hits of the last 7 days (%d),Trafienia z ostatnich 7 dni (%d),过去7天内的热门歌曲（占百分比：%d）,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:b04ba49f8486,Loading...,Wczytywanie...,正在加载...,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:4d18305c15cb,The server does not answer the wish list (an older server?).,Serwer nie odpowiada na liste zyczen (starsza wersja serwera?).,该服务器没有响应愿望清单请求（可能是旧版本的服务器）。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1c290077407c,The list is empty.,Lista jest pusta.,这个列表是空的。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b6c0f1e39d2c,Dragon Flame: could not open the window.,Smoczy Plomien: nie udalo sie otworzyc okna.,龙焰：无法打开窗户。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8d773e495b70,Possession is not available (no quest on the server).,Przemiana jest niedostępna (brak questa na serwerze).,无法接管，服务器缺少相应任务。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:ecd80c936ce6,Taking over %s...,Przemiana w %s...,正在接管%s...,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:35f8a558084e,Possession: waiting for the bot to leave the world (about %d s)...,"Przemiana: czekam, aż bot opuści świat (ok. %d s)...",正在等待机器人离线(约%d秒)...,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:d8127f4d3861,Cannot prepare the relogin. Possession cancelled.,Nie można przygotować przelogowania. Przemiana anulowana.,无法准备重新登录，已取消接管。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c1d225b0fb62,Possession: logging in as the bot...,Przemiana: logowanie na postać bota...,正在以机器人身份登录...,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:db6a3295c8ef,Back to the GM character...,Powrót do postaci GM...,正在返回GM角色...,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:5f9cb78ca1c4,Log in to the GM account - the return finishes by itself.,Zaloguj się na konto GM - powrót dokończy się sam.,请登录GM账号，系统将自动完成切换。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6d35ad0af300,Back to GM,Powrót do GM,返回GM,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:38bbb47f096f,Back to your character,Wróć do swojej postaci,返回自己的角色,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a06115cee1ee,Switching to your companion...,Przechodzisz na Towarzysza...,正在切换至伙伴...,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:46b38871028d,Your companion is leaving the world (about %d s)...,Towarzysz opuszcza świat (ok. %d s)...,伙伴正在离线(约%d秒)...,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:e56fb12bf888,Cannot prepare the relogin - cancelled.,Nie można przygotować przelogowania - anulowano.,无法准备重新登录，操作已取消。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:03c284c5c132,Logging in as your companion...,Logowanie na Towarzysza...,正在以伙伴身份登录...,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0ebe620a39e8,Back to your character...,Powrót do twojej postaci...,正在返回自己的角色...,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:2d55683300e2,Log in to your own account - your companion goes back to the AI.,Zaloguj się na swoje konto - Towarzysz wróci pod opiekę AI.,请登录自己的账号，伙伴将恢复自动行动。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:70fb7c1c6f64,First to %d kills - tied,Do %d zabójstw - remis,在击杀数上领先最多的是%d人——双方势均力敌,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:ee0171aa6998,First to %d kills,Do %d zabójstw,首先完成%d次击杀任务,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:370d735027ec,%s %d - %d to go,%s %d - zostało %d,%s %d - 还剩%d天,"client: our windows (companion, Auto Hunt, status lines) | keep: %s %d %d",new
+c:pbt:68c165671716,leads,prowadzi,引导,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f2de2f15e2d7,"Your game file metin2client.exe is out of date.[ENTER]Close the game and the launcher, open the launcher again[ENTER]and click PLAY - it replaces the file. If this message[ENTER]comes back, add the game folder to your antivirus exclusions.","Twój plik gry metin2client.exe jest nieaktualny.[ENTER]Zamknij grę i launcher, otwórz launcher ponownie[ENTER]i kliknij GRAJ - sam podmieni ten plik. Jeśli komunikat[ENTER]wraca, dodaj folder gry do wykluczeń antywirusa.",游戏文件 metin2client.exe [ENTER]版本过旧。请关闭游戏和启动器，再次打开启动器，[ENTER]点击“开始游戏”替换该文件。[ENTER]若仍出现此提示，请将游戏文件夹添加到杀毒软件的排除列表。,"client: our windows (companion, Auto Hunt, status lines) | keep: [ENTER] = new line",new
+c:pbt:20afa011d2a3,The saved password cannot be read on this computer.[ENTER]Type the password and click this account again - it is saved anew.,Nie mozna odczytac zapisanego hasla na tym komputerze.[ENTER]Wpisz haslo i kliknij to konto ponownie - zapisze sie od nowa.,保存的密码无法在此计算机上读取。请重新输入密码，[ENTER]然后再次点击该账号——密码将会重新保存。,"client: our windows (companion, Auto Hunt, status lines) | keep: [ENTER] = new line",new
+c:pbt:d9823519a113,The original: mt2sp.com,Oryginał: mt2sp.com,原文：mt2sp.com,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e173a5936a47,"Inventory sorted: %d moved, %d stacks merged.","Uporządkowano ekwipunek: przestawiono %d, scalono stosów: %d.",背包整理完成：%d个物品被移动，%d个堆叠的物品被合并。,"client: our windows (companion, Auto Hunt, status lines) | keep: %d %d",new
+c:pbt:dbe55b4f15df,The inventory is already sorted.,Ekwipunek jest już uporządkowany.,背包已经整理好了。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:462970e1bd06,"The inventory cannot be sorted now - close the trade, the shop or the other window.","Nie można teraz uporządkować ekwipunku - zamknij handel, sklep lub inne okno.",目前无法对背包进行排序——请关闭该商店或任何其他窗口。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:893dbad1eff3,Wait a moment before sorting again.,Odczekaj chwilę przed kolejnym porządkowaniem.,请稍等片刻，之后再进行排序操作。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a5d28cbe9c9f,The inventory could not be laid out - nothing was changed.,Nie udało się ułożyć ekwipunku - nic nie zmieniono.,背包信息并未发生变化，没有任何调整。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:018ce0869c18,You cannot sort the inventory while dead.,Nie możesz porządkować ekwipunku po śmierci.,在死亡状态下，是无法对背包进行排序的。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:7d06d6feb4d8,The inventory is in an unexpected state - nothing was changed. Please report it on Discord.,Ekwipunek jest w nieoczekiwanym stanie - nic nie zmieniono. Zgłoś to na Discordzie.,背包状态与预期不符——没有任何变化。请通过Discord平台报告此问题。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8a89adc4901c,The server cannot sort the inventory.,Serwer nie obsługuje porządkowania ekwipunku.,服务器无法对背包进行排序。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6a83c5a929b7,Server rejected sort exclusions. A server update is required.,Serwer odrzucił oznaczenia sortowania. Wymagana aktualizacja serwera.,服务器拒绝了排序排除操作。需要进行服务器更新。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:4b92d4e5bb06,Put down the item on your cursor first.,Odłóż najpierw przedmiot trzymany kursorem.,先放下你鼠标指针所指向的物品。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:fc65cee725de,The inventory cannot be sorted while a shop is being opened.,Nie można porządkować ekwipunku podczas otwierania sklepu.,在商店正在营业期间，无法对背包进行整理。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0c3692131748,Stacks merged: %d. Nothing else moved.,Połączono stosy: %d. Nic poza tym się nie przesunęło.,合并的堆栈数量：%d。没有其他东西发生了移动。,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new
+c:pbt:f0e6ecb9f16d,There is nothing to merge.,Nie ma czego łączyć.,没有什么需要合并的。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8842522dcba1,Only merge stacks - nothing else moves,Tylko połącz stosy - nic poza tym się nie przesunie,只进行堆栈的合并操作——其他操作都不进行,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:349abe80e489,"Stop the bonus switcher, the chest opener and the splitting first.","Najpierw zatrzymaj zmianę bonusów, otwieranie skrzynek i rozdzielanie.",停止使用属性加成、开启宝箱以及分割功能吧。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c2a24223eaef,Wait for the item move to finish.,Poczekaj na zakończenie przenoszenia przedmiotu.,请等待物品移动完成。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:95224fca5845,Left Alt + Shift + LMB: lock this page against sorting,Lewy Alt + Shift + LPM: zablokuj tę stronę przed sortowaniem,左Alt键 + Shift键 + 鼠标左键：锁定此页面，防止其被排序,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e4f5cddc0c00,Page locked against sorting. Left Alt + Shift + LMB: unlock,Strona zablokowana przed sortowaniem. Lewy Alt + Shift + LPM: odblokuj,该页面被锁定，无法进行排序操作。按左Alt键 + Shift键 + 鼠标左键可以解锁页面。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:728830de8682,Page %s locked - sorting leaves it as it is.,Strona %s zablokowana - sortowanie jej nie ruszy.,页面%s被锁定了——因此，排序操作保持不变。,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:abf010f47ab1,Page %s unlocked.,Strona %s odblokowana.,页面%s已解锁。,"client: our windows (companion, Auto Hunt, status lines) | keep: %s",new
+c:pbt:0dc33891a03e,This server cannot lock pages - update the server.,Ten serwer nie obsługuje blokady stron - zaktualizuj serwer.,这台服务器无法锁定页面，需要更新服务器。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:28c9e49fdca7,Could not save the page locks. Check permissions on the client cache folder.,Nie udało się zapisać blokady stron. Sprawdź uprawnienia katalogu cache klienta.,无法保存页面锁定状态。请检查客户端缓存文件夹的权限设置。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:a6fe095b1637,Could not save favorites. Check permissions on the client cache folder.,Nie udało się zapisać ulubionych. Sprawdź uprawnienia katalogu cache klienta.,无法保存收藏夹。请检查客户端缓存文件夹的权限设置。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:5b76cca6e1cb,Item included in sorting again.,Przedmiot ponownie podlega sortowaniu.,物品再次被包含在排序中。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e35dc9e7d6d6,Item excluded from sorting.,Przedmiot wykluczony z sortowania.,该物品无法进行排序。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:18c9173fa511,Could not load the favorites star. Sorting protection still works.,Nie udało się wczytać gwiazdki ulubionych. Ochrona sortowania nadal działa.,无法加载收藏的明星信息。排序功能仍然有效。,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:35898ea77503,Advent Calendar,Kalendarz Adwentowy,圣诞日历,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:08a1ae060546,Christmas Magic,Magia Swiat,圣诞魔法,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c2549723119a,Surprise,Niespodzianka,惊喜,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:35cf8b34bb55,Unwrap,Rozpakuj,解包,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:7d7c11d9f258,One gift per account,Jeden prezent na konto,每个账号只能赠送一份礼物,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f9bb5126607f,24 December surprises,24 grudniowe niespodzianki,十二月的24份惊喜,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:bb11a8e3f871,Rules,Zasady,游戏规则,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:83c87884b09b,Claimed,Odebrano,声称/宣称,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b564001a58dc,Missed,Minelo,错过了,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:24345a14377f,Today,Dzisiaj,今天,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:65640c6577c9,December,Grudzien,十二月,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:2b292c497184,%d December,%d grudnia,%d十二月,"client: our windows (companion, Auto Hunt, status lines) | keep: %d",new

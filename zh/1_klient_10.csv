@@ -1,0 +1,998 @@
+id,english,polski,translation,notes,status
+c:pbt:4a7c15f4fa05,Chance to root,,获得扎根的机会,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:4e76773ece3b,Chance to ignite,,点燃的机会,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:e6618d7b77e0,Magic attack power,,魔法攻击力,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:3356783e5a82,Special effect damage,,特殊效果伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0b1131567584,Bow range,,弓箭的射程范围,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:d8052281dce3,Stun immunity break,,震惊免疫机制的打破,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:bb5e8e71f791,Item Shop attack bonus,,道具商城属性加成,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c1e73e422e2e,Strong against insects,,对昆虫具有很强的防御能力,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b8b09a1d399a,Strong against desert monsters,,能够对抗沙漠中的怪物,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1bbe768da8b0,Flat magic damage against monsters,,对怪物造成的平击魔法伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:ffabcfd21fcb,Temple curse break,,神庙的诅咒之刻,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:59e8d3118d49,Fear (weaker enemy attacks),,恐惧（较弱的敌人攻击）,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f02b8875ab0f,Remaining damage shield,,剩余伤害护盾,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:5706f3795f51,Damage absorbed by SP,,魔法值所吸收的伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b1fd4db86e36,Mana cost of magic shield,,魔法护盾的消耗魔法值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:95ebcf432a64,Item Shop defense bonus,,道具商城防御力属性加成,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:8d7f0b6d4ebd,Monster damage resistance,,怪物伤害抗性,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:ba46796c5218,Remaining shield against monsters,,对抗怪物的剩余护盾,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:909df27c53c9,Total maximum HP,,总最大生命值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:11d3a6fc7b2d,Total maximum SP,,总最大魔法值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0da02cbdfd45,Total maximum stamina,,最大耐力总量,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:30a24d5b9443,HP steal,,生命值窃取,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b341c3799a95,SP steal,,魔法值窃取,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:028141e893cb,SP recovery on hit,,击中时魔法值恢复,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:b6f9e1d2c782,HP and SP potion strength,,生命值和魔法值的药水强度,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:ac8f72811a83,Chance to steal Yang,,偷走金币的机会,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:75087116c20e,Item Shop EXP bonus,,道具商城属性加成,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:c79160cec9c7,Item Shop drop bonus,,道具商城掉落属性加成,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:75c658bbe42d,Item Shop Yang bonus,,道具商城金币属性加成,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:abdebda949b0,Candy EXP bonus,,糖果属性加成经验值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:855524d87796,Party attack,,队伍进攻,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:49f38f4006c8,Party maximum HP,,队伍最大生命值,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:bf19ca418ea2,Party buff duration,,队伍持续时间,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:0a316582baf9,Party magic damage,,队伍魔法伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:cadbe7ffbcb2,Party attack speed,,队伍攻击速度,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:f14683cbd0c3,Party defense,,队伍防御力,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:1c178e67bcbe,Skill learning chance bonus,,技能学习机会属性加成,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:d715314b24a8,Extra damage taken under curse,,在诅咒下额外受到的伤害,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:31b0440a2ec8,Extra weapon attack (monsters and Metins),,额外武器攻击（怪物与陨石）,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:816c52fd2bdd,No,,否,"client: our windows (companion, Auto Hunt, status lines)",new
+c:pbt:6b4faf675e33,Achievement title bonuses,,成就称号的附加属性,"client: our windows (companion, Auto Hunt, status lines)",new
+c:skilldesc:1:2,Three-Way Cut,Trzystronne Cięcie,三连斩,"client: skill tooltip, skill name (skill 1)",new
+c:skilldesc:1:3,Triple Cut,Potrójne Cięcie,快风斩,"client: skill tooltip, skill name (M) (skill 1)",new
+c:skilldesc:1:4,Triple Slash,Potrójne Ciachnięcie,虎啸风声,"client: skill tooltip, skill name (G/P) (skill 1)",new
+c:skilldesc:1:5,Cut the enemy with lightning speed.,Tnij wroga z niesamowitą szybkością,以迅雷之势挥刀斩向敌人。,"client: skill tooltip, description (skill 1)",new
+c:skilldesc:1:6,Frontal Slash Attack 3 times,Frontalny atak rozpryskowy 3 razy,正面连续斩击三次,"client: skill tooltip, condition 1 (skill 1)",new
+c:skilldesc:1:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 1)",new
+c:skilldesc:1:17,Total Attack Power %.0f-%.0f,Totalna Siła Ataku %.0f-%.0f,总攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 1) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:2:2,Sword Spin,Wir Miecza,火焰旋,"client: skill tooltip, skill name (skill 2)",new
+c:skilldesc:2:3,Sword Dance,Taniec Miecza,真炎斩,"client: skill tooltip, skill name (M) (skill 2)",new
+c:skilldesc:2:4,Cyclone,Cyklon,龙吟裂天,"client: skill tooltip, skill name (G/P) (skill 2)",new
+c:skilldesc:2:5,Spin the sword to attack several enemies.,Wiruj mieczem aby atakować wielu przeciwników,旋转剑来攻击多个敌人。,"client: skill tooltip, description (skill 2)",new
+c:skilldesc:2:6,Frontal Splash Attack,Frontalny atak rozpryskowy,正面范围攻击,"client: skill tooltip, condition 1 (skill 2)",new
+c:skilldesc:2:7,Attack on Multiple Targets,Atak w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 2)",new
+c:skilldesc:2:17,Attack Power %.0f-%.0f,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 2) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:3:2,Berserk,Berserk,战魂,"client: skill tooltip, skill name (skill 3)",new
+c:skilldesc:3:3,Fury,Furia,金刚怒,"client: skill tooltip, skill name (M) (skill 3)",new
+c:skilldesc:3:4,Frenzy,Szał,破釜沉舟,"client: skill tooltip, skill name (G/P) (skill 3)",new
+c:skilldesc:3:5,Only concentrate on attacking.,Koncentracja tylko na ataku,心无旁骛，全力进攻。,"client: skill tooltip, description (skill 3)",new
+c:skilldesc:3:6,Increases Attack Speed,Zwiększa Szybkość Ataku,提高攻击速度,"client: skill tooltip, condition 1 (skill 3)",new
+c:skilldesc:3:7,Increases Moving Speed,Zwiększa Szybkość Ruchu,提高移动速度,"client: skill tooltip, condition 2 (skill 3)",new
+c:skilldesc:3:8,Increases Received Damage,Zwiększa otrzymywane obrażenia,受到的伤害增加,"client: skill tooltip, condition 3 (skill 3)",new
+c:skilldesc:3:17,Attack Speed +%.0f%%,Szybkość Ataku +%.0f%%,攻击速度 +%.0f%%,"client: skill tooltip, effect line 1 (skill 3) | keep: %.0f | max 64 characters",new
+c:skilldesc:3:20,Moving Speed +%.0f%%,Szybkość Ruchu +%.0f%%,移动速度 +%.0f%%,"client: skill tooltip, effect line 2 (skill 3) | keep: %.0f | max 64 characters",new
+c:skilldesc:3:23,Received Damage +%.0f%%,Otrzymywane obrażenia +%.0f%%,受到伤害 +%.0f%%,"client: skill tooltip, effect line 3 (skill 3) | keep: %.0f | max 64 characters",new
+c:skilldesc:4:2,Aura of the Sword,Aura Miecza,剑气,"client: skill tooltip, skill name (skill 4)",new
+c:skilldesc:4:3,Spiritual Sword,Duchowy Miecz,藏心剑,"client: skill tooltip, skill name (M) (skill 4)",new
+c:skilldesc:4:4,Phantom Sword,Miecz Zjawy,身剑合一,"client: skill tooltip, skill name (G/P) (skill 4)",new
+c:skilldesc:4:5,Increases Attack Power for a period of time.,Czasowo zwiększa Siłę Ataku,在一段时间内提高攻击力。,"client: skill tooltip, description (skill 4)",new
+c:skilldesc:4:6,Increases Attack Power,Zwiększa Siłę Ataku,提高攻击力,"client: skill tooltip, condition 1 (skill 4)",new
+c:skilldesc:4:17,Attack Power +%.0f,Siła Ataku +%.0f,攻击力 +%.0f,"client: skill tooltip, effect line 1 (skill 4) | keep: %.0f | max 64 characters",new
+c:skilldesc:5:2,Dash,Szarża,猛杀,"client: skill tooltip, skill name (skill 5)",new
+c:skilldesc:5:3,Bullet Dash,Uderzenie Pocisku,岩碎,"client: skill tooltip, skill name (M) (skill 5)",new
+c:skilldesc:5:4,Powerful Attack,Potężny Atak,石破天惊,"client: skill tooltip, skill name (G/P) (skill 5)",new
+c:skilldesc:5:5,You attack as fast as a Bullet,Twój atak jest szybki jak pocisk,迅如飞矢，直取敌人。,"client: skill tooltip, description (skill 5)",new
+c:skilldesc:5:6,Powerful Splash Attack,Potężny atak rozpryskowy,强力范围攻击,"client: skill tooltip, condition 1 (skill 5)",new
+c:skilldesc:5:17,Attack Power %.0f-%.0f,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 5) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:5:20,Faint Chance +%.0f%%,Szansa na omdlenie +%.0f%%,眩晕概率 +%.0f%%,"client: skill tooltip, effect line 2 (skill 5) | keep: %.0f | max 64 characters",new
+c:skilldesc:16:2,Spirit Strike (W),Duchowe Uderzenie,飘叶斩,"client: skill tooltip, skill name (skill 16)",new
+c:skilldesc:16:3,Shockwave,Fala Uderzeniowa,断月波,"client: skill tooltip, skill name (M) (skill 16)",new
+c:skilldesc:16:4,Tsunami Attack,Atak Tsunami,八风夜雨,"client: skill tooltip, skill name (G/P) (skill 16)",new
+c:skilldesc:16:5,Attack enemies directly.,Atakuje centralnie wrogów,直接攻击敌人。,"client: skill tooltip, description (skill 16)",new
+c:skilldesc:16:6,Frontal Splash Attack,Frontalny atak rozpryskowy,正面范围攻击,"client: skill tooltip, condition 1 (skill 16)",new
+c:skilldesc:16:17,Attack Power %.0f-%.0f,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 16) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:17:2,Bash,Walnięcie,跳斩,"client: skill tooltip, skill name (skill 17)",new
+c:skilldesc:17:3,Tiger Bash,Tygrysie walnięcie,虎跃,"client: skill tooltip, skill name (M) (skill 17)",new
+c:skilldesc:17:4,Dragon Bash,Smocze Powalenie,龙翔九天,"client: skill tooltip, skill name (G/P) (skill 17)",new
+c:skilldesc:17:5,Attack enemies directly.,Atakuje centralnie wrogów,直接攻击敌人。,"client: skill tooltip, description (skill 17)",new
+c:skilldesc:17:6,Straight Splash Attack,Prosty rozpryskowy atak,直线范围攻击,"client: skill tooltip, condition 1 (skill 17)",new
+c:skilldesc:17:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 17)",new
+c:skilldesc:17:17,Attack Power %.0f-%.0f,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 17) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:18:2,Stump,Tąpnięcie,震撼,"client: skill tooltip, skill name (skill 18)",new
+c:skilldesc:18:3,Lion Stump,Tąpnięcia Lwa,狮吼,"client: skill tooltip, skill name (M) (skill 18)",new
+c:skilldesc:18:4,Rhino Stump ,Tąpnięcie Nosorożca,盘古镇天 ,"client: skill tooltip, skill name (G/P) (skill 18)",new
+c:skilldesc:18:5,Knock over several enemies.,Zwal z nóg kilku wrogów.,将多名敌人击倒在地。,"client: skill tooltip, description (skill 18)",new
+c:skilldesc:18:6,Frontal Splash Attack,Frontalny atak rozpryskowy,正面范围攻击,"client: skill tooltip, condition 1 (skill 18)",new
+c:skilldesc:18:7,Fainting Effect Chance,Szansa na Omdlenie,有概率造成眩晕,"client: skill tooltip, condition 2 (skill 18)",new
+c:skilldesc:18:17,Attack Power %.0f-%.0f ,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 18) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:18:20,Faint Chance %.0f%%,Szansa na Omdlenie %.0f%%,眩晕概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 18) | keep: %.0f | max 64 characters",new
+c:skilldesc:19:2,Strong Body,Silne Ciało,千斤坠,"client: skill tooltip, skill name (skill 19)",new
+c:skilldesc:19:3,Iron Body,Żelazne Ciało,铁布衫,"client: skill tooltip, skill name (M) (skill 19)",new
+c:skilldesc:19:4,Steel Body,Stalowe Ciało,固若金汤,"client: skill tooltip, skill name (G/P) (skill 19)",new
+c:skilldesc:19:5,Increases defence and you won't fall on the ground.,Zwiększa Obronę i pomaga wygrać,提高防御力，并免疫击倒。,"client: skill tooltip, description (skill 19)",new
+c:skilldesc:19:6,Increases Defence,Zwiększa Obronę,提高防御力,"client: skill tooltip, condition 1 (skill 19)",new
+c:skilldesc:19:7,Decreases Moving Speed.,Zmniejsza Szybkość Ruchu,降低移动速度,"client: skill tooltip, condition 2 (skill 19)",new
+c:skilldesc:19:8,You won't fall over,Nigdy nie upadasz,免疫击倒,"client: skill tooltip, condition 3 (skill 19)",new
+c:skilldesc:19:17,Defence: +%.0f ,Obrona: +%.0f,防御力 +%.0f ,"client: skill tooltip, effect line 1 (skill 19) | keep: %.0f | max 64 characters",new
+c:skilldesc:20:2,Sword Strike,Uderzenie Miecza,剑风,"client: skill tooltip, skill name (skill 20)",new
+c:skilldesc:20:3,Sword Bolt ,Pchnięcie Miecza,斩气决 ,"client: skill tooltip, skill name (M) (skill 20)",new
+c:skilldesc:20:4,Sword Hurl ,Rzut Miecza,剑气冲霄 ,"client: skill tooltip, skill name (G/P) (skill 20)",new
+c:skilldesc:20:5,Attack enemies directly.,atakujesz wrogów bezpośrednio,正面攻击敌人。,"client: skill tooltip, description (skill 20)",new
+c:skilldesc:20:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 20)",new
+c:skilldesc:20:7,Attack on multiple targets,Atak skierowany na kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 20)",new
+c:skilldesc:20:8,Fainting Effect|Throws the target to the ground.,Omdlenie|Powala cel na ziemię,眩晕效果|击倒目标,"client: skill tooltip, condition 3 (skill 20)",new
+c:skilldesc:20:17,Attack Power %.0f-%.0f ,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 20) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:20:20,Faint Chance %.0f%%,Szansa na Omdlenie %.0f%%,眩晕概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 20) | keep: %.0f | max 64 characters",new
+c:skilldesc:31:2,Ambush,Zasadzka,暗袭,"client: skill tooltip, skill name (skill 31)",new
+c:skilldesc:31:3,Stealth Attack,Niewidzialny Atak,隐击,"client: skill tooltip, skill name (M) (skill 31)",new
+c:skilldesc:31:4,Stealth Ambush,Niewidzialna Zasadzka,冥魄九天,"client: skill tooltip, skill name (G/P) (skill 31)",new
+c:skilldesc:31:5,Approach an enemy from behind and make a deadly attack.,Podejdź wroga od tyłu i zadaj śmiertelny cios.,从背后接近敌人，然后发动致命攻击。,"client: skill tooltip, description (skill 31)",new
+c:skilldesc:31:6,Attack Power increases for back hits.,"Siła ataku jest większa, jeśli cios zadano w plecy",从背后攻击时威力提高,"client: skill tooltip, condition 1 (skill 31)",new
+c:skilldesc:31:7,Stealth Bonus,Bonus od Niewidzialności,潜行加成,"client: skill tooltip, condition 2 (skill 31)",new
+c:skilldesc:31:8,Level prolongs Bloodthirst|Activates Bloodthirst,Aktywuje Żądze Krwi,等级越高，嗜血持续时间越长|触发嗜血,"client: skill tooltip, condition 3 (skill 31)",new
+c:skilldesc:31:17,Attack Power %.0f-%.0f ,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 31) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:31:20,Bloodthirst: dagger damage against monsters +%.0f,Żądza Krwi: obraż. sztyletów w potwory +%.0f,嗜血效果使匕首对怪物伤害 +%.0f,"client: skill tooltip, effect line 2 (skill 31) | keep: %.0f | max 64 characters",new
+c:skilldesc:31:23,Bonus per stack (max. 2x): +%.0f,Premia za stack (max 2x): +%.0f,每层加成 +%.0f (最多2层),"client: skill tooltip, effect line 3 (skill 31) | keep: %.0f | max 64 characters",new
+c:skilldesc:31:26,Bloodthirst Duration: %.0f Sec.,Czas trwania Żądzy Krwi: %.0f Sek.,嗜血持续 %.0f秒,"client: skill tooltip, effect line 4 (skill 31) | keep: %.0f | max 64 characters",new
+c:skilldesc:32:2,Fast Attack,Szybki Atak,魅影,"client: skill tooltip, skill name (skill 32)",new
+c:skilldesc:32:3,Body Relocation,Przemieszczanie Ciała,无影剑,"client: skill tooltip, skill name (M) (skill 32)",new
+c:skilldesc:32:4,Death Strike,Cios Śmierci,乱影降魔,"client: skill tooltip, skill name (G/P) (skill 32)",new
+c:skilldesc:32:5,Approach an enemy fast and make a deadly attack.,Podejdź wroga szybko i zadaj śmiertelny cios,迅速突进至敌人身边，发动致命一击。,"client: skill tooltip, description (skill 32)",new
+c:skilldesc:32:6,Teleport Attack,Atak teleportacyjny,瞬移攻击,"client: skill tooltip, condition 1 (skill 32)",new
+c:skilldesc:32:7,Stealth Bonus,Bonus od niewidzialności,潜行加成,"client: skill tooltip, condition 2 (skill 32)",new
+c:skilldesc:32:8,Root holds the target in place for up to 2 sec.,Uziemienie unieruchamia cel do 2 sek.,定身最多持续2秒,"client: skill tooltip, condition 3 (skill 32)",new
+c:skilldesc:32:17,Attack Power %.0f-%.0f ,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 32) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:32:20,Root Chance %.0f%%,Szansa na Uziemienie %.0f%%,定身概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 32) | keep: %.0f | max 64 characters",new
+c:skilldesc:33:2,Rolling Dagger,Wirujący Sztylet,乾坤旋,"client: skill tooltip, skill name (skill 33)",new
+c:skilldesc:33:3,Spinning Dagger,Krążący Sztylet,舞轮斩,"client: skill tooltip, skill name (M) (skill 33)",new
+c:skilldesc:33:4,Dancing Dagger,Tańczący Sztylet,覆雨翻云,"client: skill tooltip, skill name (G/P) (skill 33)",new
+c:skilldesc:33:5,Whirl around enemies with a dagger.,Wiruj między wrogami ze sztyletem,用匕首刺向敌人，让他们团团围住。,"client: skill tooltip, description (skill 33)",new
+c:skilldesc:33:6,Splash Attack,Atak rozpryskowy,范围攻击,"client: skill tooltip, condition 1 (skill 33)",new
+c:skilldesc:33:7,Lasting Poison Attack,Atak czasowy trucizną,持续毒伤,"client: skill tooltip, condition 2 (skill 33)",new
+c:skilldesc:33:17,Attack Power %.0f-%.0f,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 33) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:33:20,Toxication Chance %.0f%%,Szansa Na Zatrucie %.0f%%,中毒概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 33) | keep: %.0f | max 64 characters",new
+c:skilldesc:34:2,Stealth,Krycie Się,隐身,"client: skill tooltip, skill name (skill 34)",new
+c:skilldesc:34:3,Silent Walk,Cichy Chód,千变术,"client: skill tooltip, skill name (M) (skill 34)",new
+c:skilldesc:34:4,Cloaking,Maskowanie,遮天避日,"client: skill tooltip, skill name (G/P) (skill 34)",new
+c:skilldesc:34:5,You can hide yourself.,Możesz się ukryć.,你可以隐藏自己。,"client: skill tooltip, description (skill 34)",new
+c:skilldesc:34:6,Stops attacks when used.,"Zatrzymuje ataki, gdy użyty",使用时停止攻击,"client: skill tooltip, condition 1 (skill 34)",new
+c:skilldesc:34:17,Ambush Bonus Damage: %.0f%% ,Bonus do obrażeń podczas zasadzki %.0f%%,伏击伤害加成 %.0f%% ,"client: skill tooltip, effect line 1 (skill 34) | keep: %.0f | max 64 characters",new
+c:skilldesc:35:2,Poisonous Cloud,Trująca Chmura,毒雾,"client: skill tooltip, skill name (skill 35)",new
+c:skilldesc:35:3,Deadly Cloud,Śmiercionośna Chmura,碧磷烟,"client: skill tooltip, skill name (M) (skill 35)",new
+c:skilldesc:35:4,Killing Cloud,Zabójcza Chmura,含沙射影,"client: skill tooltip, skill name (G/P) (skill 35)",new
+c:skilldesc:35:5,Make poisonous clouds around the enemy and intoxicate them.,Stwórz trującą chmurę wokół wrogów i otruj ich,在敌人周围制造毒气云，让他们陷入昏迷。,"client: skill tooltip, description (skill 35)",new
+c:skilldesc:35:6,Long Range Attack,Atak zasięgowy,远程攻击,"client: skill tooltip, condition 1 (skill 35)",new
+c:skilldesc:35:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 35)",new
+c:skilldesc:35:8,Lasting Poison Attack,Atak czasowy Trucizną,持续毒伤,"client: skill tooltip, condition 3 (skill 35)",new
+c:skilldesc:35:17,Attack Power %.0f-%.0f,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 35) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:35:20,Toxication Chance %.0f%%,Szansa Na Zatrucie %.0f%%,中毒概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 35) | keep: %.0f | max 64 characters",new
+c:skilldesc:46:2,Repetitive Shot,Powtarzalny Strzał,连射,"client: skill tooltip, skill name (skill 46)",new
+c:skilldesc:46:3,Multi-Shot,Multi-Strzał,贯日箭,"client: skill tooltip, skill name (M) (skill 46)",new
+c:skilldesc:46:4,Massive Shot,Masywny Strzał,气贯长虹,"client: skill tooltip, skill name (G/P) (skill 46)",new
+c:skilldesc:46:5,Shoot several arrows at one enemy.,Miotaj kilka strzał naraz w twojego wroga.,向同一目标连射数箭。,"client: skill tooltip, description (skill 46)",new
+c:skilldesc:46:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 46)",new
+c:skilldesc:46:7,Several Attacks,Kilka Ataków,多次攻击,"client: skill tooltip, condition 2 (skill 46)",new
+c:skilldesc:46:8,Attack on multiple targets (monsters),Atak skierowany w kilka celów (potwory)|Powala cel na ziemie,攻击多个怪物,"client: skill tooltip, condition 3 (skill 46)",new
+c:skilldesc:46:17,Attack Power (1 arrow) %.0f-%.0f ,Siła ataku (1 strzał) %.0f-%.0f,单箭攻击力 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 46) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:46:20,shot arrows: %.0f,Wystrzelone strzały: %.0f ,箭矢数量 %.0f,"client: skill tooltip, effect line 2 (skill 46) | keep: %.0f | max 64 characters",new
+c:skilldesc:46:23,Chance of Piercing Shot +%.0f%%,Szansa na przeszywający strzał +%.0f%%,穿透射击概率 +%.0f%%,"client: skill tooltip, effect line 3 (skill 46) | keep: %.0f | max 64 characters",new
+c:skilldesc:47:2,Spark,Iskrzące Uderzenie,乱箭,"client: skill tooltip, skill name (skill 47)",new
+c:skilldesc:47:3,Light Beam,Snop Światła,雨针箭,"client: skill tooltip, skill name (M) (skill 47)",new
+c:skilldesc:47:4,Lightning Blast,Błyskawica,千蜂锐刺,"client: skill tooltip, skill name (G/P) (skill 47)",new
+c:skilldesc:47:5,You cause heavy damage to your opponent by suddenly radiating light.,Zrań przeciwnika za pomocą promienia świetlnego.,瞬间迸发强光，重创对手。,"client: skill tooltip, description (skill 47)",new
+c:skilldesc:47:6,Area of Effect,Obszar Efektu,范围效果,"client: skill tooltip, condition 1 (skill 47)",new
+c:skilldesc:47:7,Fainting Effect Chance,Szansa na Omdlenie,有概率造成眩晕,"client: skill tooltip, condition 2 (skill 47)",new
+c:skilldesc:47:8,Knockback,Odrzut,击退,"client: skill tooltip, condition 3 (skill 47)",new
+c:skilldesc:47:17,Attack Power %.0f-%.0f,Siła Ataku: %.0f-%.0f,攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 47) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:47:20,Faint Chance: %.0f%%,Szansa na Omdlenie: %.0f%%,眩晕概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 47) | keep: %.0f | max 64 characters",new
+c:skilldesc:48:2,Fire Arrow,Ognista Strzała,怒箭,"client: skill tooltip, skill name (skill 48)",new
+c:skilldesc:48:3,Burning Arrow,Płonąca Strzała,武力箭,"client: skill tooltip, skill name (M) (skill 48)",new
+c:skilldesc:48:4,Flame Arrow,Strzała Lawy,神武镇天,"client: skill tooltip, skill name (G/P) (skill 48)",new
+c:skilldesc:48:5,Ignite the arrow.,Podpala strzałę,点燃这支箭。,"client: skill tooltip, description (skill 48)",new
+c:skilldesc:48:6,Long Range Attack,Atak zasięgowy,远程攻击,"client: skill tooltip, condition 1 (skill 48)",new
+c:skilldesc:48:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 48)",new
+c:skilldesc:48:8,Fire Attack|Throws monsters to the ground.|Monster Faint Chance,Ognisty atak|Powala potwory na ziemie|Szansa na Omdlenie Potwora,火焰攻击|击倒怪物|有概率使怪物眩晕,"client: skill tooltip, condition 3 (skill 48)",new
+c:skilldesc:48:17,Attack Power %.0f-%.0f,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 48) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:48:20,Lasting Fire Chance %.0f%%,Szansa na Płonięcie: %.0f%%,持续燃烧概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 48) | keep: %.0f | max 64 characters",new
+c:skilldesc:48:23,Damage against Bosses/Mini-Bosses/Metins +%.0f%%,Obr. Metiny/Bossy/MiniBossy +%.0f%%,对首领、小首领和陨石伤害 +%.0f%%,"client: skill tooltip, effect line 3 (skill 48) | keep: %.0f | max 64 characters",new
+c:skilldesc:49:2,Feather Walk,Bezszelestny Chód,轻功,"client: skill tooltip, skill name (skill 49)",new
+c:skilldesc:49:3,Wind Walk,Chód Wiatru,神行,"client: skill tooltip, skill name (M) (skill 49)",new
+c:skilldesc:49:4,God's speed,Chód Boga,踏雪无痕,"client: skill tooltip, skill name (G/P) (skill 49)",new
+c:skilldesc:49:5,Make your body lighter to increase moving speed.,"Zmniejsza wagę ciała, aby zwiększyć szybkość",让身体变得更轻一些，从而提高移动速度。,"client: skill tooltip, description (skill 49)",new
+c:skilldesc:49:6,Increases moving speed,Zwiększa Szybkośc Ruchu,提高移动速度,"client: skill tooltip, condition 1 (skill 49)",new
+c:skilldesc:49:7,Increases Endurance regeneration in combat,Zwiększa regenerację staminy w walce,提高战斗中的耐力恢复,"client: skill tooltip, condition 2 (skill 49)",new
+c:skilldesc:49:8,Weaker monsters do not hear your steps|Raises the max. moving speed to 220.,Słabsze potwory nie słyszą twoich kroków|Zwiększa maks. limit ruchu do 220.,较弱的怪物无法听见脚步|移动速度上限提高至220,"client: skill tooltip, condition 3 (skill 49)",new
+c:skilldesc:49:17,Moving Speed +%.0f ,Szybkość Ruchu +%.0f,移动速度 +%.0f ,"client: skill tooltip, effect line 1 (skill 49) | keep: %.0f | max 64 characters",new
+c:skilldesc:50:2,Poison Arrow,Trująca Strzała,毒箭,"client: skill tooltip, skill name (skill 50)",new
+c:skilldesc:50:3,Toxic Arrow,Toksyczna Strzała,蚀骨箭,"client: skill tooltip, skill name (M) (skill 50)",new
+c:skilldesc:50:4,Deadly Arrow,Śmiercionośna Strzała,追魂夺命,"client: skill tooltip, skill name (G/P) (skill 50)",new
+c:skilldesc:50:5,Coat the arrow with powerful poison.,Nasącz strzałę silną trucizną.,在箭上涂抹上强烈的毒药。,"client: skill tooltip, description (skill 50)",new
+c:skilldesc:50:6,Long-Range Attack,Atak na odległość,远程攻击,"client: skill tooltip, condition 1 (skill 50)",new
+c:skilldesc:50:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 50)",new
+c:skilldesc:50:8,Lasting Poison Attack|Throws the target to the ground.|Monster Faint Chance,Trujący czasowy atak|Powala cel na ziemię,持续毒伤|击倒目标|有概率使怪物眩晕,"client: skill tooltip, condition 3 (skill 50)",new
+c:skilldesc:50:17,Attack Power %.0f-%.0f ,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 50) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:50:20,Toxication Chance %.0f%%,Szansa Na Zatrucie %.0f%%,中毒概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 50) | keep: %.0f | max 64 characters",new
+c:skilldesc:50:23,Faint Chance +%.0f%%,Szansa na omdlenie +%0.f%%,眩晕概率 +%.0f%%,"client: skill tooltip, effect line 3 (skill 50) | keep: %.0f | max 64 characters",new
+c:skilldesc:51:2,Arrow Shower,Deszcz Strzał,火花,"client: skill tooltip, skill name (skill 51)",new
+c:skilldesc:51:3,Dynamic Arrow,Mrowie Strzał,光束,"client: skill tooltip, skill name (M) (skill 51)",new
+c:skilldesc:51:4,Arrow Rain,Prysznic Strzał,闪电爆,"client: skill tooltip, skill name (G/P) (skill 51)",new
+c:skilldesc:51:5,Shoot several arrows at several enemies. ,Miotaj kilka strzał w kilku wrogów.,向多个敌人射出几支箭。 ,"client: skill tooltip, description (skill 51)",new
+c:skilldesc:51:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 51)",new
+c:skilldesc:51:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 51)",new
+c:skilldesc:51:17,Attack Power %.0f-%0.f ,Siła Ataku %.0f-%0.f,攻击力 %.0f-%0.f ,"client: skill tooltip, effect line 1 (skill 51) | keep: %.0f %0.f | max 64 characters",new
+c:skilldesc:51:20,Max. number of targets: %.0f,Maks. ilość celów: %.0f,最多命中%.0f个目标,"client: skill tooltip, effect line 2 (skill 51) | keep: %.0f | max 64 characters",new
+c:skilldesc:61:2,Finger Strike,Uderzenie Palcem,碎灵指,"client: skill tooltip, skill name (skill 61)",new
+c:skilldesc:61:3,Burning Finger Strike,Uderzenie Płonącego Palca,裂仙爪,"client: skill tooltip, skill name (M) (skill 61)",new
+c:skilldesc:61:4,Finger Explosion ,Eksplozja Palca,天崩地裂 ,"client: skill tooltip, skill name (G/P) (skill 61)",new
+c:skilldesc:61:5,Cause a big explosion with your fingertips. ,Stwórz dużą eksplozję swoimi koniuszkami palców.,用你的指尖引发一场巨大的爆炸吧。 ,"client: skill tooltip, description (skill 61)",new
+c:skilldesc:61:6,Frontal Splash Attack,Frontalny atak rozpryskowy,正面范围攻击,"client: skill tooltip, condition 1 (skill 61)",new
+c:skilldesc:61:7,Opponent's defence is ignored,Ignoruje obronę wroga,无视对手防御,"client: skill tooltip, condition 2 (skill 61)",new
+c:skilldesc:61:8,Intelligence Bonus,Bonus od Inteligencji,智力加成,"client: skill tooltip, condition 3 (skill 61)",new
+c:skilldesc:61:17,Attack Power %.0f-%.0f ,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 61) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:61:20,Chance of Piercing Hit %.0f%%,Szansa na cios przebicia %.0f%%,穿透概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 61) | keep: %.0f | max 64 characters",new
+c:skilldesc:61:23,Faint Chance +%0.f%%,Szansa na omdlenie +%0.f%%,眩晕概率 +%0.f%%,"client: skill tooltip, effect line 3 (skill 61) | keep: %0.f | max 64 characters",new
+c:skilldesc:62:2,Dragon Swirl ,Smoczy Wir,龙卷波 ,"client: skill tooltip, skill name (skill 62)",new
+c:skilldesc:62:3,Tornado Swirl ,Wir Tornada,旋风阵 ,"client: skill tooltip, skill name (M) (skill 62)",new
+c:skilldesc:62:4,Whirlwind,Trąba Powietrzna,狂神诛仙,"client: skill tooltip, skill name (G/P) (skill 62)",new
+c:skilldesc:62:5,Create a strong tornado to defeat several enemies.,"Stwórz potężne tornado, aby pokonać kilku wrogów",制造一个强大的龙卷风来击败多个敌人。,"client: skill tooltip, description (skill 62)",new
+c:skilldesc:62:6,Splash Attack,Atak rozpryskowy,范围攻击,"client: skill tooltip, condition 1 (skill 62)",new
+c:skilldesc:62:7,Opponent's escape is ignored,Ignoruje ucieczkę wroga,无视对手闪避,"client: skill tooltip, condition 2 (skill 62)",new
+c:skilldesc:62:8,Intelligence Bonus,Bonus od Inteligencji,智力加成,"client: skill tooltip, condition 3 (skill 62)",new
+c:skilldesc:62:17,Attack Power %.0f-%.0f ,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 62) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:62:20,Chance to ignore an opponent's escape %.0f%%,Szansa na Ignorowanie ucieczki wroga %.0f%%,无视对手闪避概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 62) | keep: %.0f | max 64 characters",new
+c:skilldesc:63:2,Enchanted Blade ,Czarowane Ostrze,剑魔 ,"client: skill tooltip, skill name (skill 63)",new
+c:skilldesc:63:3,Enchanted Sword,Czarowany Miecz,斩灵剑,"client: skill tooltip, skill name (M) (skill 63)",new
+c:skilldesc:63:4,Ghost Blade,Duchowe Ostrze,屠龙在天,"client: skill tooltip, skill name (G/P) (skill 63)",new
+c:skilldesc:63:5,Endow your blade with a powerful ghost.,Wzmocnij swoje ostrze potężnym duchem.,将强大的魂魄附于剑刃之上。,"client: skill tooltip, description (skill 63)",new
+c:skilldesc:63:6,Increases Attack Power,Zwiększa Siłę Ataku,提高攻击力,"client: skill tooltip, condition 1 (skill 63)",new
+c:skilldesc:63:7,Intelligence Bonus,Bonus od Inteligencji,智力加成,"client: skill tooltip, condition 2 (skill 63)",new
+c:skilldesc:63:8,Steal Life from target,Kradzież życia,吸取目标生命,"client: skill tooltip, condition 3 (skill 63)",new
+c:skilldesc:63:17,Attack Power +%.1f ,Siła Ataku +%.0f,攻击力 +%.1f ,"client: skill tooltip, effect line 1 (skill 63) | keep: %.1f | max 64 characters",new
+c:skilldesc:63:20,Life thief: %.0f%% of damage,Złodziej życia: %.0f%% obrażeń,伤害转化为生命 %.0f%%,"client: skill tooltip, effect line 2 (skill 63) | keep: %.0f | max 64 characters",new
+c:skilldesc:64:2,Fear,Strach,恐惧,"client: skill tooltip, skill name (skill 64)",new
+c:skilldesc:64:3,Great Fear,Wielki Strach,血祭,"client: skill tooltip, skill name (M) (skill 64)",new
+c:skilldesc:64:4,Terror,Terror,叱炼狂魔,"client: skill tooltip, skill name (G/P) (skill 64)",new
+c:skilldesc:64:5,Weakens the enemies abilities,"Zmniejsza umiejętności wroga, który cię atakuje",削弱敌人的能力,"client: skill tooltip, description (skill 64)",new
+c:skilldesc:64:6,Decreases the opponent's Attack Power,Zmniejsza siłę ataku przeciwnika,降低对手攻击力,"client: skill tooltip, condition 1 (skill 64)",new
+c:skilldesc:64:7,Increase chance that opponents miss the target,"Zwiększa szansę, że przeciwnik nie trafi w cel",提高对手攻击落空的概率,"client: skill tooltip, condition 2 (skill 64)",new
+c:skilldesc:64:8,It's only activated when you get a hit,"Aktywowane tylko wtedy, gdy zostaniesz trafiony",仅在受击时触发,"client: skill tooltip, condition 3 (skill 64)",new
+c:skilldesc:64:17,Opponent Attack Power -%.0f%%,Siła ataku wroga -%.0f%%,对手攻击力 -%.0f%%,"client: skill tooltip, effect line 1 (skill 64) | keep: %.0f | max 64 characters",new
+c:skilldesc:64:20,Opponent Miss Chance %.0f%%,Niepowodzenia przeciwnika %.0f%%,对手落空概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 64) | keep: %.0f | max 64 characters",new
+c:skilldesc:65:2,Enchanted Armour ,Czarowana Zbroja,噬体 ,"client: skill tooltip, skill name (skill 65)",new
+c:skilldesc:65:3,Stronger Enchanted Armour,Silniejsza Czarowana Zbroja,魂盾,"client: skill tooltip, skill name (M) (skill 65)",new
+c:skilldesc:65:4,Armour of Darkness,Zbroja Ciemności,天魔附体,"client: skill tooltip, skill name (G/P) (skill 65)",new
+c:skilldesc:65:5,Protect your body with dark armour. ,Chroń swoje ciało mrocznym pancerzem.,凝聚暗黑战甲，护住自身。 ,"client: skill tooltip, description (skill 65)",new
+c:skilldesc:65:6,Reflects damage back onto the attacker,Odbija obrażenia z powrotem do przeciwnika,向攻击者反弹伤害,"client: skill tooltip, condition 1 (skill 65)",new
+c:skilldesc:65:7,Increases Defence,Zwiększa Obronę,提高防御力,"client: skill tooltip, condition 2 (skill 65)",new
+c:skilldesc:65:8,Intelligence Bonus,Bonus od Inteligencji,智力加成,"client: skill tooltip, condition 3 (skill 65)",new
+c:skilldesc:65:17,Defence +%.0f ,Obrona +%.0f,防御力 +%.0f ,"client: skill tooltip, effect line 1 (skill 65) | keep: %.0f | max 64 characters",new
+c:skilldesc:65:20,Reflected Close-Combat Damage: %.0f%%,Odbicie ataku fizycznego: %.0f%%,反弹近战伤害 %.0f%%,"client: skill tooltip, effect line 2 (skill 65) | keep: %.0f | max 64 characters",new
+c:skilldesc:66:2,Dispel,Rozproszenie Magii,驱散,"client: skill tooltip, skill name (skill 66)",new
+c:skilldesc:66:3,Stronger Dispel,Silniejsze Rozproszenie Magii,散元术,"client: skill tooltip, skill name (M) (skill 66)",new
+c:skilldesc:66:4,Dispel Attack,Szturm Rozproszenia Magii,腐骨销魂,"client: skill tooltip, skill name (G/P) (skill 66)",new
+c:skilldesc:66:5,Remove all opponent's supporting effects.,Usuń wszystkie efekty wspierające wroga.,消除所有对手的辅助效果。,"client: skill tooltip, description (skill 66)",new
+c:skilldesc:66:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 66)",new
+c:skilldesc:66:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 66)",new
+c:skilldesc:66:8,All effects on opponent are removed,Usuwa efekty przeciwnika,清除对方全部效果,"client: skill tooltip, condition 3 (skill 66)",new
+c:skilldesc:66:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 66) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:66:20,Dispel Chance %.0f%%,Szansa Na Rozproszenie %.0f%%,驱散概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 66) | keep: %.0f | max 64 characters",new
+c:skilldesc:76:2,Dark Strike,Mroczne Uderzenie,魔灵,"client: skill tooltip, skill name (skill 76)",new
+c:skilldesc:76:3,Ghost Strike,Mroczny Cios,鬼怨,"client: skill tooltip, skill name (M) (skill 76)",new
+c:skilldesc:76:4,Dark Explosion,Czarny Atak,夺魂摄魄,"client: skill tooltip, skill name (G/P) (skill 76)",new
+c:skilldesc:76:5,Throw the Dark Force to damage enemies. ,"Miotaj mrocznymi siłami, aby ranić wrogów.",释放黑暗之力，对敌人造成伤害。 ,"client: skill tooltip, description (skill 76)",new
+c:skilldesc:76:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 76)",new
+c:skilldesc:76:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 76)",new
+c:skilldesc:76:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 76) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:77:2,Flame Strike,Ogniste Uderzenie,黑龙咒,"client: skill tooltip, skill name (skill 77)",new
+c:skilldesc:77:3,Burning Strike,Płonące Uderzenie,狱龙魄,"client: skill tooltip, skill name (M) (skill 77)",new
+c:skilldesc:77:4,Flame Detonation,Ognista Detonacja,魔龙噬天,"client: skill tooltip, skill name (G/P) (skill 77)",new
+c:skilldesc:77:5,Burn enemies with an explosion. ,Spal wrogów eksplozją.,用爆炸来摧毁敌人。 ,"client: skill tooltip, description (skill 77)",new
+c:skilldesc:77:6,Splash Attack,Atak rozpryskowy,范围攻击,"client: skill tooltip, condition 1 (skill 77)",new
+c:skilldesc:77:7,Fire Attack,Atak ogniem,火焰攻击,"client: skill tooltip, condition 2 (skill 77)",new
+c:skilldesc:77:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 77) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:77:20,Lasting Fire Chance %.0f%%,Szansa na Płonięcie: %.0f%%,持续燃烧概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 77) | keep: %.0f | max 64 characters",new
+c:skilldesc:78:2,Flame Spirit,Ognisty Duch,魂灵,"client: skill tooltip, skill name (skill 78)",new
+c:skilldesc:78:3,Flame Array,Ogniste Szeregi,魔焰,"client: skill tooltip, skill name (M) (skill 78)",new
+c:skilldesc:78:4,Flame Explosion,Ognista Eksplozja,狱火焚烧,"client: skill tooltip, skill name (G/P) (skill 78)",new
+c:skilldesc:78:5,Call a Flame Spirit.,Przywołaj Ognistego Ducha,召唤一个魂灵。,"client: skill tooltip, description (skill 78)",new
+c:skilldesc:78:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 78)",new
+c:skilldesc:78:7,Marked/Random Target,Zaznaczony/Losowy cel,标记或随机目标,"client: skill tooltip, condition 2 (skill 78)",new
+c:skilldesc:78:8,Attack on multiple targets (monsters),Atak skierowany w kilka celów (potwory),攻击多个怪物,"client: skill tooltip, condition 3 (skill 78)",new
+c:skilldesc:78:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 78) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:79:2,Dark Protection,Mroczna Ochrona,黑魔咒,"client: skill tooltip, skill name (skill 79)",new
+c:skilldesc:79:3,Dark Membrane,Mroczna Membrana,御魂术,"client: skill tooltip, skill name (M) (skill 79)",new
+c:skilldesc:79:4,Protection of Dark Lord,Protekcja Mrocznego Lorda,天哭地泣,"client: skill tooltip, skill name (G/P) (skill 79)",new
+c:skilldesc:79:5,Protects you with the Dark Force and converts physical damage into SP.,Ochrania Cię mroczną siłą i przekierowuje % obrażeń PŻ na PE.,以黑暗力量保护你，将物理伤害转化为魔法值。,"client: skill tooltip, description (skill 79)",new
+c:skilldesc:79:6,Reduces Magic Damage,Zmniejsza obrażenia od magii,降低法术伤害,"client: skill tooltip, condition 1 (skill 79)",new
+c:skilldesc:79:7,Increases Defence,Zwiększa obronę,提高防御力,"client: skill tooltip, condition 2 (skill 79)",new
+c:skilldesc:79:17,Defence +%.0f,Obrona +%.0f,防御力 +%.0f,"client: skill tooltip, effect line 1 (skill 79) | keep: %.0f | max 64 characters",new
+c:skilldesc:79:20,Redirected Damage Reduction %.0f%%,Zmniejszenie przekierowanych Obrażeń %.1f%%,转移伤害减免 %.0f%%,"client: skill tooltip, effect line 2 (skill 79) | keep: %.0f | max 64 characters",new
+c:skilldesc:79:23,Damage Redirection %.0f%%,Przekierowanie obrażeń %.0f%%,伤害转移 %.0f%%,"client: skill tooltip, effect line 3 (skill 79) | keep: %.0f | max 64 characters",new
+c:skilldesc:80:2,Spirit Strike (S),Duchowy Cios,束缚,"client: skill tooltip, skill name (skill 80)",new
+c:skilldesc:80:3,Soul Strike,Cios Duszy,困身,"client: skill tooltip, skill name (M) (skill 80)",new
+c:skilldesc:80:4,Spirit Assault,Duchowa Napaść,寸步难行,"client: skill tooltip, skill name (G/P) (skill 80)",new
+c:skilldesc:80:5,Throw Dark Spirits to damage enemies.,"Miotaj mrocznymi duchami, aby ranić wrogów.",放出暗魂，对敌人造成伤害。,"client: skill tooltip, description (skill 80)",new
+c:skilldesc:80:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 80)",new
+c:skilldesc:80:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 80)",new
+c:skilldesc:80:8,Opponents are slowed down,Spowalnia przeciwników,使对手减速,"client: skill tooltip, condition 3 (skill 80)",new
+c:skilldesc:80:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 80) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:80:20,Chance of slowing down %.1f%%,Szansa na Spowolnienie: %.1f%% ,减速概率 %.1f%%,"client: skill tooltip, effect line 2 (skill 80) | keep: %.1f | max 64 characters",new
+c:skilldesc:81:2,Dark Orb,Mroczna Sfera,旋魔,"client: skill tooltip, skill name (skill 81)",new
+c:skilldesc:81:3,Dark Globe,Mroczna Kula,血玲珑,"client: skill tooltip, skill name (M) (skill 81)",new
+c:skilldesc:81:4,Dark Sphere,Mroczny Glob,乾坤黯然,"client: skill tooltip, skill name (G/P) (skill 81)",new
+c:skilldesc:81:5,Throw Dark Orbs to damage enemies.,"Miotaj mrocznymi kulami, aby ranić wrogów.",投掷黑暗球体来伤害敌人。,"client: skill tooltip, description (skill 81)",new
+c:skilldesc:81:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 81)",new
+c:skilldesc:81:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 81)",new
+c:skilldesc:81:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 81) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:91:2,Flying Talisman,Latający Talizman,灵光,"client: skill tooltip, skill name (skill 91)",new
+c:skilldesc:91:3,Dragon Throw,Rzut Smoka,归元波,"client: skill tooltip, skill name (M) (skill 91)",new
+c:skilldesc:91:4,Massive Throw,Potężny Rzut,五彩云霞,"client: skill tooltip, skill name (G/P) (skill 91)",new
+c:skilldesc:91:5,Throw a talisman to damage enemies.,"Miotaj talizmanami, aby ranić wrogów.",掷出灵符，对敌人造成伤害。,"client: skill tooltip, description (skill 91)",new
+c:skilldesc:91:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 91)",new
+c:skilldesc:91:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 91)",new
+c:skilldesc:91:8,Lasting Fire Damage,Ognisty czasowy atak,持续火焰伤害,"client: skill tooltip, condition 3 (skill 91)",new
+c:skilldesc:91:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 91) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:91:20,Lasting Fire Chance %.0f%%,Szansa na Płonięcie: %.0f%%,持续燃烧概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 91) | keep: %.0f | max 64 characters",new
+c:skilldesc:92:2,Shooting Dragon ,Strzelający Smok,龙影 ,"client: skill tooltip, skill name (skill 92)",new
+c:skilldesc:92:3,Attacking Dragon,Atakujący Smok,龙吟,"client: skill tooltip, skill name (M) (skill 92)",new
+c:skilldesc:92:4,Rising Dragon,Wznoszący Smok,潜龙傲天,"client: skill tooltip, skill name (G/P) (skill 92)",new
+c:skilldesc:92:5,Shoot a dragon figure to attack enemies directly.,Strzelaj smoczymi podobiznami i atakuj wrogów.,射击龙形武器，以直接攻击敌人。,"client: skill tooltip, description (skill 92)",new
+c:skilldesc:92:6,Frontal Splash Attack,Frontalny atak rozpryskowy,正面范围攻击,"client: skill tooltip, condition 1 (skill 92)",new
+c:skilldesc:92:7,Lasting Fire Damage,Ognisty czasowy atak,持续火焰伤害,"client: skill tooltip, condition 2 (skill 92)",new
+c:skilldesc:92:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 92) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:92:20,Chance of lasting fire %.0f%%,Szansa na Płonięcie %.0f%%,持续燃烧概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 92) | keep: %.0f | max 64 characters",new
+c:skilldesc:93:2,Dragon's Roar,Smoczy Skowyt,龙咒,"client: skill tooltip, skill name (skill 93)",new
+c:skilldesc:93:3,Dragon's Scream,Krzyk Smoka,龙啸,"client: skill tooltip, skill name (M) (skill 93)",new
+c:skilldesc:93:4,Dragon's Cry,Płacz Smoka,千龙摆尾,"client: skill tooltip, skill name (G/P) (skill 93)",new
+c:skilldesc:93:5,Attack enemies with a dragon figure.,Atakuj wrogów smoczymi podobiznami.,使用龙形武器攻击敌人。,"client: skill tooltip, description (skill 93)",new
+c:skilldesc:93:6,Splash Attack,Atak rozpryskowy,范围攻击,"client: skill tooltip, condition 1 (skill 93)",new
+c:skilldesc:93:7,Lasting Fire Damage,Ognisty czasowy atak,持续火焰伤害,"client: skill tooltip, condition 2 (skill 93)",new
+c:skilldesc:93:8,Activates Dragon's Wrath,Aktywuje Smoczy Gniew,触发龙之怒,"client: skill tooltip, condition 3 (skill 93)",new
+c:skilldesc:93:17,Magic Attack Power %.0f-%.0f,Magiczna Siła Ataku: %.0f-%.0f,法术攻击 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 93) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:93:20,Lasting Fire Chance %.0f%%,Szansa na Płonięcie: %.0f%%,持续燃烧概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 93) | keep: %.0f | max 64 characters",new
+c:skilldesc:93:23,Dragon's Wrath +%.1f,Smoczy Gniew +%.1f,龙之怒 +%.1f,"client: skill tooltip, effect line 3 (skill 93) | keep: %.1f | max 64 characters",new
+c:skilldesc:94:2,Blessing,Błogosławieństwo,结界,"client: skill tooltip, skill name (skill 94)",new
+c:skilldesc:94:3,Heaven,Ściana Nieba,天壁,"client: skill tooltip, skill name (M) (skill 94)",new
+c:skilldesc:94:4,Dragon,Błogosławieństwo Smoka,真龙护体,"client: skill tooltip, skill name (G/P) (skill 94)",new
+c:skilldesc:94:5,Protect your partner or yourself with a protection circle.,Ochraniaj partnera lub siebie samego kręgiem ochronnym.,使用保护圈来保护你的伴侣或自己。,"client: skill tooltip, description (skill 94)",new
+c:skilldesc:94:6,Physical Attack Resistance,Odporność na fizyczne obrażenia,物理攻击抗性,"client: skill tooltip, condition 1 (skill 94)",new
+c:skilldesc:94:7,Can be used on group members|Used on another player: -25% bonus value.,Możliwość użycia na członków grupy|Użycie na innym graczu -25% wartości bonusu.,可对队友使用|对其他玩家施放时效果降低25%。,"client: skill tooltip, condition 2 (skill 94)",new
+c:skilldesc:94:17,Physical Attack Resistance %.1f%% ,Odporność Na Ataki Fizyczne %.1f%%,物理攻击抗性 %.1f%% ,"client: skill tooltip, effect line 1 (skill 94) | keep: %.1f | max 64 characters",new
+c:skilldesc:95:2,Reflect,Odbicie,倒影阵,"client: skill tooltip, skill name (skill 95)",new
+c:skilldesc:95:3,Reflecting Water,Odbijająca Woda,水镜阵,"client: skill tooltip, skill name (M) (skill 95)",new
+c:skilldesc:95:4,Crystal Mirror ,Krystaliczne Lustro,天罡正气 ,"client: skill tooltip, skill name (G/P) (skill 95)",new
+c:skilldesc:95:5,Protect your partner or yourself with a reflecting circle.,Ochraniaj partnera lub siebie samego odbijającym kręgiem.,布下反伤法阵，保护自己或同伴。,"client: skill tooltip, description (skill 95)",new
+c:skilldesc:95:6,Reflects damage back onto the attacker,Odbija obrażenia z powrotem do przeciwnika,向攻击者反弹伤害,"client: skill tooltip, condition 1 (skill 95)",new
+c:skilldesc:95:7,Can be used on group members|Used on another player: -25% bonus value.,Możliwość użycia na członków grupy|Użycie na innym graczu -25% wartości bonusu.,可对队友使用|对其他玩家施放时效果降低25%。,"client: skill tooltip, condition 2 (skill 95)",new
+c:skilldesc:95:17,Reflected Physical Attack Damage: %.1f%% ,Odbicie Ataku Fizycznego: %.1f%%,反弹物理伤害 %.1f%% ,"client: skill tooltip, effect line 1 (skill 95) | keep: %.1f | max 64 characters",new
+c:skilldesc:96:2,Dragon's Strength,Pomoc Smoka,凝神,"client: skill tooltip, skill name (skill 96)",new
+c:skilldesc:96:3,Dragon's Support,Wsparcie Smoka,天龙魂,"client: skill tooltip, skill name (M) (skill 96)",new
+c:skilldesc:96:4,Dragon Power,Siła Smoka,龙神圣威,"client: skill tooltip, skill name (G/P) (skill 96)",new
+c:skilldesc:96:5,Strengthens you or your partner's attack.,Zwiększ Twój atak lub kogoś z grupy.,能够增强你或你的伴侣的攻击能力。,"client: skill tooltip, description (skill 96)",new
+c:skilldesc:96:6,Increases chance of a critical hit,Zwiększa szansę na krytyczne uderzenie,提高暴击率,"client: skill tooltip, condition 1 (skill 96)",new
+c:skilldesc:96:7,Can be used on group members|Used on another player: -25% bonus value.,Możliwość użycia na członków grupy|Użycie na innym graczu -25% wartości bonusu.,可对队友使用|对其他玩家施放时效果降低25%。,"client: skill tooltip, condition 2 (skill 96)",new
+c:skilldesc:96:17,Chance of critical hit %.1f%% ,Szansa na cios krytyczny: +%.1f%% ,暴击率 %.1f%% ,"client: skill tooltip, effect line 1 (skill 96) | keep: %.1f | max 64 characters",new
+c:skilldesc:106:2,Lightning Throw ,Rzut Piorunem,落雷 ,"client: skill tooltip, skill name (skill 106)",new
+c:skilldesc:106:3,Lightning Toss,Piorun Kulisty,惊天雷,"client: skill tooltip, skill name (M) (skill 106)",new
+c:skilldesc:106:4,Thunder Hurl,Śmiertelny Piorun,电闪雷鸣,"client: skill tooltip, skill name (G/P) (skill 106)",new
+c:skilldesc:106:5,Attack with Thunderbolts.,Miotaj pioruny.,以雷电攻击敌人。,"client: skill tooltip, description (skill 106)",new
+c:skilldesc:106:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 106)",new
+c:skilldesc:106:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 106)",new
+c:skilldesc:106:8,Lightning Attribute,Atrybut Piorunu,雷属性,"client: skill tooltip, condition 3 (skill 106)",new
+c:skilldesc:106:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 106) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:107:2,Summon Lightning,Przywołanie błyskawicy,劈雷,"client: skill tooltip, skill name (skill 107)",new
+c:skilldesc:107:3,Lightning Launch,Wystrzał błyskawicy,燎闪,"client: skill tooltip, skill name (M) (skill 107)",new
+c:skilldesc:107:4,Thunder Bolt,Grzmot,晴天霹雳,"client: skill tooltip, skill name (G/P) (skill 107)",new
+c:skilldesc:107:5,Summon Thunderbolts from the sky.,Przywołuje błyskawice z nieba,召唤天雷劈向敌人。,"client: skill tooltip, description (skill 107)",new
+c:skilldesc:107:6,Long-Range Attack,Atak Zasięgowy,远程攻击,"client: skill tooltip, condition 1 (skill 107)",new
+c:skilldesc:107:7,Attack on multiple targets,Atak skierowany w kilka celów,攻击多个目标,"client: skill tooltip, condition 2 (skill 107)",new
+c:skilldesc:107:8,Lightning Attribute|Fainting Effect,Atrybut Błyskawicy|Efekt Omdlenia,雷属性|眩晕效果,"client: skill tooltip, condition 3 (skill 107)",new
+c:skilldesc:107:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 107) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:107:20,Faint Chance: %.0f%%,Szansa na Omdlenie: %.0f%%,眩晕概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 107) | keep: %.0f | max 64 characters",new
+c:skilldesc:108:2,Lightning Claw ,Burzowy Szpon,暴雷 ,"client: skill tooltip, skill name (skill 108)",new
+c:skilldesc:108:3,Lightning Punch,Piorunowy Cios,怒天雷,"client: skill tooltip, skill name (M) (skill 108)",new
+c:skilldesc:108:4,Thunder Punch ,Pięść Grzmotu,五雷轰顶 ,"client: skill tooltip, skill name (G/P) (skill 108)",new
+c:skilldesc:108:5,Summon a Thunderbolt to your fist. ,Wykonaj Piorunową Pięść.,将雷霆召唤到你的拳头之中。 ,"client: skill tooltip, description (skill 108)",new
+c:skilldesc:108:6,Long-Range Attack,Atak z dystansu,远程攻击,"client: skill tooltip, condition 1 (skill 108)",new
+c:skilldesc:108:7,Lightning Attribute,Atrybut Błyskawicy,雷属性,"client: skill tooltip, condition 2 (skill 108)",new
+c:skilldesc:108:8,Chain Reaction Attack,Atak łańcuchowy,连锁攻击,"client: skill tooltip, condition 3 (skill 108)",new
+c:skilldesc:108:17,Magic Attack Power %.0f-%.0f ,Magiczna Siła Ataku %.0f-%.0f,法术攻击 %.0f-%.0f ,"client: skill tooltip, effect line 1 (skill 108) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:109:2,Cure,Leczenie,光浴,"client: skill tooltip, skill name (skill 109)",new
+c:skilldesc:109:3,Heal,Uzdrowienie,光神,"client: skill tooltip, skill name (M) (skill 109)",new
+c:skilldesc:109:4,Aid of Light,Pomoc Światła,佛光普照,"client: skill tooltip, skill name (G/P) (skill 109)",new
+c:skilldesc:109:5,Heal wounds with the aid of light.,Leczy urazy za pomocą światła,用光明来治愈伤痛吧。,"client: skill tooltip, description (skill 109)",new
+c:skilldesc:109:6,Restores HP,Regeneruje PŻ,恢复生命,"client: skill tooltip, condition 1 (skill 109)",new
+c:skilldesc:109:7,Cures Negative Effects,Leczy negatywne efekty,清除负面状态,"client: skill tooltip, condition 2 (skill 109)",new
+c:skilldesc:109:8,Usable on a party member|Activates Heavenly Shield,Możliwość użycia na członku grupy|Aktywuje Niebiańską Tarcze,可对队友使用|触发天之盾,"client: skill tooltip, condition 3 (skill 109)",new
+c:skilldesc:109:17,Restore HP %.0f-%.0f,Przywraca PŻ %.0f,恢复生命 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 109) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:109:20,Cures Negative Effects Chance %.0f%%,Szansa na usunięcie negat. efektów %.0f%%,清除负面状态概率 %.0f%%,"client: skill tooltip, effect line 2 (skill 109) | keep: %.0f | max 64 characters",new
+c:skilldesc:109:23,Monster Damage Absorption +%.0f,Absorpcja obrażeń potwora +%.0f,吸收怪物伤害 +%.0f,"client: skill tooltip, effect line 3 (skill 109) | keep: %.0f | max 64 characters",new
+c:skilldesc:110:2,Swiftness,Zwinność ,飘仙,"client: skill tooltip, skill name (skill 110)",new
+c:skilldesc:110:3,Quickness,Szybkość ,轻衣,"client: skill tooltip, skill name (M) (skill 110)",new
+c:skilldesc:110:4,Speed of Wind,Prędkość Wiatru ,飘渺踏云,"client: skill tooltip, skill name (G/P) (skill 110)",new
+c:skilldesc:110:5,Run as fast as the Wind.,Biegnij szybko jak wiatr ,以最快的速度奔跑吧。,"client: skill tooltip, description (skill 110)",new
+c:skilldesc:110:6,Increases Moving Speed,Zwiększa Szybkość Ruchu,提高移动速度,"client: skill tooltip, condition 1 (skill 110)",new
+c:skilldesc:110:7,Reduce Casting Speed,Zmniejsza się Czas Ładowania Umiejętności,缩短施法时间,"client: skill tooltip, condition 2 (skill 110)",new
+c:skilldesc:110:8,Can be used on group members|Used on another player: -25% bonus value.,Możliwość użycia na członków grupy|Użycie na innym graczu -25% wartości bonusu.,可对队友使用|对其他玩家施放时效果降低25%。,"client: skill tooltip, condition 3 (skill 110)",new
+c:skilldesc:110:17,Moving Speed +%.0f%%,Szybkość Ruchu +%.0f%% ,移动速度 +%.0f%%,"client: skill tooltip, effect line 1 (skill 110) | keep: %.0f | max 64 characters",new
+c:skilldesc:110:20,Casting Speed +%.0f%%,Czas Ładowania -%.0f%% ,施法速度 +%.0f%%,"client: skill tooltip, effect line 2 (skill 110) | keep: %.0f | max 64 characters",new
+c:skilldesc:111:2,Attack Up,Zwiększenie Ataku,神曲,"client: skill tooltip, skill name (skill 111)",new
+c:skilldesc:111:3,Support Attack,Podwyższenie Ataku,强魄术,"client: skill tooltip, skill name (M) (skill 111)",new
+c:skilldesc:111:4,Strengthened Attack,Wzmocnienie Ataku,魂雷圣体,"client: skill tooltip, skill name (G/P) (skill 111)",new
+c:skilldesc:111:5,Strengthen a partner.,Wzmacnia siłę partnera,增强同伴的战斗力。,"client: skill tooltip, description (skill 111)",new
+c:skilldesc:111:6,Increases Attack Power,Zwiększa Siłę Ataku,提高攻击力,"client: skill tooltip, condition 1 (skill 111)",new
+c:skilldesc:111:7,Can be used on group members|Used on another player: -25% bonus value.,Możliwość użycia na członków grupy|Użycie na innym graczu -25% wartości bonusu.,可对队友使用|对其他玩家施放时效果降低25%。,"client: skill tooltip, condition 2 (skill 111)",new
+c:skilldesc:111:8,Magic attack bonus when used on yourself,Premia magicznego ataku przy użyciu na siebie,对自己施放时额外提高法术攻击,"client: skill tooltip, condition 3 (skill 111)",new
+c:skilldesc:111:17,Attack Power +%.1f ,Siła Ataku: +%.0f,攻击力 +%.1f ,"client: skill tooltip, effect line 1 (skill 111) | keep: %.1f | max 64 characters",new
+c:skilldesc:111:20,Magic Damage (all) +%.0f%%,Magiczne Obrażenia (ogólne) +%.0f%%,全部法术伤害 +%.0f%%,"client: skill tooltip, effect line 2 (skill 111) | keep: %.0f | max 64 characters",new
+c:skilldesc:111:23,Magic Damage against monsters +%.0f%%,Magiczne Obrażenia w potwory +%.0f%%,对怪物法术伤害 +%.0f%%,"client: skill tooltip, effect line 3 (skill 111) | keep: %.0f | max 64 characters",new
+c:skilldesc:111:26,Bonus: Magic Damage against monsters +%.0f,Premia: Magiczne obrażenia w potwory +%.0f,额外对怪物法术伤害 +%.0f,"client: skill tooltip, effect line 4 (skill 111) | keep: %.0f | max 64 characters",new
+c:skilldesc:121:2,Leadership,Dowodzenie,统帅,"client: skill tooltip, skill name (skill 121)",new
+c:skilldesc:121:5,Ability to lead partners.,Umiejętność dowodzenia członkami grupy.,能够带领合作伙伴共同前进的能力。,"client: skill tooltip, description (skill 121)",new
+c:skilldesc:122:2,Combo,Kombinacja,连招,"client: skill tooltip, skill name (skill 122)",new
+c:skilldesc:122:5,Improve your attack chains by reading Combo books.,"Rozwijaj technikę łączenia ciosów, czytając księgi Combo.",通过阅读组合书籍来改进你的攻击策略。,"client: skill tooltip, description (skill 122)",new
+c:skilldesc:122:6,"10 points: 1 extra hit, +15 damage","10 punktów: +1 uderzenie w serii, +15 obrażeń",10点追加1次攻击，伤害+15,"client: skill tooltip, condition 1 (skill 122)",new
+c:skilldesc:122:7,"20 points: 2 extra hits, +40 damage","20 punktów: +2 uderzenia w serii, +40 obrażeń",20点追加2次攻击，伤害+40,"client: skill tooltip, condition 2 (skill 122)",new
+c:skilldesc:122:8,"30 points: 2 extra hits, +70 damage|Damage against monsters only, never by skills:|on foot: 5th and 6th hit of the chain (Combo on);|mounted: every 8th/6th/5th hit or shot (10/20/30 pts);|archer on foot: a shot striking 4 or more targets","30 punktów: +2 uderzenia w serii, +70 obrażeń|Obrażenia tylko w potwory, bez umiejętności:|pieszo: 5. i 6. cios serii (włączone Combo);|z konia: co 8./6./5. cios lub strzał (10/20/30 pkt);|łucznik pieszo: strzała w co najmniej 4 cele",30点追加2次攻击，伤害+70|仅对怪物生效，技能不触发|步行时开启连击，第5和第6击生效|骑乘时每8、6、5次攻击或射击生效(对应10、20、30点)|步行射箭时一次命中至少4个目标,"client: skill tooltip, condition 3 (skill 122)",new
+c:skilldesc:123:2,Fishing,Łowienie,钓鱼,"client: skill tooltip, skill name (skill 123)",new
+c:skilldesc:123:5,Fishing knowledge.,Wiedza o łowieniu ryb.,掌握钓鱼的技巧。,"client: skill tooltip, description (skill 123)",new
+c:skilldesc:124:2,Gathering,Zbieractwo,采矿,"client: skill tooltip, skill name (skill 124)",new
+c:skilldesc:124:5,Ability to retrieve natural resources.,Umiejętność w pozyskiwaniu zasobów z natury.,从自然环境中采集资源。,"client: skill tooltip, description (skill 124)",new
+c:skilldesc:125:2,Item Creation,Tworzenie Przedmiotu,锻造,"client: skill tooltip, skill name (skill 125)",new
+c:skilldesc:125:5,Create an item.,Stwórz przedmiot,制作物品。,"client: skill tooltip, description (skill 125)",new
+c:skilldesc:126:2,Shinsoo Language,Język Shinsoo,唐文宝典,"client: skill tooltip, skill name (skill 126)",new
+c:skilldesc:126:5,You can understand the Shinsoo language.,Rozumiesz język Shinsoo.,提高对盛唐国语言的理解力。,"client: skill tooltip, description (skill 126)",new
+c:skilldesc:127:2,Chunjo Language,Język Chunjo,秦文宝典,"client: skill tooltip, skill name (skill 127)",new
+c:skilldesc:127:5,You can understand the Chunjo language.,Rozumiesz język Chunjo.,提高对秦皇国语言的理解力。,"client: skill tooltip, description (skill 127)",new
+c:skilldesc:128:2,Jinno Language,Język Jinno,汉文宝典,"client: skill tooltip, skill name (skill 128)",new
+c:skilldesc:128:5,You can understand the Jinno language.,Rozumiesz język Jinno.,提高对汉武国语言的理解力。,"client: skill tooltip, description (skill 128)",new
+c:skilldesc:129:2,Polymorph,Polimorfia,幻化,"client: skill tooltip, skill name (skill 129)",new
+c:skilldesc:129:5,Transform into a monster.,Przemiana w potwora,变成怪物。,"client: skill tooltip, description (skill 129)",new
+c:skilldesc:130:2,Horse Riding,Jeździectwo,骑乘,"client: skill tooltip, skill name (skill 130)",new
+c:skilldesc:130:5,Ability to ride a horse.,Umiejętność jazdy na koniu,骑马的能力。,"client: skill tooltip, description (skill 130)",new
+c:skilldesc:131:2,Call Horse,Przywołaj Konia,召唤,"client: skill tooltip, skill name (skill 131)",new
+c:skilldesc:131:5,Summon a horse.,Zwiększa szansę na przywołanie konia.,召唤一匹马过来。,"client: skill tooltip, description (skill 131)",new
+c:skilldesc:132:2,Sprint,Sprint,疾跑,"client: skill tooltip, skill name (skill 132)",new
+c:skilldesc:132:5,"In the old days of our world, people ran their prey to death. Uses stamina (yellow bar). Increases movement speed up to 150 points on foot, with no limit while riding.","W dawnych czasach naszego świata, ludzie zabiegiwali zwierzynę na śmierć. Utylizuje punkty staminy (żółty pasek). Zwiększa szybkość ruchu do 150 punktów (pieszo), konno bez ograniczeń.",在我们世界的过去，人们会驱使猎物直到它们死亡。消耗耐力值（黄色条条）。在步行时，移动速度最多可提升150点，而在骑马时则没有限制。,"client: skill tooltip, description (skill 132)",new
+c:skilldesc:137:2,Horseback Slash,Cięcie z Siodła,追风斩,"client: skill tooltip, skill name (skill 137)",new
+c:skilldesc:137:5,Attack enemies whilst riding a horse. (from lv. 50),Atakuj wrogów podczas jazdy konnno. (od poz.50),骑马时攻击敌人。（从50级开始适用）,"client: skill tooltip, description (skill 137)",new
+c:skilldesc:137:6,Riding Skill,Umiejętność Jeździecka,骑乘技能,"client: skill tooltip, condition 1 (skill 137)",new
+c:skilldesc:138:2,Horse Stump,Stąpnięcie Konia,摧敌讨,"client: skill tooltip, skill name (skill 138)",new
+c:skilldesc:138:5,Attack all nearby enemies. (from level 52),Zaatakuj wszystkich wrogów w pobliżu. (od p. 52),攻击所有附近的敌人。（从等级52开始）,"client: skill tooltip, description (skill 138)",new
+c:skilldesc:138:6,Riding Skill,Umiejętność jeździecka,骑乘技能,"client: skill tooltip, condition 1 (skill 138)",new
+c:skilldesc:139:2,Power Wave,Fala Mocy,威陵破,"client: skill tooltip, skill name (skill 139)",new
+c:skilldesc:139:5,Attack all enemies from your horse. (from lv.55),"Atakuj wszystkich wrogów, którzy atakują z dystansu (np. łucznicy). (od poz. 55)",骑在马上攻击周围所有敌人。（55级起可用）,"client: skill tooltip, description (skill 139)",new
+c:skilldesc:139:6,Riding Skill,Umiejętność Jeździecka,骑乘技能,"client: skill tooltip, condition 1 (skill 139)",new
+c:skilldesc:139:17,Attack Power %.0f-%.0f,Siła Ataku %.0f-%.0f,攻击力 %.0f-%.0f,"client: skill tooltip, effect line 1 (skill 139) | keep: %.0f %.0f | max 64 characters",new
+c:skilldesc:140:2,Arrow Storm,Grad Strzał,秋叶乱舞,"client: skill tooltip, skill name (skill 140)",new
+c:skilldesc:140:5,Shoot arrows while you are riding. (from lv.50),Posyłaj strzały z siodła. (od p. 50),骑马时射箭。（50级起可用）,"client: skill tooltip, description (skill 140)",new
+c:skilldesc:140:6,Riding Skill,Umiejętność jeździecka,骑乘技能,"client: skill tooltip, condition 1 (skill 140)",new
+c:skilldesc:151:2,Dragon Eyes,Smocze Oczy,龙眼,"client: skill tooltip, skill name (skill 151)",new
+c:skilldesc:151:5,Increase Maximum Dragon Ghost.,Zwiększa maksimum Ducha Smoka,增加最大龙鬼的数量。,"client: skill tooltip, description (skill 151)",new
+c:skilldesc:151:17,Max. Dragon Ghost Increase +%.0f,Maksymalny Duch Smoka +%.0f,龙魂上限 +%.0f,"client: skill tooltip, effect line 1 (skill 151) | keep: %.0f | max 64 characters",new
+c:skilldesc:152:2,Blood of Dragon God,Krew Boga Smoków,龙血,"client: skill tooltip, skill name (skill 152)",new
+c:skilldesc:152:5,Increase Max HP of all guild members for a period of time.,Zwiększ na pewien czas maks. ilość swoich PŻ.,在一段时间内增加所有帮会成员的生命值。,"client: skill tooltip, description (skill 152)",new
+c:skilldesc:152:6,Guild War Only,Tylko Wojna gildii,仅限帮会战,"client: skill tooltip, condition 1 (skill 152)",new
+c:skilldesc:152:17,Max. HP Increase +%.0f%%,Maks. PŻ +%.0f%%,生命上限 +%.0f%%,"client: skill tooltip, effect line 1 (skill 152) | keep: %.0f | max 64 characters",new
+c:skilldesc:153:2,Benediction of Dragon God,Błogosławieństwo Boga Smoków,龙神,"client: skill tooltip, skill name (skill 153)",new
+c:skilldesc:153:5,Increase Max SP of all guild members for a period of time.,Zwiększ na pewien czas maks. ilość swoich PE.,在一段时间内增加所有帮会成员的魔法值上限。,"client: skill tooltip, description (skill 153)",new
+c:skilldesc:153:6,Guild War Only,Tylko wojna gildii,仅限帮会战,"client: skill tooltip, condition 1 (skill 153)",new
+c:skilldesc:153:17,Max. SP Increase +%.0f%%,Maks. PE +%.0f%%,内力上限 +%.0f%%,"client: skill tooltip, effect line 1 (skill 153) | keep: %.0f | max 64 characters",new
+c:skilldesc:154:2,Holy Armour,Święta Zbroja,龙铠,"client: skill tooltip, skill name (skill 154)",new
+c:skilldesc:154:5,Increase defence of all guild members for a period of time.,Zwiększ na pewien czas swoją obronę.,在一段时间内提升所有帮会成员的防御力。,"client: skill tooltip, description (skill 154)",new
+c:skilldesc:154:6,Guild War Only,Tylko wojna gildii,仅限帮会战,"client: skill tooltip, condition 1 (skill 154)",new
+c:skilldesc:154:17,Defence Increase +%.1f%%,Obrona +%.1f%%,防御力 +%.1f%%,"client: skill tooltip, effect line 1 (skill 154) | keep: %.1f | max 64 characters",new
+c:skilldesc:155:2,Acceleration,Akceleracja,龙腾,"client: skill tooltip, skill name (skill 155)",new
+c:skilldesc:155:5,Increase attack and motion speed of all guild members for a period of time.,Zwiększa przez określony czas szybkość ataku i szybkość ruchu,在一段时间内提升所有帮会成员的攻击力和移动速度。,"client: skill tooltip, description (skill 155)",new
+c:skilldesc:155:6,Guild War Only,Tylko wojna gildii,仅限帮会战,"client: skill tooltip, condition 1 (skill 155)",new
+c:skilldesc:155:17,Attack Speed and Motion Increase +%.1f,Szybkość ataku i ruchu zwiększona +%.1f,攻速和移速 +%.1f,"client: skill tooltip, effect line 1 (skill 155) | keep: %.1f | max 64 characters",new
+c:skilldesc:156:2,Rage of Dragon God,Furia Boga Smoków,龙怒,"client: skill tooltip, skill name (skill 156)",new
+c:skilldesc:156:5,Increase Critical Hit Chance of all guild members for a period of time.,Zwiększ na pewien czas szanse na zadanie ciosu krytycznego.,在一定时间内提升所有帮会成员的暴击率。,"client: skill tooltip, description (skill 156)",new
+c:skilldesc:156:6,Guild War Only,Tylko wojna gildii,仅限帮会战,"client: skill tooltip, condition 1 (skill 156)",new
+c:skilldesc:156:17,Increase Critical Hit Chance +%.0f%%,szansę na cios krytyczny +%.0f%%,暴击率 +%.0f%%,"client: skill tooltip, effect line 1 (skill 156) | keep: %.0f | max 64 characters",new
+c:skilldesc:157:2,Casting Aid,Magiczna Pomoc,龙佑,"client: skill tooltip, skill name (skill 157)",new
+c:skilldesc:157:5,Decrease cool down time of all guild members for a period of time.,Zmniejsz na pewien czas czas regeneracji swoich umiejętności.,缩短所有帮会成员的下放冷却时间一段时间。,"client: skill tooltip, description (skill 157)",new
+c:skilldesc:157:6,Guild War Only,Tylko wojna gildii,仅限帮会战,"client: skill tooltip, condition 1 (skill 157)",new
+c:skilldesc:157:17,Casting Speed Increase +%.0f%%,Czas regeneracji -%.0f%%,施法速度 +%.0f%%,"client: skill tooltip, effect line 1 (skill 157) | keep: %.0f | max 64 characters",new
+c:file:rules,"General
+1.1. Metin2 Singleplayer is a free fan project: the server runs on your own computer and the world is populated by bots (Playerbots). The project is not affiliated with Gameforge or Webzen.[ENTER]1.2. Releases and updates of the project are published on GitHub: github.com/TieruYT/metin2-playerbots.[ENTER]1.3. You play at your own risk. The project is provided ""as is"", without any warranty.
+Rules
+2.1. On your own server you play as you like. The admin / admin account is the test account of your installation.[ENTER]2.2. If you share the server with friends, you are its administrator and you keep order: fair play, respect for others, no cheating and no spoiling other people's game.[ENTER]2.3. Do not pass the package off as your own and do not make money from it. Since version 2.2.55 the project is licensed under CC BY-NC-ND 4.0 (the LICENSE file in the server folder): you may use it and share the official packages unchanged if you credit the author and do not make money from it; you may not share adaptations or separate distributions. The project is and stays free.
+Supporting the project
+3.1. Development, testing and the test server cost time and money. If you enjoy the project, you can buy the authors a coffee: buycoffee.to/metin2-playerbots.[ENTER]3.2. Support is entirely voluntary and unlocks nothing in the game.
+Community and help
+4.1. The project's Discord: discord.gg/DyCxXdZtnV - report bugs, ideas and questions there; news of new versions appears there too.[ENTER]4.2. When you report a bug, attach the log bundle from the launcher (DIAGNOSTICS, ""Collect logs (ZIP)""). Without it, hardly anything can be fixed.
+Privacy
+5.1. Everything runs locally: the client connects only to 127.0.0.1, and the server opens no ports to the outside.[ENTER]5.2. The game sends your data nowhere. The launcher connects to GitHub only to check whether there is a new version.
+Changes to these rules
+6.1. A new version of the game may bring new content to this window. It will then be shown again at your next login.[ENTER]6.2. Have fun!","Postanowienia ogólne
+1.1. Metin2 Singleplayer to darmowy projekt fanowski: serwer działa na Twoim komputerze, a świat zaludniają boty (Playerbots). Projekt nie jest powiązany z Gameforge ani Webzen.[ENTER]1.2. Wydania i aktualizacje projektu są publikowane na GitHubie: github.com/TieruYT/metin2-playerbots.[ENTER]1.3. Korzystasz z gry na własną odpowiedzialność. Projekt jest dostarczany w stanie „jak jest”, bez gwarancji.
+Zasady
+2.1. Na własnym serwerze grasz, jak chcesz. Konto admin / admin jest kontem testowym Twojej instalacji.[ENTER]2.2. Jeżeli udostępniasz serwer znajomym, to Ty jesteś jego administratorem i odpowiadasz za porządek: gra fair, szacunek dla innych, żadnych oszustw ani przeszkadzania w grze.[ENTER]2.3. Nie podawaj paczki jako własnej i nie zarabiaj na niej. Od wersji 2.2.55 projekt jest na licencji CC BY-NC-ND 4.0 (plik LICENSE w folderze serwera): możesz z niego korzystać i udostępniać oficjalne paczki bez zmian, jeśli podasz autora i nie zarabiasz na nim; przeróbek i osobnych dystrybucji udostępniać nie wolno. Projekt jest i pozostaje darmowy.
+Wsparcie projektu
+3.1. Rozwój, testy i serwer testowy kosztują czas i pieniądze. Jeżeli projekt sprawia Ci radość, możesz postawić kawę autorom: buycoffee.to/metin2-playerbots.[ENTER]3.2. Wsparcie jest całkowicie dobrowolne i niczego nie odblokowuje w grze.
+Społeczność i pomoc
+4.1. Discord projektu: discord.gg/DyCxXdZtnV — tam zgłaszaj błędy, pomysły i pytania, tam też pojawiają się informacje o nowych wersjach.[ENTER]4.2. Zgłaszając błąd, dołącz paczkę logów z launchera (przycisk „ZBIERZ LOGI”). Bez niej trudno cokolwiek naprawić.
+Prywatność
+5.1. Wszystko działa lokalnie: klient łączy się wyłącznie z 127.0.0.1, serwer nie otwiera żadnych portów na zewnątrz.[ENTER]5.2. Gra nie wysyła nigdzie Twoich danych. Launcher łączy się z GitHubem tylko po to, żeby sprawdzić, czy jest nowa wersja.
+Zmiany regulaminu
+6.1. Nowa wersja gry może przynieść nową treść tego okna. Pokaże się ono ponownie przy najbliższym logowaniu.[ENTER]6.2. Miłej gry!","总则
+1.1. 《倚天2》单机版是玩家自制的免费项目。服务器在你的电脑上运行，游戏世界中的其他角色由机器人（Playerbots）扮演。本项目与 Gameforge 和 Webzen 均无关联。[ENTER]1.2. 项目版本与更新发布在 GitHub 上，地址为 github.com/TieruYT/metin2-playerbots。[ENTER]1.3. 本项目按现状提供，不作任何担保。游玩风险由你自行承担。
+游戏规则
+2.1. 在自己的服务器上，你可以自由决定玩法。admin / admin 是本地安装时提供的测试账号和密码。[ENTER]2.2. 若你邀请朋友一起玩，你就是服务器管理员，负责维护秩序。请公平游戏、尊重他人，不作弊，不干扰他人游玩。[ENTER]2.3. 请勿冒充本项目的作者或借此牟利。从 2.2.55 版起，本项目采用 CC BY-NC-ND 4.0 许可（见服务器文件夹中的 LICENSE）。注明作者且不牟利时，可使用本项目并原样分享官方安装包。不得传播改编版或另行打包的发行版。本项目将始终免费。
+支持项目
+3.1. 开发、测试和维护测试服都需要时间和经费。若你喜欢这个项目，可以请作者们喝杯咖啡，地址为 buycoffee.to/metin2-playerbots。[ENTER]3.2. 支持完全自愿，不会解锁任何游戏内容。
+社区与帮助
+4.1. 项目的 Discord 地址为 discord.gg/DyCxXdZtnV。你可在这里报告问题、提出建议或咨询，新版本消息也会在这里发布。[ENTER]4.2. 反馈问题时，请附上启动器导出的日志包（“诊断”中的“收集日志（ZIP）”）。缺少日志时很难查明原因。
+隐私
+5.1. 所有程序均在本地运行。客户端只连接 127.0.0.1，服务器不对外开放端口。[ENTER]5.2. 游戏不会向外发送你的数据。启动器仅在检查新版本时连接 GitHub。
+规则变更
+6.1. 游戏更新后，此处的内容可能会有变化。届时，下次登录会再次显示本窗口。[ENTER]6.2. 祝你游戏愉快！",client: the rules window | keep: [ENTER] = new line | new lines allowed | the whole file in one cell; keep the line breaks as they are,new
+c:file:jobdesc_warrior,"[DELAY value;0]
+By virtue of their heavy[ENTER]
+armour, weapons and skills,[ENTER]
+Warriors play a crucial role[ENTER]
+in close combat situations.[ENTER]
+Their two aims in life are[ENTER]
+[WAIT]
+for raw physical strength[ENTER]
+combined with a balanced and[ENTER]
+serene psyche. Depending on[ENTER]
+their chosen specialisation,[ENTER]
+Warriors can deal out[ENTER]
+[WAIT]
+devastating amounts of[ENTER]
+damage with two-handed[ENTER]
+weapons, or skilfully[ENTER]
+combine shield and sword to[ENTER]
+neutralise the attacks of[ENTER]
+[WAIT]
+multiple enemies.","[DELAY value;0]
+Dzięki swoim umiejętnościom[ENTER]
+oraz możliwości noszenia[ENTER]
+ciężkich zbroi Wojownicy[ENTER]
+odgrywają ważną rolę w[ENTER]
+walkach w zwarciu. Jedyne[ENTER]
+czego pragną, to bardzo[ENTER]
+silne ciało i zbalansowany[ENTER]
+umysł. Zgodnie z ich[ENTER]
+zwyczajami i specjalizacją[ENTER]
+mogą albo zadawać ogromne[ENTER]
+obrażenia dzięki oburęcznym[ENTER]
+broniom albo parować ataki[ENTER]
+wroga mieczem i tarczą.","[DELAY value;0]
+猛将身披重甲，[ENTER]
+手持利器，武艺精湛，[ENTER]
+在近身交锋时[ENTER]
+往往能左右战局。[ENTER]
+他们毕生追求的，[ENTER]
+[WAIT]
+是强健的体魄，[ENTER]
+也是临敌不乱的[ENTER]
+沉着心境。[ENTER]
+随着流派不同，[ENTER]
+猛将既能挥动[ENTER]
+[WAIT]
+威力惊人的双手兵器，[ENTER]
+给敌人以重创，[ENTER]
+也能凭借精妙的[ENTER]
+剑盾配合，[ENTER]
+化解来自[ENTER]
+[WAIT]
+多名敌人的围攻。",client: class description (character creation) | keep: [DELAY value;0] [WAIT]; [ENTER] = new line | new lines allowed | the whole file in one cell; keep the line breaks as they are,new
+c:file:jobdesc_assassin,"[DELAY value;0]
+Ninjas are professional[ENTER]
+killers, capable of carrying[ENTER]
+out silent and deadly[ENTER]
+attacks from their ambush.[ENTER]
+To maximise their speed and[ENTER]
+[WAIT]
+agility, these shadowy[ENTER]
+assassins of the night wear[ENTER]
+only the lightest armour, so[ENTER]
+as not to hinder their fleet[ENTER]
+and fluid movements.[ENTER]
+[WAIT]
+Depending on their[ENTER]
+particular areas of[ENTER]
+expertise, Ninjas can use[ENTER]
+their mastery of the dagger[ENTER]
+in close quarters, or wield[ENTER]
+[WAIT]
+a bow and arrow from[ENTER]
+distance.","[DELAY value;0]
+Ninja są profesjonalnymi[ENTER]
+zabójcami, którzy są w[ENTER]
+stanie zaatakować swojego[ENTER]
+przeciwnika z zaskoczenia.[ENTER]
+Aby zapewnić sobie[ENTER]
+odpowiednią zwinność i[ENTER]
+szybkość, prawdziwi Ninja[ENTER]
+noszą tylko lekkie pancerze[ENTER]
+ochronne. Zgodnie z ich[ENTER]
+profesją Ninja są albo[ENTER]
+mistrzami sztyletów albo[ENTER]
+doskonale atakują z dystansu[ENTER]
+za pomocą Łuku.","[DELAY value;0]
+刺客精于暗杀。[ENTER]
+他们埋伏在暗处，[ENTER]
+悄无声息地出手，[ENTER]
+一击便能取人性命。[ENTER]
+为了让身法[ENTER]
+[WAIT]
+更加迅捷灵活，[ENTER]
+这些夜行的杀手[ENTER]
+只穿最轻便的护甲，[ENTER]
+以免行动时[ENTER]
+受到半分牵绊。[ENTER]
+[WAIT]
+刺客各有所长。[ENTER]
+有人精通短刃，[ENTER]
+凭借手中的匕首[ENTER]
+贴身制敌，[ENTER]
+也有人擅使弓箭，[ENTER]
+[WAIT]
+能在远处[ENTER]
+取敌性命。",client: class description (character creation) | keep: [DELAY value;0] [WAIT]; [ENTER] = new line | new lines allowed | the whole file in one cell; keep the line breaks as they are,new
+c:file:jobdesc_sura,"[DELAY value;0]
+Suras are fighters who were[ENTER]
+blessed with magical powers[ENTER]
+when they agreed to allow[ENTER]
+the Seed of Evil to grow in[ENTER]
+their arms. The magic under[ENTER]
+[WAIT]
+their control allows them to[ENTER]
+inflict damage on their[ENTER]
+enemies from afar, and they[ENTER]
+make competent melee[ENTER]
+fighters thanks to their[ENTER]
+[WAIT]
+excellent swordsmanship.[ENTER]
+Depending on their choice of[ENTER]
+specialisation, Suras can[ENTER]
+improve their attack spells[ENTER]
+or develop additional[ENTER]
+[WAIT]
+strengthening spells.","[DELAY value;0]
+Sura to wojownicy, którzy[ENTER]
+otrzymali potężne magiczne[ENTER]
+moce, gdy zgodzili się na[ENTER]
+przyjęcie do ich rąk[ENTER]
+diabelskiego nasiona. Dzięki[ENTER]
+temu są w stanie sprawnie[ENTER]
+posługiwać się mieczem w[ENTER]
+zwarciu albo ranić wroga na[ENTER]
+dystans przy użyciu magii.[ENTER]
+Poprzez specjalizację mogą[ENTER]
+ulepszać swoje zaklęcia[ENTER]
+ofensywne albo otrzymać inne[ENTER]
+moce wspierające.","[DELAY value;0]
+修罗原是习武之人。[ENTER]
+他们甘愿让邪恶之种[ENTER]
+在手臂中生根，[ENTER]
+从而获得了[ENTER]
+操纵魔法的力量。[ENTER]
+[WAIT]
+凭借这股力量，[ENTER]
+他们能从远处[ENTER]
+伤敌于无形。[ENTER]
+即使短兵相接，[ENTER]
+也能凭借一身[ENTER]
+[WAIT]
+精湛剑术与敌周旋。[ENTER]
+修罗分为两派，[ENTER]
+一派潜心钻研[ENTER]
+威力强大的攻击法术，[ENTER]
+另一派则修习[ENTER]
+[WAIT]
+强化自身的秘法。",client: class description (character creation) | keep: [DELAY value;0] [WAIT]; [ENTER] = new line | new lines allowed | the whole file in one cell; keep the line breaks as they are,new
+c:file:jobdesc_shaman,"[DELAY value;0]
+Employing the wisdom achieve[ENTER]
+through long years of[ENTER]
+intense study, the Shamans[ENTER]
+use spells and magic to[ENTER]
+attack their foes. Their[ENTER]
+[WAIT]
+mystical powers are also of[ENTER]
+great effect in supporting[ENTER]
+their allies. Depending on[ENTER]
+their focus, Shamans can[ENTER]
+provide a boost to attacks,[ENTER]
+[WAIT]
+or instead choose to enhance[ENTER]
+individual healing and[ENTER]
+support spells.","[DELAY value;0]
+Szamani są bardzo mądrzy i[ENTER]
+używają potężnych zaklęć[ENTER]
+oraz magii. Podczas bitwy i[ENTER]
+w trakcie wspierania swoich[ENTER]
+przyjaciół ich mistyczne[ENTER]
+zaklęcia są bardzo pomocne.[ENTER]
+Poprzez specjalizację[ENTER]
+Szamani mogą albo zwiększać[ENTER]
+swoją siłę ofensywną, albo[ENTER]
+ulepszać swoje umiejętności[ENTER]
+leczące i zaklęcia[ENTER]
+wspierające.","[DELAY value;0]
+神女常年苦修，[ENTER]
+学识渊博。[ENTER]
+她们将所学化为咒法，[ENTER]
+以神秘的力量[ENTER]
+击退来犯之敌。[ENTER]
+[WAIT]
+这份力量同样能[ENTER]
+为身边的同伴[ENTER]
+提供有力的支援。[ENTER]
+修行方向不同，[ENTER]
+神女既可增强攻势，[ENTER]
+[WAIT]
+也可潜心研习[ENTER]
+疗伤之术[ENTER]
+与辅助咒法。",client: class description (character creation) | keep: [DELAY value;0] [WAIT]; [ENTER] = new line | new lines allowed | the whole file in one cell; keep the line breaks as they are,new
+c:file:empiredesc_a,"[DELAY value;10]
+Shinsoo Kingdom[ENTER]
+[ENTER]
+The Shinsoo kingdom is located in the[ENTER]
+southern part of the continent. The[ENTER]
+main activity of[ENTER]
+[WAIT]
+the population is[ENTER]
+trade. Opened[ENTER]
+after the disintegration of the[ENTER]
+former empire by Yoon-Yoing,[ENTER]
+trade with[ENTER]
+[WAIT]
+the east quickly became[ENTER]
+a profitable arrangement.[ENTER]
+Shinsoo has conflicts[ENTER]
+with the western kingdom[ENTER]
+and the trade road[ENTER]
+[WAIT]
+can be dangerous.[ENTER]
+When they recognized[ENTER]
+the threat posed by[ENTER]
+the Metin Stones, the[ENTER]
+merchants armed themselves. Their [ENTER]
+[WAIT]
+aim is to defend themselves[ENTER]
+against western attacks,[ENTER]
+reopen the trade road [ENTER]
+and reunite the former[ENTER]
+empire under their[ENTER]
+[WAIT]
+Emperor.","[DELAY value;0]
+Królestwo Shinsoo[ENTER]
+[ENTER]
+Królestwo Shinsoo znajduje[ENTER]
+się na południu kontynentu.[ENTER]
+Mieszkańcy są w większości[ENTER]
+zajęci handlem. Stworzone[ENTER]
+przez Yoon-Yoing po tym, jak[ENTER]
+imperium upadło, stosunki[ENTER]
+handlowe ze wschodem[ENTER]
+doprowadziły szybko do[ENTER]
+ożywienia.[ENTER]
+Mieszkańcy walczą non stop z[ENTER]
+zachodem i ta trasa handlowa[ENTER]
+jest całkowicie odcięta.[ENTER]
+Będąc świadomi, że kamienie[ENTER]
+[WAIT]
+Metin są zagrożeniem dla ich[ENTER]
+podstaw życia, handlarze[ENTER]
+uzbroili się. Ich celem jest[ENTER]
+być w stanie przetrzymać[ENTER]
+ataki z zachodu, aby[ENTER]
+otworzyć ponownie wszystkie[ENTER]
+trasy handlowe i aby[ENTER]
+zjednoczyć cały kontynent[ENTER]
+pod ich dowództwem.","[DELAY value;10]
+盛唐国[ENTER]
+[ENTER]
+盛唐国位于大陆南部。[ENTER]
+这里的百姓[ENTER]
+大多以经商为生。[ENTER]
+[WAIT]
+昔日帝国瓦解后，[ENTER]
+尹永开辟了一条[ENTER]
+通往东方的商路。[ENTER]
+从那时起，[ENTER]
+盛唐国与东方的贸易[ENTER]
+[WAIT]
+很快就为商人们[ENTER]
+带来了丰厚的回报。[ENTER]
+然而盛唐国与西方诸地[ENTER]
+争端不断，[ENTER]
+这条商路也变得[ENTER]
+[WAIT]
+危机四伏。[ENTER]
+后来，商人们发现[ENTER]
+从天而降的陨石[ENTER]
+也在威胁家园，[ENTER]
+便纷纷拿起武器。[ENTER]
+[WAIT]
+他们决心自保，[ENTER]
+抵御来自西方的侵袭，[ENTER]
+重新打通商路，[ENTER]
+并拥戴自己的君主，[ENTER]
+让昔日分崩离析的帝国[ENTER]
+[WAIT]
+再度归于一统。",client: kingdom description (kingdom choice) | keep: [DELAY value;10] [WAIT]; [ENTER] = new line | new lines allowed | the whole file in one cell; keep the line breaks as they are,new
+c:file:empiredesc_b,"[DELAY value;10]
+Chunjo Kingdom[ENTER]
+[ENTER]
+The Chunjo Kingdom is[ENTER]
+located in the western part of[ENTER]
+the continent. It is a theocratic[ENTER]
+[WAIT]
+kingdom and is controlled[ENTER]
+by its spiritual leader. It[ENTER]
+was founded by[ENTER]
+Yoon-Young, a cousin of the[ENTER]
+former emperor. Yoon's[ENTER]
+[WAIT]
+wife possessed vast[ENTER]
+magical powers, and it was she[ENTER]
+helped very soon to see the[ENTER]
+threat caused by[ENTER]
+metin stones. He said[ENTER]
+[WAIT]
+many times that there was something[ENTER]
+what to do but was[ENTER]
+ignored. So it led to[ENTER]
+its people to a rebellion[ENTER]
+against the empire, that the[ENTER]
+[WAIT]
+seasoning was still standing.[ENTER]
+After the Empire[ENTER]
+succumbed, his kingdom entered[ENTER]
+at war with the regions[ENTER]
+east and had problems[ENTER]
+[WAIT]
+with the south. The people of[ENTER]
+kingdom of Chunjo wanted[ENTER]
+reign over all[ENTER]
+continent to have[ENTER]
+control of growing power[ENTER]
+[WAIT]
+of the Metin Stones.","[DELAY value;0]
+Królestwo Chunjo[ENTER]
+[ENTER]
+Królestwo Chunjo jest[ENTER]
+położone na wschodzie[ENTER]
+kontynentu. Jest to[ENTER]
+królestwo teokratyczne i[ENTER]
+jest prowadzone przez[ENTER]
+duchowych Przywódców.[ENTER]
+Królestwo było stworzone[ENTER]
+przez Yoon-Young, który jest[ENTER]
+kuzynem poprzedniego[ENTER]
+Imperatora. Jego żona,[ENTER]
+posiadająca potężne magiczne[ENTER]
+umiejętności, pomogła mu[ENTER]
+bardzo wcześnie dostrzec[ENTER]
+[WAIT]
+masywne zagrożenie[ENTER]
+spowodowane przez Kamienie[ENTER]
+Metin.[ENTER]
+Powiedział wiele razy, że[ENTER]
+coś trzeba zrobić, ale[ENTER]
+został zignorowany. Więc[ENTER]
+oprowadził swoich ludzi do[ENTER]
+rebelii przeciw istniejącemu[ENTER]
+jeszcze wtedy Imperium.[ENTER]
+Kiedy Imperium rozpadło się,[ENTER]
+jego Królestwo jest do tej[ENTER]
+pory w stanie wojny z[ENTER]
+regionami wschodnimi i ma[ENTER]
+problemy z Południem. Ludzie[ENTER]
+z królestwa Chunjo chcą[ENTER]
+[WAIT]
+zdobyć kontrolę nad całym[ENTER]
+kontynentem dzięki czemu[ENTER]
+będą w stanie pozbyć się[ENTER]
+rosnących mocy Kamieni[ENTER]
+Metin.","[DELAY value;10]
+秦皇国[ENTER]
+[ENTER]
+秦皇国位于大陆西部，[ENTER]
+是一个政教合一的国度，[ENTER]
+由宗教领袖[ENTER]
+[WAIT]
+统领全国。[ENTER]
+秦皇国的开国之君尹英，[ENTER]
+是前朝皇帝的堂亲。[ENTER]
+尹英的妻子[ENTER]
+身怀高深的法力。[ENTER]
+[WAIT]
+正是在她的帮助下，[ENTER]
+尹英很早便察觉到[ENTER]
+从天而降的陨石[ENTER]
+会给世人带来大祸。[ENTER]
+他一次又一次[ENTER]
+[WAIT]
+向朝廷进言，[ENTER]
+劝皇帝早作应对，[ENTER]
+可始终无人理会。[ENTER]
+尹英于是率领百姓，[ENTER]
+揭竿而起，[ENTER]
+[WAIT]
+反抗当时的帝国。[ENTER]
+旧帝国覆灭后，[ENTER]
+秦皇国又与东方诸地[ENTER]
+陷入战乱，[ENTER]
+同南方的关系[ENTER]
+[WAIT]
+也日益紧张。[ENTER]
+如今，秦皇国百姓[ENTER]
+一心想要统治[ENTER]
+整片大陆，[ENTER]
+借此掌控日益强大的[ENTER]
+[WAIT]
+陨石之力。",client: kingdom description (kingdom choice) | keep: [DELAY value;10] [WAIT]; [ENTER] = new line | new lines allowed | the whole file in one cell; keep the line breaks as they are,new
+c:file:empiredesc_c,"[DELAY value;10]
+Jinno Kingdom[ENTER]
+[ENTER]
+The Jinno kingdom is located in[ENTER]
+the eastern part of the[ENTER]
+continent. This kingdom was[ENTER]
+[WAIT]
+ founded on military might and[ENTER]
+the population is aggressive and militant.[ENTER]
+The leader of the Jinno[ENTER]
+kingdom is Ee-Ryoong,[ENTER]
+the son of the last[ENTER]
+[WAIT]
+emperor. He believes that he[ENTER]
+can reunite the former[ENTER]
+empire through war.[ENTER]
+Fears about the implications[ENTER]
+or effects of the Metin Stones[ENTER]
+[WAIT]
+are officially ignored. But[ENTER]
+secretly, Ee-Ryoong is trying[ENTER]
+to find a way to use[ENTER]
+the deadly power of[ENTER]
+the Metin Stones[ENTER]
+[WAIT]
+for military purposes.","[DELAY value;0]
+Królestwo Jinno[ENTER]
+[ENTER]
+Królestwo Jinoo znajduje się[ENTER]
+we wschodnich regionach[ENTER]
+kontynentu. Podstawą[ENTER]
+królestwa jest siła[ENTER]
+militarna. Jego ludzie są[ENTER]
+agresywni i lubiący wojnę.[ENTER]
+Królestwem Jinoo zarządza[ENTER]
+Ee-Ryoong, syn ostatniego[ENTER]
+Imperatora. Czuje się[ENTER]
+wybrany do zjednoczenia[ENTER]
+starego Imperium poprzez[ENTER]
+jego dominację i silną[ENTER]
+Armię.[ENTER]
+[WAIT]
+Boi się,że znaczenie i[ENTER]
+efekty Kamieni Metin są[ENTER]
+oficjalnie ignorowane przez[ENTER]
+Królestwo Jinoo.[ENTER]
+Sekretnie,	Ee-Ryoong próbuje[ENTER]
+wykorzystać destrukcyjne[ENTER]
+moce Kamieni Metin dla[ENTER]
+wojny.","[DELAY value;10]
+汉武国[ENTER]
+[ENTER]
+汉武国位于大陆东部。[ENTER]
+这个国家[ENTER]
+以武力立国，[ENTER]
+[WAIT]
+民风彪悍，崇尚征战。[ENTER]
+汉武国的君主[ENTER]
+名叫李龙，[ENTER]
+是前朝末代皇帝[ENTER]
+的儿子。[ENTER]
+[WAIT]
+他深信凭借武力，[ENTER]
+就能让昔日的帝国[ENTER]
+重归一统。[ENTER]
+对于陨石可能招致的[ENTER]
+种种灾祸，[ENTER]
+[WAIT]
+朝廷表面上置之不理。[ENTER]
+暗地里，李龙却在[ENTER]
+寻找一种办法，[ENTER]
+想把陨石那股[ENTER]
+足以致命的力量[ENTER]
+[WAIT]
+用在战场上。",client: kingdom description (kingdom choice) | keep: [DELAY value;10] [WAIT]; [ENTER] = new line | new lines allowed | the whole file in one cell; keep the line breaks as they are,new

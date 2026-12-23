@@ -1,0 +1,703 @@
+id,english,polski,translation,notes,status
+p:35565b581a83,Absorbs {} damage from monsters,,吸收来自怪物的 {} 点伤害,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:77ca8656b21b,Action on click (on_click),Akcja po kliknięciu (on_click),点击时执行的操作（on_click）,"panel: module text / panel: editsql/safety.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9a8be4306690,"Add PNG, TGA or DDS icons up to 128×128 pixels to the ZIP and upload it again.","Dodaj do ZIP-a ikony PNG, TGA lub DDS do 128×128 pikseli i wczytaj paczkę ponownie.",请将尺寸不超过 128×128 像素的 PNG、TGA 或 DDS 图标加入 ZIP 压缩包后重新上传。,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:394d91ddd049,Add a chest to this monster's drops,,为此怪物添加宝箱掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e00e3feab0bb,Add a row,Dodaj wiersz,添加数据行,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c7227cbda618,Add a similar row,Dodaj podobny wiersz,添加相似数据行,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:795adb5c432a,Add an advanced group,,添加高级掉落组,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:61be878ab6ef,Add an entry,,添加一条记录,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fc1290c0b39c,Add an item,Dodaj przedmiot,添加物品,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5186b6ba20c7,Add an item or choose another action,,请添加物品或选择其他操作,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:807615c9ae43,Add armours from a package,Dodaj zbroje z paczki,从资源包添加防具,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dbd08c009621,Add items with icons,Dodaj przedmioty z ikonami,添加带图标的物品,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:764fb837c2b1,Add material,Dodaj materiał,添加材料,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:78c0ce745eac,Add mounts from a package,Dodaj wierzchowce z paczki,从资源包导入坐骑,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:113cea8c3fcd,Add the numbers for the desired properties. 4 allows stacking.,Zsumuj liczby wybranych cech. 4 pozwala łączyć sztuki w stos.,将所需属性对应的数值相加。数值 4 表示允许堆叠。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f56f4f1d3ce5,"Add the restrictions. For example, 128 for dropping + 256 for selling gives 384.",Zsumuj zakazy. Przykład 128 za wyrzucanie + 256 za sprzedaż daje 384.,将各项限制的数值相加。例如，禁止丢弃为 128，禁止出售为 256，两项同时启用应填 384。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4ee301673556,Add this armour,Dodaj tę zbroję,添加此防具,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d6cdc616f91d,Add this item,Dodaj ten przedmiot,添加此道具,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0bdf9ea66404,Add this seal,Dodaj tę pieczęć,添加这个印章,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e68dc830906a,Add this weapon,Dodaj tę broń,添加此武器,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7ba4cf924d3e,Additional settings,Ustawienia dodatkowe,其他设置,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2bf9afbbfb83,"Adds points to both ends of the displayed attack ranges. For example, 80–100 plus 10 becomes 90–110. Combat includes the bonus.",Dodaje punkty do obu końców wyświetlanych zakresów ataku. Przykład 80–100 plus 10 daje 90–110. Silnik uwzględnia premię w walce.,为显示的攻击范围上下限同时增加固定点数。例如，80–100 增加 10 点后变为 90–110。战斗时也会计入这项加成。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4d064726954a,Advanced,Zaawansowane,高级设置,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:496b976d5acb,Advanced socket settings,Opcje techniczne gniazd,高级镶嵌孔设置,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:61a8b7ca7fe6,Advanced · drop conditions,,高级设置 · 掉落条件,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c5a8307a7abc,Advanced: drop groups,,高级掉落组,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:06c09a1ac142,After saving for this monster,,保存此怪物的设置后,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b8a118f30a1a,"After saving the draft you can configure costs, materials and stats.","Po zapisaniu projektu otworzysz kreator kosztów, materiałów i statystyk.",保存草稿后即可设置费用、材料和属性。,"panel: module text / panel: editsql/refining_drafts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:03b9172be8b4,"After the restart, close the game and synchronize the client to refresh icons, descriptions and stats. For another computer, download the world's data package.","Po restarcie zamknij grę i wybierz synchronizację klienta. Odświeży ona ikony, opisy i statystyki. Dla innego komputera możesz pobrać paczkę danych świata.",重启后，请关闭游戏并同步客户端，以刷新图标、说明和属性。其他电脑可下载本服的数据包。,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d7cb7f19ea4d,"After the restart, synchronize the client to display the new items and their stats.","Po restarcie zsynchronizuj klienta, aby pokazał nowe przedmioty i ich statystyki.",重启后请同步客户端，以显示新物品及其属性。,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7fcf064de1a8,"All copies of the selected items in character inventories, equipped gear, regular storage and Item Shop storage.","Wszystkie kopie wskazanych przedmiotów w ekwipunkach postaci, założonym wyposażeniu oraz w magazynach zwykłych i ItemShopu.",包括角色背包、已穿戴装备、普通仓库和商城仓库中的全部所选道具。,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6d28e7a73b26,All selected entries will use the same chance. Leave quantity blank to keep it as it is.,,所选条目将使用相同的概率。数量留空可保留原值。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5566da2c5c6f,Allows normal attacks while riding regardless of horse level.,Pozwala wykonywać zwykłe ataki podczas jazdy niezależnie od poziomu konia.,骑乘时允许普通攻击，不限制战马等级。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d6b216bd5992,Also show rewards for other levels,,同时显示其他等级的奖励,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:413c0d3ab186,Always online,Zawsze w grze,始终在线,"panel: module text / panel: playerbot_world_settings.py | the classic web panel (browser, UTF-8: any letter)",new
+p:caaa08019197,An edit is in progress - wait for it to finish.,"Edycja w toku - poczekaj, az skonczy sie poprzednia.",上一次编辑仍在处理中，请稍候。,"panel: module text / panel: bot_editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:91b3cafd9e64,An item with a custom setting in the list below does not drop from this chest for this monster – its custom setting replaces it.,,下方列表中已单独设置的道具，将按自定义规则掉落，不再从该怪物的此宝箱中掉落。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:dc7f33ba4c63,An upgrade target is missing (VNUM %d).,W łańcuchu brakuje przedmiotu po ulepszeniu (VNUM %d).,未找到强化目标（编号 %d）。,"panel: module text / panel: editsql/item_refining.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:62afd21e8876,Animation,Animacja,动画制作,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6786df54fc3c,Animation %s has no movement distance. Use a GR2 animation with root motion or include an MSA file with Accumulation.,,动画 %s 没有位移数据。请使用带根运动的 GR2 动画，或附上包含 Accumulation 参数的 MSA 文件。,"panel: module text | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:73a738c4f23d,Another draft uses this item as its upgrade result. Open the list of drafts and undo that draft's creation in the history.,Inny projekt używa tego przedmiotu jako wyniku ulepszenia. Otwórz listę projektów i cofnij dodanie tego projektu z historii.,另一个草稿将此物品设为强化结果。请打开草稿列表，在历史记录中撤销该草稿的创建操作。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bf09a1be6e1a,"Another installation is running, or this folder is not writable.",,另一个安装程序正在运行，或当前文件夹不可写入。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5152c5dc1274,Another item draft,Projekt innego przedmiotu,另一份物品草稿,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:af99ed7bc8e6,Another item's upgrade,Ulepszenie innego przedmiotu,其他物品的强化结果,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c0bb00504bf7,Another model is being checked. Try again in a moment.,,正在检查另一个模型，请稍后重试。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:41def7a0febe,Appearance,Wygląd,外貌,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9ae53819a2b4,Appearance files,Pliki wyglądu,外观文件,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f93139563042,Appearance filter,Filtr wyglądu,外观筛选,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0a4542632b9e,Apply all pending drafts (%d) and restart the game cores? Players will be disconnected for a moment.,Zastosować wszystkie oczekujące projekty (%d) i zrestartować rdzenie gry? Gracze zostaną na chwilę rozłączeni.,确定应用全部待处理草稿（%d 份）并重启游戏核心吗？所有在线玩家将短暂断线。,"panel: module text / panel: editsql/custom_items.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:6029891b52a9,Apply and restart,Zastosuj i zrestartuj,应用并重启,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b2bfb538cf8b,Apply drop rates and level difference,,计入掉落倍率和等级差,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:92684af979fb,Apply edited fields to the selected items. Other values keep their individual settings.,Zmienione pola zastosujesz do zaznaczonych pozycji. Pozostałe wartości zachowają swoje ustawienia.,将已修改的字段应用到所选道具，其他字段保留各自的原值。,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b01b87d9c2c8,Apply further changes,Zastosuj kolejne zmiany,继续应用更改,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5c4a25e4c1ba,Apply in game,Zastosuj w grze,在游戏中生效,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5e7867ba5741,Apply to selected,Zastosuj do zaznaczonych,应用到选中项,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4e48a1ed83f3,"Apply your prepared changes, then synchronize the client after the core restart.","Zastosuj przygotowane zmiany, a po restarcie rdzeni zsynchronizuj klienta.",先应用已准备好的更改，待游戏进程重启后再同步客户端。,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0278e087048d,Arc Range +Xm,,弓箭射程 +X 米,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:42dd2eb0bede,Arc Range +{}m,,弓箭射程 +{} 米,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:f05cf60a06f4,Archive or appearance files,Paczka lub pliki wyglądu,压缩包或外观文件,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:88cc80d7e36f,Armour defence,Obrona zbroi,防具防御力,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a6549f843e46,Armour models,Modele zbroi,防具模型,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9b99aff5e597,Armours detected: %d. Each entry includes both bodies under one VNUM.,Wykryte zbroje: %d. Każda pozycja zawiera obie sylwetki pod jednym VNUM.,检测到 %d 件防具。每件防具的男女模型共用一个物品编号。,"panel: module text / panel: editsql/custom_appearance_sets.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:e4f444969e4b,Arrow Resistance,,箭式阻力,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:74c6fa4c19aa,Arrow Resistance {}%,,箭矢抗性 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:746b9b9dccc8,Assigned files,Przypisane pliki,已分配的文件,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dc7c28fec0aa,At least one core rejected the file and kept its previous valid settings.,,至少有一个游戏进程拒绝了此文件，仍在使用之前的有效设置。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d9f7559482bf,Att bonus,,攻击加成,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a3d6512387b7,Att bonus +{}%,,攻击加成 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:8c642433c99f,Attack Speed +{}%,,攻击速度 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:f43babff1e7d,Attack Value +{},,攻击力 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:bc02582d197c,Attack Value +{}%,,攻击力 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:10cf44a44ae2,Attack below horse level 21,Atak bez 21. poziomu konia,战马未满 21 级时允许攻击,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:060152c23efd,Attack from this mount below horse level 21,Atak z wierzchowca bez 21. poziomu konia,战马未满 21 级时允许骑乘此坐骑攻击,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d9d6f2745219,Attack value against monsters,,对怪物攻击力,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:43eb84c46b90,Attack value against monsters +{},,对怪物攻击力 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:e2e307d47069,Attack value: {},Wartość Ataku: {},攻击力：{},"panel: module text / panel: editsql/item_tooltip.py | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:af44e896357b,Average Damage,,平均伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:36c82b7c35b4,Average Damage Resistance,,平均伤害抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:89ca2765aedf,Average Damage Resistance {}%,,平均伤害抗性 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:c6af4a2402c5,Average Damage {}%,,平均伤害 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:4d913a666ad4,Back to settings,Wróć do ustawień,返回设置页面,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:085a3d395ddf,Back to the item,Wróć do przedmiotu,返回物品,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:57da621eb4ee,Back to the list of drafts,Wróć do listy projektów,返回草稿列表,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4b715ac07c2b,Back to the monster's drops,,返回怪物掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e104c534a590,Base chance of random bonuses when a supported item is created. Enter a percentage from 0 to 100.,Bazowa szansa na losowe bonusy przy tworzeniu obsługiwanego przedmiotu. Wpisz procent 0–100.,创建支持随机属性的道具时，生成随机附加属性的基础概率。请填 0 至 100 的百分比。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e3e198b2a7c8,Base chance per kill in percent; the file stores four times the number (100% is 400). The change affects only this monster.,,每次击杀的基础概率以百分比表示，文件中保存的数值为输入值的 4 倍（100% 存为 400）。修改只影响此怪物。,"panel: module text | keep: % i | the classic web panel (browser, UTF-8: any letter)",new
+p:8a38c8361786,Base defence,Obrona bazowa,基础防御力,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8bf1ef5668b1,Batch,Zestaw,批量,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9a37a2a57dec,Bell Defence,,铃铛抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fc20a5d86f3f,Bell Defence {}%,,铃铛防御 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:f62e335ce43b,Below are six fields from the item database. The default when importing a seal is −1.,Poniżej jest sześć pól z bazy przedmiotów. Domyślna wartość przy imporcie pieczęci to −1.,以下是物品数据库中的六个字段。导入封印时默认值为 −1。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9bf6dd5f10b6,Belt capacity grade,Poziom pojemności pasa,腰带容量等级,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fb9359f0a3a2,Belt inventory,Ekwipunek pasa,腰带背包,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:66d919a8285d,Blackout chance,,眩晕概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d70fe2be03e3,Blackout chance {}%,,眩晕概率 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:e5e5358d5bf7,Blacksmith preview,Podgląd u kowala,王铁匠强化预览,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:24652e28b940,Blood,Krew,鲜血,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:731efc758725,Body armour,Zbroja na tułów,铠甲,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:531e1d7f7f53,Bonus {} ,Bonus {} ,附加属性 {} ,"panel: module text / panel: editsql/item_tooltip.py | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:17783919a3f5,Bonuses while riding,Bonusy podczas jazdy,骑乘时的属性加成,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:37358feea6d7,Bot counts and distribution,,机器人数量和分布,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:aa55cd944d5f,Bot rotation,Rotacja botów,机器人轮换,"panel: module text / panel: playerbot_world_settings.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9ebcb94dcedf,Both genders of the chosen class can wear the armour.,Zbroję założą obie płcie wybranej klasy.,所选职业的男女角色均可穿戴此防具。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4bf24a4c5a2c,Both requirement slots are occupied. Free one to add a time limit.,"Oba wymagania są zajęte. Zwolnij jedno, aby dodać limit czasu.",两个使用条件栏均已占用。请先腾出一个，再添加时间限制。,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d95b05b4948a,Break arrow resistance,,忽略箭矢抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c20a9b13016b,Break arrow resistance +{}%,,无视箭矢抗性 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:abf67f07aa9e,Break bell resistance,,穿透铃铛抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d50b101a880d,Break bell resistance +{}%,,无视铃铛抗性 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:aad5d8b6d915,Break dagger resistance,,无视匕首抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:74b8b63e3e39,Break dagger resistance +{}%,,无视匕首抗性 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:2ec6a6068af0,Break fan resistance,,无视扇子抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:199fbb8f0241,Break fan resistance +{}%,,无视扇子抗性 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:6dc0e877a2e2,Break sword resistance,,穿透剑类抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c7a8403208d2,Break sword resistance +{}%,,无视剑类抗性 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:f9d5360877c7,Break two-handed weapon resistance,,无视双手武器抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:db3c13c5f072,Break two-handed weapon resistance +{}%,,无视双手武器抗性 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:be8f24deebbd,Bulk Metin editing,Hurtowa edycja Metinów,批量编辑陨石,"panel: module text / panel: editsql/drop_bulk.py | the classic web panel (browser, UTF-8: any letter)",new
+p:87a5b1a4ef07,Bulk drop editing,Hurtowa edycja dropu,批量编辑掉落,"panel: module text / panel: editsql/drop_bulk.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dc84266129f2,Bulk edit,Edycja hurtowa,批量编辑,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7c2de0b851dd,Calculate grade stats,Oblicz statystyki poziomów,计算各强化等级的属性,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a2bda0605959,Can be upgraded to +9,Możliwość ulepszania do +9,可强化至 +9,"panel: module text / panel: editsql/refining_drafts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c4d120842c11,"Cancel the delivery if it is still pending, or wait for it and remove the delivered item in game.","Anuluj oczekujące wydanie, jeśli jest jeszcze dostępne, albo poczekaj na wydanie i usuń wydany egzemplarz w grze.",若物品尚未发放，请取消发放。若无法取消，请等待发放完成后在游戏中移除该物品。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:89bbce9a39e9,Cancel the replacement,,取消更换操作,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:08368b53aed6,Cannot be deleted,Nie można usunąć,无法被删除,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b8e5d7036603,Cannot be given to another player.,Nie można przekazać innemu graczowi.,无法赠送给其他玩家。,"panel: module text / panel: editsql/item_tooltip.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8b54487c7610,Cannot be sold in a private shop.,Nie można sprzedać w prywatnym sklepie.,不能在个人商店出售。,"panel: module text / panel: editsql/item_tooltip.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c6dc52375b87,Cannot change it: %s,Nie mogę tego zmienić: %s,无法修改：%s,"panel: module text / panel: editsql/__init__.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:144e5ffe7ec4,Casting Speed,,投球速度,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9291abc151ed,Casting Speed +{}%,,施法速度 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:ef4a1bdbcd05,Chance of capturing Items multiplied with,,获得物品的概率倍率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:665e0c137138,Chance of capturing Items multiplied with {},,道具掉落概率 ×{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:472917dc1a2f,Chance of capturing Yang multiplied with,,获得多倍金币的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c1edb7dce953,Chance of capturing Yang multiplied with {},,有一定概率获得 {} 倍金币,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:8032600dc3cf,Chance of critical hit,,暴击概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4c7fc7e5fa89,Chance of critical hit +{}% ,,暴击概率 +{}% ,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:0e3d1cd7806b,Chance of random bonuses (%),Szansa na losowe bonusy (%),随机获得附加属性的概率（%）,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c301dcdbecc5,Chance of the rare version (%),Szansa na rzadką wersję (%),稀有版本出现概率（%）,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e71807aa8230,Chance per kill (%),,每次击杀的掉落概率（%）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f9ba220c83e6,Chance preview and level filter,,概率预览与等级筛选,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:342052541619,Chance to avoid Arrows,,闪避箭矢的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:682fa1628ddc,Chance to avoid Arrows {}%,,闪避箭矢概率 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:448b09d8aedf,Chance to block a close-combat attack,,格挡近战攻击的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:637ec34d2641,Chance to block a close-combat attack {}% ,,格挡近战攻击的概率 {}% ,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:cb362a0ad4be,Chance to break stun immunity,,破除眩晕免疫的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ce39a3013547,Chance to break stun immunity +{}%,,破除眩晕免疫概率 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:9ce55e07078d,Chance to break the Temple curse +X% (no effect in the engine),,解除神殿诅咒的概率 +X%（游戏引擎中无效）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:bf0a5bf8bffd,Chance to break the Temple curse +{}% (no effect in the engine),,解除神庙诅咒概率 +{}%（引擎中无效）,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:9cada31ce920,Chance to drop an item with bonuses,,掉落带附加属性物品的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e1e846b64739,Chance to drop an item with bonuses +{}%,,掉落带附加属性物品的概率 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:4a7c15f4fa05,Chance to root,,定身概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f1764010f315,Chance to root +{}%,,定身概率 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:0f625584c56c,Chance to set on fire,,造成灼烧的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:75eb6a062230,Chance to set on fire +{}%,,点燃概率 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:e4593ebd276b,Change chance,,修改概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4842f2ca0f2e,Change preview — nothing has been saved yet.,,更改预览 · 尚未保存,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ffaf7cc94939,Change settings and review the inventory description. Confirm saving in the change preview.,Zmień ustawienia i sprawdź opis w ekwipunku. Zapis potwierdzisz w podglądzie zmian.,修改设置后，请检查背包中的物品说明，并在变更预览中确认保存。,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:54bf6ac50336,Change the assigned item,,更换关联物品,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d3f5543284b2,Change the bundle contents in the web shop.,Zmień zawartość zestawu w sklepie WWW.,请在网页商城中修改礼包内容。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:215d74743b25,"Change the ingredient, the item that unlocks the recipe or its output.","Zmień składnik, przedmiot odblokowujący przepis lub jego wynik.",修改原料、解锁配方所需的物品或制作产物。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4ff1cd06838f,Change the item in the fortune wheel prize list.,Zmień przedmiot na liście nagród koła fortuny.,在幸运转盘奖品列表中更换此道具。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7d685081e631,Change the reward in the quest settings.,Zmień nagrodę w ustawieniach misji.,请在任务设置中修改奖励。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2dcd3e31b643,Change the “Item after refining” field on the other item's page.,W edycji przedmiotu zmień pole „Przedmiot po ulepszeniu”.,请在另一件物品的页面中修改“强化后物品”字段。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:be5abe4b925a,Change was already undone.,Zmiana już cofnięta.,此更改已撤销。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5be0eeb3c81b,Changed %d %s (%d fields). One “Undo” in the Change history takes it back; in the game it takes effect as “Effect in the game” says.,Zmieniono %d %s (%d pól). Cofniesz to jednym „Cofnij” w Historii zmian; w grze zadziała zgodnie z opisem „Efekt w grze”.,已修改 %d %s，涉及 %d 个字段。可在“变更历史”中一次撤销全部修改。生效时间见“游戏内生效方式”。,"panel: module text / panel: editsql/__init__.py | keep: %d %s %d | the classic web panel (browser, UTF-8: any letter)",new
+p:578f1bf48f7c,Changed on this page,,本页已修改,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f6f7eb22a725,Character (view),Postać (podgląd),角色展示,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c01211647a2a,Character class,Klasa postaci,角色类,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:53a2e25fda67,Character deletion code (7 digits),Kod usunięcia postaci (7 cyfr),角色删除码（7 位数字）,"panel: module text / panel: panel_theme/m2_theme_src.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8000887f24e3,Character level and required stats. Set time in Duration under Item details.,Poziom postaci i wymagane cechy. Czas ustaw w sekcji „Czas działania” w danych przedmiotu.,设置角色等级和属性要求。使用时限请在“道具详情”中的“持续时间”设置。,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e185048ce3c0,Check again,Sprawdź ponownie,重新检查,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4fe284aa847a,Check files,Sprawdź pliki,检查文件,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dad71b029537,"Check quantity (1–10000), percentage (0–100, up to 6 decimal places) and level range (1–255).",,请检查数量（1–10000）、百分比（0–100，最多 6 位小数）和等级范围（1–255）。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:789d4d41726d,Check the NPC prices.,Sprawdź ceny u NPC.,请检查 NPC 价格。,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7c4217279dac,Check the fields on the selected entries.,Sprawdź pola zaznaczonych pozycji.,请检查选中条目的各个字段。,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fa7aded72e93,Check the fields on the selected weapons.,Sprawdź pola zaznaczonych broni.,请检查所选武器的字段。,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7a1d39bf9265,Check the files for the selected mounts.,Sprawdź pliki zaznaczonych wierzchowców.,检查所选坐骑的文件。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:343e0943de8f,"Check the format and dimensions of %s (icon up to 128×128, texture up to 4096×4096).",,请检查 %s 的格式和尺寸，图标最大为 128×128，纹理最大为 4096×4096。,"panel: module text | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:c03453cf731c,Check the selected seals.,Sprawdź zaznaczone pieczęcie.,请检查所选封印。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:53c7254fbbe0,Check the weapon requirement types.,Sprawdź typy wymagań broni.,请检查武器的使用条件类型。,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:07369df4cdcc,Checking files…,Sprawdzanie plików…,正在检查文件…,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:faa3eb19a1a8,Chest files: {text},,宝箱文件：{text},"panel: module text | keep: {text} | the classic web panel (browser, UTF-8: any letter)",new
+p:11d8a132cfe0,Chest number (e.g. s10743),,宝箱编号（例如 s10743）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:782c602727a2,Chest or chest reward,Zawartość skrzyni lub jej nagroda,宝箱或宝箱奖励,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b4733f626a1c,Chest s{n},,宝箱 s{n},"panel: module text | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:f7c1463329d3,Chests and drops,,宝箱与掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a2062b9dbcac,Chests in this monster's drops,,此怪物掉落的宝箱,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fbccdc992935,Chests live in the game's files (mob_drop_item.txt and special_item_group.txt): saved changes take effect after a server restart.,,宝箱配置保存在游戏文件 mob_drop_item.txt 和 special_item_group.txt 中。保存修改后需重启服务器才会生效。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f26953441d89,Chests that contain it,,包含该物品的宝箱,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5a4169801ac6,Choose Edit beside an item to change its chance and quantity.,,点击物品旁的“编辑”修改掉落概率和数量。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a5319619b9aa,Choose a GR2 with a single item model.,,请选择仅包含一个物品模型的 GR2 文件。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1a7758b8c203,Choose a VNUM with room for 9 consecutive numbers after it.,"Podaj VNUM, po którym zmieści się 9 kolejnych numerów.",请选择一个物品编号（VNUM），并确保其后连续 9 个编号均未占用。,"panel: module text / panel: editsql/refining_drafts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ecd3c6278f8b,"Choose a bonus and enter its amount in points or percent, depending on the type.","Wybierz premię i wpisz jej wartość w punktach lub procentach, zależnie od typu bonusu.",请选择附加属性，再根据类型输入点数或百分比。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6dd96c9367ab,Choose a bonus and value for every place.,Uzupełnij bonus i wartość dla wszystkich miejsc.,请为每个名次选择加成并填写数值。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0e5cb00f2ace,Choose a character class to preview the armour.,"Wybierz klasę postaci, żeby pokazać zbroję.",请选择角色职业以预览盔甲。,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a40acf6fa6da,Choose a condition for using or equipping the item. “None” disables this requirement.,Wybierz warunek użycia lub noszenia. „Brak” wyłącza to wymaganie.,请选择使用或装备该道具的条件。选择「无」可取消此要求。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7147e14c793a,Choose a fixed bonus. Supported bonuses work according to the item type.,Wybierz rodzaj stałego bonusu. Obsługiwane bonusy działają zgodnie z typem przedmiotu.,请选择一项固定属性加成。可用的加成取决于物品类型。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8b9b0482f386,Choose a grade in the table to edit it.,"Wybierz stopień z tabeli, aby go edytować.",选择表格中的强化等级进行编辑。,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:86d1cec8cc71,Choose a monster,,选择一只怪物,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a9d117320b19,Choose a monster and configure its rewards.,"Wybierz potwora i ustaw, co może z niego wypaść, w jakiej ilości i z jaką szansą.",选择怪物并设置其掉落奖励。,"panel: module text / panel: editsql/render.py | the classic web panel (browser, UTF-8: any letter)",new
+p:106ce9dd7fd1,Choose a mount from the package. The panel will match its animations and icon.,,请从资源包中选择坐骑。面板会自动匹配动作和图标。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5d7f63045d11,Choose a package with 1–%d GR2 models.,,请选择包含 1 至 %d 个 GR2 模型的压缩包。,"panel: module text | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:bbdeca209ae8,Choose a single RAR without a password. Multi-volume archives are not supported.,,请选择一个未加密的 RAR 文件，不支持分卷压缩包。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:618b4b9a0b63,Choose a stock icon or add your own.,Wybierz gotową ikonę albo dołącz własną.,选择内置图标或添加自己的图标。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:61e83b6570e8,Choose a subtype,Wybierz podtyp,请选择一种子类型,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fc01203876e6,Choose a supported item type and subtype.,Wybierz obsługiwany typ i podtyp przedmiotu.,请选择支持的物品类型和子类型。,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:64bd266b6b5a,Choose an appearance matching the item type.,Wybierz wygląd pasujący do typu przedmiotu.,请选择与物品类型相符的外观。,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4c1eee2d268b,Choose an appearance…,Wybierz wygląd…,选择外观…,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ea2c67c16ce0,Choose an existing material in row %d.,Wybierz istniejący materiał w wierszu %d.,请在第 %d 行选择现有材料。,"panel: module text / panel: editsql/item_refining.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:f1247003fc00,Choose an icon,Wybierz ikonę,请选择一个图标,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2b454e80ee37,Choose an icon for this armour.,Wybierz ikonę dla tej zbroi.,请为这件盔甲选择图标。,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f35fb0e87234,Choose an icon for this weapon.,Wybierz ikonę dla tej broni.,请为此武器选择图标。,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e981bd36c7a9,Choose an icon from the package or enter a stock icon VNUM.,Wybierz ikonę z paczki albo podaj VNUM gotowej ikony.,请从资源包中选择图标，或输入原版图标的编号（VNUM）。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:97398824c646,Choose an icon…,Wybierz ikonę…,选择图标…,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:af1a2686ce11,Choose an item from the results,,从结果中选择一件物品,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:00389a2b0572,Choose at least one field and a value.,Wybierz co najmniej jedno pole i wartość.,请至少选择一个字段并填写数值。,"panel: module text / panel: editsql/bulk.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7b33c77aa22c,Choose from thumbnails,Wybierz z miniatur,请选择缩略图版本,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:71c2a749dcba,Choose one ZIP or RAR archive.,Wybierz jedno archiwum ZIP lub RAR.,请选择一个 ZIP 或 RAR 压缩包。,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a4b6e00b5c42,Choose the character class for the armour.,,请选择可穿戴此防具的职业。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f5332a75c1df,Choose the settings you want to copy.,"Zaznacz, które ustawienia mają zostać skopiowane.",请选择要复制的设置。,"panel: module text / panel: editsql/refining_batch.py | the classic web panel (browser, UTF-8: any letter)",new
+p:aa5bb28be85a,Choose the weapon subtype.,Wybierz podtyp broni.,请选择武器子类型。,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8fa308133782,Choose up to 48 MB of files in total.,Wybierz pliki o łącznym rozmiarze do 48 MB.,所选文件总大小不能超过 48 MB。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:db4a824d462e,"Chooses an icon and, for weapons, a model from the client assets.","Wybiera ikonę, a dla broni także model z zasobów klienta.",从客户端资源中选择图标。若是武器，还可选择模型。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c3b69e661eec,Choose…,Wybierz…,请选择…,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:50ccb69455c7,Christmas Spirit drop,Drop Ducha Świąt,圣诞之灵掉率,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8e1e305cdc29,Clear the existing recipe and upgrade target to create your own grades.,"Rozłącz istniejący przepis i wynik ulepszenia, aby utworzyć własne stopnie.",清除现有配方和强化目标，即可自行设置强化等级。,"panel: module text / panel: editsql/refining_drafts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d62ee4accf36,Click to exclude from fishing or to bring back,"Kliknij, żeby wykluczyć z łowienia albo przywrócić",点击可将其从钓鱼奖励中移除或重新加入,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9c41145e707e,Client support files were updated.,,客户端支持文件已更新。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:39e0ed9decbb,Client synchronization,Synchronizacja klienta,客户端同步,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9cf188d3a677,Collapse,,收起,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9e494e5b7d6f,"Collect the delivery in game, then remove the item from your inventory.","Odbierz przesyłkę w grze, a następnie usuń przedmiot z ekwipunku.",请先在游戏内领取物品，再从背包中将其移除。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:69dea6c9e2ac,Collecting chance +X% (no effect in the engine),,采集概率 +X%（引擎中无效）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:2de73a48e59c,Collecting chance +{}% (no effect in the engine),,采集概率 +{}%（引擎中无效）,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:e17e8063674b,Combat stats,Wartości bojowe,战斗属性,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c433a3984625,Combine quantities of the same material into one row.,Połącz ilości tego samego materiału w jeden wiersz.,请将同种材料的数量合并为一行。,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fbca1a5b82dd,Common drops,,通用掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e67e6495b5fa,"Common, regular and special drops appear in one list. A custom setting replaces this item's standard rolls only for the selected monster.",,通用、常规和特殊掉落会显示在同一列表中。自定义设置只会替换选定怪物掉落此物品时的默认判定。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5f891d02c80a,Conditions and rates,,条件与倍率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:792c81a4cfdc,Configure,Skonfiguruj,配置,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7811b2001cc1,Configure the entire batch,Skonfiguruj cały zestaw,配置整批物品,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c5f21e805e3e,Configure upgrades,Skonfiguruj ulepszanie,配置强化,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6dd24f011489,Configure upgrades for multiple items,Konfiguracja ulepszeń dla kilku przedmiotów,批量配置物品强化,"panel: module text / panel: editsql/refining_batch.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1751b660204f,Configure upgrades for selected drafts,Skonfiguruj ulepszanie zaznaczonych,为所选草稿配置强化规则,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a3b34c986566,Configure your item,Dopasuj swój przedmiot,配置物品,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ecfc11f2c351,Confirm inventory removal,Potwierdź usunięcie z ekwipunku,确认删除背包物品,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:707cb77459ce,Confirm save,,确认保存,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6fc73b3d456b,Confirmation expired.,Potwierdzenie wygasło.,确认已过期。,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6b0186222e62,Confirming disconnects players while the game saves and restarts. Removing copies is permanent.,Potwierdzenie rozłączy graczy na czas zapisu i ponownego uruchomienia gry. Usunięcia egzemplarzy nie można cofnąć.,确认后，游戏将保存并重启，所有在线玩家都会断线。移除的物品副本将永久消失。,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d39d5c34ddf7,Contents of chest s{n},,宝箱 s{n} 的内容,"panel: module text | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:31f0a5e98424,Contents when opened: s{n},,打开后获得：s{n},"panel: module text | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:2e02623966f9,Continue,Dalej,继续,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c38fa5ece0bf,Copies in game,Egzemplarze w grze,游戏内现存数量,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e04a834b6167,"Copies of this item still exist in game. Remove those copies first, then delete the item itself in the panel.","W grze nadal są egzemplarze tego przedmiotu. Najpierw usuń te sztuki, potem usuń sam przedmiot w panelu.",游戏中仍有该物品的实例。请先清除所有实例，再回到面板删除物品定义。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:69c8e6412066,Copy a material or weapon. Scripts tied to the original won't carry over.,Skopiuj materiał lub broń. Skrypty przypisane do oryginału nie przejdą na kopię.,复制一件材料或武器。绑定到原道具的脚本不会一起复制。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b3db7ed0c8b5,Copy an existing item,Kopiuj istniejący,复制现有物品,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:abc8f3b83cf1,Copy item,Kopiuj przedmiot,复制物品,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e2ab7106e7ec,Copy materials to later grades,Skopiuj materiały na kolejne stopnie,将材料复制到后续强化等级,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:052b2325d894,Copy of item,Kopia przedmiotu,物品副本,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4f018985c3ae,Copy stats,Skopiuj statystyki,复制属性,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2490d6d71937,Copy stats to selected items,Skopiuj statystyki do zaznaczonych,将属性复制到所选物品,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c4a9979f7122,Copy stats?,Skopiować statystyki?,是否复制属性？,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:db158a53301c,Cost in items,Koszt w przedmiotach,消耗物品,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9bee5644f6fc,"Cost in items (vnum,count)","Koszt w przedmiotach (vnum,ilość)","消耗物品（编号,数量）","panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7d747aae6081,"Cost, success chance and materials","Koszt, szansa powodzenia i materiały",费用、成功率与材料,"panel: module text / panel: editsql/refining_batch.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d4c1b8aeea6d,Costume bonus,,服装属性加成,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:2d91da9773a0,Costume bonus {}% ,,时装加成 {}% ,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:545d8c77a2ef,Costumes · planned,Kostiumy · planowane,时装 · 计划中,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d8779350234d,Could not apply changes. %s,Nie udało się zastosować zmian. %s,无法应用更改。%s,"panel: module text / panel: editsql/__init__.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:495cef46b50b,Could not attach the model to this character.,Nie udało się przymocować modelu do tej postaci.,无法将模型附加到此角色。,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:45f4267761ff,Could not back up the current files. Nothing was replaced.,,无法备份当前文件，未替换任何文件。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3356c4a1f670,Could not detect the files. Try again or click “Preview item”.,Nie udało się rozpoznać plików. Spróbuj ponownie lub kliknij „Podgląd przedmiotu”.,无法识别文件。请重试或点击「预览道具」。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1ef7c4b02e08,Could not display a 3D model from these files.,Nie udało się wyświetlić modelu 3D z tych plików.,无法使用这些文件显示 3D 模型。,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6638413143d2,Could not display the 3D preview.,Nie udało się wyświetlić podglądu 3D.,无法显示3D预览效果。,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0977b067f019,Could not keep the original files. Nothing was replaced.,,无法备份原始文件，未替换任何内容。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:14c1bfb1ecb1,Could not load the drops.,,无法加载掉落数据。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:422e636ec833,Could not load the model. You can still edit drops.,Nie udało się wczytać modelu. Możesz nadal edytować drop.,模型加载失败，仍可编辑掉落。,"panel: module text / panel: editsql/mob_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8583a0393930,Could not prepare the weapon set from the archive.,Nie udało się przygotować zestawu z paczki.,无法从压缩包中提取武器套装。,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:02049459fb08,Could not process the GR2 model. Check its compatibility and size.,,无法处理 GR2 模型，请检查兼容性和文件大小。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6d7931483dc8,"Could not read the RAR. Use a complete archive without a password or split volumes, or repack it as ZIP.",,无法读取 RAR。请使用完整、无密码、未分卷的压缩包，或重新打包为 ZIP。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:dbe63709fbd0,Could not read the ZIP. Check that the archive is complete.,,无法读取 ZIP 文件，请检查压缩包是否完整。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e2d5fe3960c7,Could not request removal.,Nie udało się zlecić usunięcia.,无法提交移除请求。,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b961fc4c0f8e,Could not save the drafts. Try again.,Nie udało się zapisać projektów. Spróbuj ponownie.,无法保存草稿，请重试。,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4e0224b0fc83,Could not save the item. Try again.,Zapis przedmiotu się nie powiódł. Spróbuj ponownie.,无法保存物品，请重试。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f21be8cf2849,Could not save the set. Try again.,Nie udało się zapisać zestawu. Spróbuj ponownie.,无法保存套装，请重试。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:03bf61b5313c,Could not search items. Please try again.,,无法搜索物品，请重试。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7ad01cd4df87,Count {number},Ilość {number},数量 {number},"panel: module text / panel: editsql/fields.py | keep: {number} | the classic web panel (browser, UTF-8: any letter)",new
+p:ac39b834e154,Countdown mode,Sposób odliczania,倒计时方式,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5e66d5ff4955,Crafting recipe,Przepis wytwarzania,制作配方,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0ef2a979f124,Create a material,Utwórz materiał,创建一个材料,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2dc08e46c813,Create a weapon,Utwórz broń,创造一种武器,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:aaf374479756,Create account,Stwórz konto,创建账号,"panel: module text / panel: panel_theme/m2_theme_src.py | the classic web panel (browser, UTF-8: any letter)",new
+p:03d18051e018,Create from scratch,Utwórz od zera,从头创建,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:63126d7e5965,Current drops,,当前掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f456a9c2c4a1,Custom appearance,Własny wygląd,自定义外观,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:275cee51e88f,Custom appearance · files prepared: %d,Własny wygląd · przygotowane pliki: %d,自定义外观 · 已准备 %d 个文件,"panel: module text / panel: editsql/custom_item_form.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:d057360cd8ee,Custom drop for monster #{mob},Własny drop potwora #{mob},自定义怪物 #{mob} 的掉落,"panel: module text / panel: editsql/custom_item_delete.py | keep: {mob} | the classic web panel (browser, UTF-8: any letter)",new
+p:124a2ecc0d18,Custom drop rules,Własne reguły dropu,自定义掉落规则,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fad3494423f7,Custom drops,,自定义掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b013ae0a9098,Custom mount marker,Znacznik własnego wierzchowca,自定义坐骑标记,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fefad32965e7,Custom mount support was updated.,,自定义坐骑支持已更新。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:130a01944394,Custom mounts require a compatible {0} client. Update the game and run sync again. No game files were replaced.,,自定义坐骑需要兼容的 {0} 客户端。请更新游戏后重新同步。本次未替换任何游戏文件。,"panel: module text | keep: {0} | the classic web panel (browser, UTF-8: any letter)",new
+p:7582e955f744,Custom setting,,自定义设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0923f615faf2,Custom settings,,自定义设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5cc30ea837f8,Custom settings affect only this monster. Other monsters keep their drops.,,自定义设置仅影响此怪物，其他怪物的掉落保持不变。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6368ef78af3d,Dagger Defence,,匕首防御力,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f69d5ad804ae,Dagger Defence {}%,,匕首防御 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:d4eda456d3a0,Dagger damage against monsters,,匕首对怪物的伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9b1947974d4a,Dagger damage against monsters +{},,匕首对怪物伤害 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:1d9da92cc7c3,Damage against Metin stones,,对陨石造成的伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3584798a6682,Damage against Metin stones +{}%,,对陨石伤害 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:d0c5085b1767,Damage against bosses,,针对首领的伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:078ebf8bd2b4,Damage against bosses +{}%,,对首领伤害 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:c03acf436989,"Damage against bosses, mini-bosses and Metins",,对首领、小首领和陨石的伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f8becb5abb16,"Damage against bosses, mini-bosses and Metins +{}%",,对首领、小首领和陨石的伤害 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:58493c1b45fc,Damage in Seungryong Valley,,虎丘伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:22877837c0f6,Damage in Seungryong Valley +{}%,,在虎丘造成的伤害 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:22448a9473d2,Deeper nesting is not shown.,,不显示更深层的嵌套内容。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5e893762a57e,Default chance,Szansa domyślna,默认概率,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:358b12471c24,Default weight,Waga domyślna,默认权重,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f21e4046e59b,"Default: 100%, no cost or materials","Domyślnie 100%, bez kosztów i materiałów",默认成功率为 100%，不消耗金币或材料,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:05af88f6f359,Defence +{},,防御力 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:68d5856b97de,Defence +{}%,,防御力 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:6082d4849f86,Defence bonus,Premia do obrony,防御加成,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a930b9357d4b,Defence chance against ninja attacks,,防御刺客攻击的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:992b20e97267,Defence chance against ninja attacks: {}%,,抵御刺客攻击的概率：{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:c18af8ec7985,Defence chance against shaman attacks,,抵御神女攻击的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fa3d8dac1726,Defence chance against shaman attacks: {}%,,抵御神女攻击的概率为 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:cc1ae375c79f,Defence chance against sura attacks,,抵御修罗攻击的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3d6051b6cc2f,Defence chance against sura attacks: {}%,,修罗攻击抗性 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:930d5f7e3745,Defence chance against warrior attacks,,防御猛将攻击的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:99652aa6c9fb,Defence chance against warrior attacks: {}%,,抵御猛将攻击的概率：{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:388eef96c5ee,"Defence points for body armour, helmets, shoes and shields.","Punkty obrony dla zbroi, hełmu, butów i tarczy.",铠甲、头盔、鞋子和盾牌提供的防御点数。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:72e91329c145,Defence {},Obrona {},防御力 {},"panel: module text / panel: editsql/item_tooltip.py | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:c0017ed48bfa,Delete from inventories and the game,Usuń z ekwipunków i z gry,从背包和游戏中删除,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bff051048be4,Delete item,Usuń przedmiot,删除道具,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0d40fb3748ef,Delete item from the game,Usuń przedmiot z gry,从游戏中删除物品,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3ef29c4aeb5a,Delete items (%d),Usuń przedmioty (%d),删除物品（%d 件）,"panel: module text / panel: editsql/custom_item_delete.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:8516a714a234,Delete selected,Usuń zaznaczone,删除所选内容,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d96053fe4dc0,"Delete the selected items from the game along with all copies? Players will be disconnected briefly. Deleted copies cannot be restored. After the restart, close the game client to synchronize its data.","Usunąć zaznaczone przedmioty z gry wraz ze wszystkimi egzemplarzami? Gracze zostaną chwilowo rozłączeni. Usuniętych egzemplarzy nie można przywrócić. Po restarcie zamknij klienta, aby zsynchronizować dane.",确定从游戏中删除选中的物品及其全部副本吗？玩家将短暂断线。删除的副本无法恢复。重启后，请关闭游戏客户端以同步数据。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:09465f4b0a66,Delete this row,Usuń ten wiersz,删除这一行数据,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a67a6261d19a,"Deleted items from the game (%d), including stacks and individual copies (%d).",Usunięto przedmioty z gry (%d) oraz ich stosy i pojedyncze egzemplarze (%d).,已从游戏中删除 %d 项物品，共 %d 件（含堆叠物品和单件物品）。,"panel: module text / panel: editsql/inventory_removal.py | keep: %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:60cd77187331,Deleting items from the game,Usuwanie przedmiotów z gry,正在从游戏中删除物品,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fa91baad0458,Deletion failed,Usunięcie nie powiodło się,删除失败,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:505e03e7737a,Deletion failed. The items and their copies are still in game. Check the preview again.,Usunięcie nie powiodło się. Przedmioty i ich egzemplarze pozostały w grze. Sprawdź podgląd ponownie.,删除失败。物品及其实例仍在游戏中，请重新检查预览。,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1a013fcf1e6d,Deletion failed. Try again.,Usuwanie się nie powiodło. Spróbuj ponownie.,删除失败，请重试。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:489c21e805e1,Deletion paused. No items were deleted.,Usuwanie wstrzymane. Żaden przedmiot nie został usunięty.,删除已暂停，未删除任何物品。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:85cce1e14782,Deselect all,Odznacz wszystkie,取消全选,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5142fa749c96,Destruction chance at the regular blacksmith,Szansa spalenia u zwykłego kowala,普通王铁匠强化时的损毁概率,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:25a360333ea6,Detect automatically,Wykryj automatycznie,自动检测,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a1a7e0720aa8,Detected mounts (%d),Wykryte wierzchowce (%d),检测到的坐骑（%d）,"panel: module text / panel: editsql/custom_mount_sets.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:cf42669d5890,Detecting files…,Rozpoznawanie plików…,正在识别文件…,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e8533b10c833,Dexterity +{},,敏捷 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:d3c1994ed605,Disable this item's drop,,禁用此物品的掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ebbdfb915eb8,Done: the client has this world's item and monster data. You can play. (Back to the original: DaneSwiata.bat restore),,已完成，客户端已同步该世界的道具和怪物数据，可以开始游戏。若要还原，请运行 DaneSwiata.bat restore。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:bccbc7667bec,Draft #%d changed since the preview. Reopen the settings.,Projekt #%d zmienił się od podglądu. Otwórz ustawienia ponownie.,草稿 #%d 在预览后发生变化，请重新打开设置。,"panel: module text / panel: editsql/refining_drafts.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:3604b8597d0b,Draft upgrades,Ulepszanie w projekcie,强化草稿,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c320727f7c44,Draft upgrades saved,Zapisano ulepszenia w projekcie,已保存强化草稿,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:59362f6056c1,Drafts saved: %d. Choose “Apply and restart” to enable them in the game.,"Zapisane projekty: %d. Wybierz „Zastosuj i zrestartuj”, aby włączyć je w grze.",已保存%d份草稿。选择“应用并重启”后，改动将在游戏中生效。,"panel: module text / panel: editsql/custom_appearance_sets.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:b880e4d09527,Drag the item icon outside the inventory window. Choose “Delete” in the dialog and confirm. Repeat for all copies.,Przeciągnij ikonę przedmiotu poza okno ekwipunku. W oknie wybierz „Usuń” i potwierdź. Wykonaj to dla wszystkich egzemplarzy.,将物品图标拖到背包窗口外，在对话框中选择“删除”并确认。重复操作，直至删除所有同类物品。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:436541bfee0d,Drag to rotate. Use the mouse wheel to zoom.,"Przeciągnij, żeby obrócić. Kółko myszy przybliża model.",拖动旋转，滚动鼠标滚轮缩放。,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:604377abd15d,Dragon Soul inventory,Ekwipunek alchemii,龙魂背包,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dfed1635bf4a,Drop a ZIP or RAR package here,Upuść tutaj paczkę ZIP lub RAR,将 ZIP 或 RAR 压缩包拖放到此处,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5ae68caea98d,Drop configurator,Konfigurator dropu,掉落配置器,"panel: module text / panel: editsql/drop_bulk.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7fd320c6c640,Drop data is temporarily unavailable. Please try again shortly.,,掉落数据暂时不可用，请稍后重试。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:33e1007cd4cf,Drop pages,,掉落页面,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8b0bee54f01b,Duration must be between 1 minute and 365 days.,Czas musi wynosić od 1 minuty do 365 dni.,持续时间须在 1 分钟至 365 天之间。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bb6911a8443b,"Duration: enter valid days, hours, minutes and seconds.","Czas działania: wpisz poprawne dni, godziny, minuty i sekundy.",请填写有效的天数、小时、分钟和秒数。,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c3ebe688fd13,Duration: this clock requires technical editing.,Czas działania: ten mechanizm wymaga edycji technicznej.,持续时间需在高级编辑模式中修改。,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:27153e0223d4,E-mail (optional),E-mail (opcjonalnie),电子邮件（可选）,"panel: module text / panel: panel_theme/m2_theme_src.py | the classic web panel (browser, UTF-8: any letter)",new
+p:50455e1519ed,EXP +{}%,,经验 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:07a794fd2893,"EXP, drop rates, Yang and monster respawns",,经验、掉落率、金币和怪物刷新,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:87ba023c7c85,Each armour file must contain one GR2 model.,,每个防具文件必须包含一个 GR2 模型。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a94cccd6dc09,Each entry needs a different VNUM.,Każda pozycja musi mieć inny VNUM.,每个条目都必须使用不同的物品编号。,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f9be08df264c,"Each grade has its own stats. At the regular blacksmith, destruction chance is 100% minus success chance. Scrolls and other blacksmiths may behave differently.",Każdy stopień ma własne statystyki. Szansa spalenia u zwykłego kowala to 100% minus szansa powodzenia. Zwoje i inni kowale mogą działać inaczej.,各强化等级都有独立属性。普通王铁匠的损毁概率为 100% 减去成功概率。使用卷轴或其他王铁匠时，规则可能不同。,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:375453e5103c,"Each item is rolled separately. Chances do not have to add up to 100%. Server rates, level and player bonuses affect the in-game result.",,每种物品独立判定掉落，概率之和无需等于 100%。服务器倍率、等级和玩家加成都会影响实际掉落。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:653ff19fd70a,Each item is rolled separately. Percentages do not have to add up to 100%.,,各道具独立判定，概率之和无需等于 100%。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:2275c40eec4f,"Each line is one entry: an item number, another chest (e.g. s10704) or gold / exp. A draw picks one entry by weight; a weight of 0 is never drawn.",,每行填写一项奖励，可以是物品编号、其他宝箱（如 s10704）、金币（gold）或经验（exp）。每次按权重抽取一项，权重为 0 的条目不会被抽中。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:82ddce1db072,"Each option has its own number. Enter their sum in one field, for example 128 + 256 = 384 for restrictions. 0 means no options are set.","Każda opcja ma własną liczbę. W jednym polu wpisujesz ich sumę, np. 128 + 256 = 384 w Zakazach. 0 oznacza brak ustawionych opcji.",每个选项都有对应的数值。请将各项数值相加后填入同一个字段。例如，两项限制分别为 128 和 256 时应填 384。0 表示未启用任何选项。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:23a7d5d47722,Each seal must have a different VNUM.,Każda pieczęć musi mieć inny VNUM.,每个印章都必须使用不同的物品编号。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9f0f4b8e4add,Each weapon needs a different VNUM.,Każda broń musi mieć inny VNUM.,每件武器都需要独立的物品编号（VNUM）。,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:08cf2cd2b7f4,Earth resistance,,大地抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a2f17adfe50e,Earth resistance +{}%,,大地抗性 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:aa936edf2a24,Edit drops for the final form,,编辑最终形态的掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:edb57d8eeff8,Edit group,,编辑掉落组,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4eacc9f6483d,Edit individually,Edytuj osobno,分别进行编辑,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3f2add2a611d,Edit item,Edytuj przedmiot,编辑物品,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f4fad7666078,Edit one item’s drop across several selected Metin stones at once.,,同时修改所选多种陨石掉落同一道具的规则。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:43c0e127e80c,Edit stats and settings,Edytuj statystyki i ustawienia,编辑属性与设置,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:90b24a91c710,Edit the chest's contents,,编辑宝箱内容,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5178e8e7a59b,Edit the selected,Edytuj zaznaczone,编辑所选内容,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c5940e1ed9d9,Edited settings applied.,Zastosowano zmienione ustawienia.,已应用修改后的设置。,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1ada94fb5239,Enable JavaScript or use the raw fields in the technical parameters.,Włącz JavaScript albo użyj surowych pól w parametrach technicznych.,请启用 JavaScript，或编辑技术参数中的原始字段。,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:264462b0f69d,Enable shared stat values to edit these fields.,"Włącz „Wspólne wartości statystyk”, aby edytować te pola.",请先启用共享属性值，再编辑这些字段。,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2df084b6c94c,"Enable upgrades, then configure grade costs, materials and stats after saving the draft.","Włącz ulepszanie, a po zapisaniu projektu ustawisz koszty, materiały i statystyki stopni.",请先启用强化并保存草稿，再配置各强化等级的费用、材料和属性。,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:437bcb151127,Energy,,能量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1f32a67fcaba,Energy {} ,,能量 {} ,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:b6480d23e1e4,Engine technical parameters,Parametry techniczne silnika,引擎技术参数,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:63beadccfe09,Enter a VNUM to use a stock icon.,"Wpisz VNUM, aby użyć gotowej ikony.",输入道具编号（VNUM）即可使用内置图标。,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9e113f680a93,Enter a VNUM to use its stock icon.,Po wpisaniu VNUM panel użyje gotowej ikony.,输入物品编号（VNUM）以使用其内置图标。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7717c5b03cac,Enter a chance from 0 to 100 (up to 6 decimal places).,,请输入 0 至 100 的概率，最多保留 6 位小数。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a9e6d063527d,Enter a duration greater than zero.,Wpisz czas większy od zera.,请输入大于零的持续时间。,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fe15e437e79d,"Enter a level, stat points or time in seconds, depending on the requirement.","Wpisz poziom, liczbę punktów cechy albo czas w sekundach, zależnie od rodzaju wymagania.",请根据要求输入等级、属性点数或时间（秒）。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7ab8b1304f07,"Enter a mount name up to 24 characters, using characters supported by the game.","Podaj nazwę wierzchowca do 24 znaków, używając znaków obsługiwanych przez grę.",请输入不超过 24 个字符的坐骑名称，仅限游戏支持的字符。,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0008e9088f67,Enter a name if the package has multiple images. You can also choose a stock icon below.,"Podaj, jeśli w paczce jest kilka obrazów. Możesz też wybrać gotową ikonę poniżej.",如果压缩包内有多张图片，请输入文件名。也可以在下方选择内置图标。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1bcbec38bee2,Enter a name only when the package includes multiple models.,"Wpisz nazwę tylko wtedy, gdy w paczce jest kilka modeli.",仅在资源包包含多个模型时填写名称。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:84760f5c9f90,Enter a valid Polish date and time. Missing or ambiguous DST hours cannot be used.,Wpisz poprawną datę i godzinę czasu polskiego. Godzina pomijana przy zmianie czasu nie istnieje.,请输入有效的波兰当地日期和时间。夏令时切换时跳过或重复的时段不可用。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c1a32bcc28c8,"Enter a valid interval between round starts, in days.","Wpisz poprawny odstęp między startami rund, w dniach.",请输入有效的轮次启动间隔天数。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:261b26758b0e,Enter a valid round and reward duration.,Wpisz poprawną długość rundy i nagrody.,请填写有效的轮次和奖励持续时间。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:43a7a898e615,Enter an increase only for the fields you want to calculate. Calculations start from the current +%d stats.,"Wpisz przyrost tylko dla pól, które chcesz przeliczyć. Punktem wyjścia są obecne statystyki stopnia +%d.",只为需要计算的字段填写增量。系统将以当前 +%d 的属性为起点进行计算。,"panel: module text / panel: editsql/item_refining.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:b5c7148d2891,Enter e.g. 5 for a 5% base chance per kill. Rates and player level can change the result.,,例如，输入 5 表示每次击杀的基础概率为 5%。实际概率还会受到倍率和玩家等级的影响。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:23e321feeac6,Enter the GR2 filename (%s).,,请输入 GR2 文件名（%s）。,"panel: module text | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:2ec3153ddfe5,Enter the VNUM of an item with a stock icon.,Podaj VNUM przedmiotu z gotową ikoną.,请输入带有内置图标的道具编号（VNUM）。,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:21ac87339a8c,Enter the final values for grade +%d.,Wpisz końcowe wartości dla stopnia +%d.,请输入强化至 +%d 时的最终数值。,"panel: module text / panel: editsql/item_refining.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:9f8c00cfd5f2,Enter the item name.,Podaj nazwę przedmiotu.,请输入道具名称。,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b140c44a1e18,Enter the selected file name (%s): %s.,,请输入所选文件名（%s），即 %s。,"panel: module text | keep: %s %s | the classic web panel (browser, UTF-8: any letter)",new
+p:a52d05ad04e0,Entering a value automatically creates a custom setting for this monster only.,,输入数值后，将自动为此怪物单独创建自定义设置。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:79efa827c8df,Entries: {n},,条目数：{n},"panel: module text | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:19172e9e47fe,Entry,,条目,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8e54c87f214e,Equipment and item rules,,装备与道具规则,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:196a2ea4d7bc,"Equipment slot bit mask. 16 means weapon, 1 armour, 256 shield and 0 none.","Numer miejsca noszenia. 16 oznacza broń, 1 zbroję, 256 tarczę, a 0 brak miejsca.",装备部位位掩码。16 表示武器，1 表示护甲，256 表示盾牌，0 表示无。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d20e49329cee,Equipment slots,Miejsca noszenia,装备栏位,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:61ff3f98f224,Equippable seal,Pieczęć zakładana,可装备的封印,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e7675ee00744,Event switches and settings,,活动开关和参数设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:592d803c6ed2,"Everybody who fishes draws from this same pool: players (Auto Hunt's fishing too), bots and companions - every cast goes through the same quest.","Z tej samej puli losują wszyscy, którzy łowią: gracze (także w Auto Łowach), boty i towarzysze - każde łowienie przechodzi przez ten sam quest.",所有垂钓者共用同一个渔获池，包括手动或自动钓鱼的玩家、机器人和伙伴。每次抛竿均使用相同任务规则。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b7796ee0edc7,"Example. Select “Character level” and enter 30. Time limits use seconds, so 3600 is one hour. Real time starts at creation, first-use time on activation, and wear time only runs while equipped.","Przykład. Wybierz „Poziom postaci” i wpisz 30. Limity czasu podajesz w sekundach, np. 3600 to godzina. Czas rzeczywisty biegnie od utworzenia, czas od pierwszego użycia od aktywacji, a czas noszenia tylko podczas noszenia.",例如，选择“角色等级”并输入 30。时间限制以秒为单位，3600 秒等于 1 小时。实际时间从物品创建时开始计算，首次使用时间从激活时开始计算，穿戴时间仅在装备期间累计。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9804952bb3ab,Excluded,Pominięty,已排除,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f26ac577f7b2,Fan Defence,,粉丝防御力,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6894d669ca72,Fan Defence {}%,,扇子防御 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:48730f63ca5b,Feature switches and bot activity settings,,功能开关与机器人活动设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b7c17e97d3d6,Female,Żeńska,女性,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a9fd03ba9488,Female body model,Model żeńskiej sylwetki,女性角色模型,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:198516a8088e,File %s must contain one valid mount animation.,,文件 %s 必须包含一个有效的坐骑动画。,"panel: module text | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:14c31f418954,Files detected and blank fields filled in.,Rozpoznano pliki i uzupełniono puste pola.,已识别文件并补全空白字段。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6e5d4b410495,Files detected. Your selections were kept.,Rozpoznano pliki. Zachowano Twoje wpisy.,已检测到文件，保留了你的选择。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8fdd0ef144b2,Filter appearance by name or VNUM,Filtruj wygląd po nazwie lub VNUM,按名称或编号（VNUM）筛选外观,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:12be4b0acd70,Filter rewards by name or number,,按名称或编号筛选奖励,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:eadcffb39eff,Filters the appearance list by item name or number.,Filtruje listę wyglądów po nazwie lub numerze przedmiotu.,按道具名称或编号筛选外观。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:da8ec3efecd6,Find a template,Szukaj wzoru,找到一份模板,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a31e37313d09,Fire Resistance,,火焰抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:297ba47e7030,Fire Resistance {}%,,火焰抗性 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:271aa3b7b912,"First move copies from shops, auctions or other locations into inventory.","Najpierw przenieś egzemplarze ze sklepu, aukcji lub innych lokalizacji do ekwipunku.",请先将店铺、拍卖行或其他位置的同类物品移入背包。,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:09d0612b8716,Fishing bonus,Premia łowienia,钓鱼加成,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1b736b0dae73,Fix the files listed below or deselect those entries and try saving again.,Popraw pliki wskazane poniżej albo odznacz te pozycje i ponów zapis.,请修复下列文件，或取消勾选相关条目后再保存。,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:676253a91a82,For men,Dla mężczyzn,男性角色可用,"panel: module text / panel: editsql/item_tooltip.py | the classic web panel (browser, UTF-8: any letter)",new
+p:cd23a752f82e,"For ordinary weapons keep the template value, usually 0. Set attack speed separately as a bonus.","Dla zwykłej broni zostaw wartość ze wzoru, zazwyczaj 0. Szybkość ataku ustaw osobno jako bonus.",普通武器请沿用模板值，通常为 0。攻击速度请作为附加属性单独设置。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7a18cfb3fd92,For regular materials keep 0 or copy the template value. Special subtypes and scripts may use this field.,Dla zwykłego materiału zostaw 0 albo skopiuj wartość ze wzoru. Specjalne podtypy i skrypty mogą używać tego pola.,普通材料请保留 0 或沿用模板值。特殊子类型和脚本可能会使用此字段。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d7724557dfb2,For women,Dla kobiet,女性角色专用,"panel: module text / panel: editsql/item_tooltip.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3ab11b75ca36,Forge,Kuźnia,熔炉,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:147aa2a8a24e,Fortune wheel prize,Nagroda w kole fortuny,幸运转盘奖品,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:cba0522415d1,From a chest,,来自宝箱,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f6be51717945,From creation — including time offline,Od utworzenia — również poza grą,从创建时开始计时，包含离线时间,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6c4ccc77ff7e,From creation — legacy seal clock,Od utworzenia — starszy mechanizm pieczęci,从创建时开始计时（旧版封印）,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:298987cdf48f,From first use — including time offline,Od pierwszego użycia — również poza grą,首次使用后开始计时，离线期间也计时,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3c6e7b765bf8,Full group list,,完整掉落组列表,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f8b2b4653daf,Full technical details,Pełne dane techniczne,完整技术详情,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:85d905f72e17,GR2 filename if detection fails.,"Nazwa pliku GR2, jeśli kreator sam go nie rozpozna.",自动识别失败时，请填写 GR2 文件名。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ea92e850a753,GR2 filename. Leave it blank if the wizard can recognize the file.,"Nazwa pliku GR2. Możesz ją pominąć, gdy kreator rozpozna plik w paczce.",GR2 文件名。如果向导能自动识别文件，可以留空。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:950635d9ddba,"GR2 files without a detected pair: %d. If they contain armour, assign its models in the single-item form.","Pliki GR2 bez rozpoznanej pary: %d. Jeśli zawierają zbroję, możesz przypisać jej modele w formularzu pojedynczego przedmiotu.",未匹配到配对模型的 GR2 文件有 %d 个。如果其中包含防具，请在单件物品表单中手动指定模型。,"panel: module text / panel: editsql/custom_appearance_sets.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:f22b70dde54a,Game core restart requested.,Zlecono restart rdzeni gry.,已请求重启游戏进程。,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9d42f148f517,Game cores loaded the settings. Skipped rules: {count}. Example missing item: #{item}.,,游戏进程已加载设置，跳过 {count} 条规则。缺失物品示例为 #{item}。,"panel: module text | keep: {count} {item} | the classic web panel (browser, UTF-8: any letter)",new
+p:faeea532ce97,Game cores that reported drop status confirmed loading these settings.,,所有已上报掉落状态的游戏进程均确认已加载这些设置。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:efc081144ace,Game defaults,,游戏默认值,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e04c712a3059,Gameplay,,游戏玩法,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b37a3e6d2f17,Give the special shop's number (a number from 1).,Podaj numer sklepu specjalnego (liczba od 1).,请输入特殊商店编号（从 1 开始）。,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bb4e7700e75a,Glove,Rękawica,手套,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8540fe9606e3,Glove / drop premium,,手套 / 掉落特权,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f293a16427c6,Go to Apply,Przejdź do „Zastosuj”,前往“应用更改”,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:15e97338c280,Go to page,,跳转到页,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4d479805c1ef,Go to server restart,Przejdź do restartu serwera,重启服务器,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6b3cfb9fce45,Go to the seals,Przejdź do pieczęci,前往印章列表,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8703416d4036,Grades +0 to +9 will be added together when you apply and restart.,Poziomy od +0 do +9 zostaną dodane razem przez „Zastosuj i zrestartuj”.,应用更改并重启后，系统会一并添加 +0 至 +9 的全部强化等级。,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7834900a22db,Grades +1 to +9 need free VNUMs %d–%d. VNUM %d is taken. Change the +0 item VNUM.,Stopnie +1 do +9 wymagają wolnych VNUM-ów %d–%d. Zajęty numer: %d. Zmień VNUM przedmiotu +0.,强化等级 +1 到 +9 需要空闲的编号 %d～%d。编号 %d 已被占用，请更改 +0 物品的编号。,"panel: module text / panel: editsql/refining_drafts.py | keep: %d %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:db5028fe4da4,Grades +1 to +9 will receive VNUMs %d–%d.,Poziomy od +1 do +9 otrzymają VNUM-y %d–%d.,+1 至 +9 各强化等级将使用编号 %d 至 %d。,"panel: module text / panel: editsql/refining_drafts.py | keep: %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:80ea100c8e7a,Grades or recipes changed since the preview. Review them again.,Poziomy lub przepisy zmieniły się od podglądu. Sprawdź je ponownie.,强化等级或配方在预览后发生了变化，请重新预览。,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:10c657f72942,Group type: {type},,掉落组类型：{type},"panel: module text | keep: {type} | the classic web panel (browser, UTF-8: any letter)",new
+p:20d63e965880,HP Regeneration,,生命值恢复,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e9c559cd4eb2,HP Regeneration +{}%,,生命恢复 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:510230bca0ab,Hair Dye (a random colour),Farba do włosów (losowy kolor),染发剂（随机颜色）,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c37819865448,Halloween: the shop for pumpkins,Halloween: sklep za dynie,万圣节南瓜商店,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2eb87f3544eb,Halloween: the shop for sweets,Halloween: sklep za cukierki,万圣节糖果商店,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:10dc91865c6d,Highest grade,Najwyższy poziom,最高品级,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2ae79ad2a993,Hit hp recovery,,命中时恢复生命值,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ae96f7bc554d,Hit hp recovery +{}%,,命中时生命回复 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:9e25a34e635a,Hours,Godziny,小时,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:17878812a826,How changes take effect,Szczegóły działania zmian,更改如何生效,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1f746ba3a451,How do chances and extra rewards work?,,概率和额外奖励如何计算？,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:80c53c1e0e5f,"How strong the bonus is. For example, 500 Max HP gives +500 HP and 10 critical chance gives 10 percentage points.","Siła wybranego bonusu. Np. 500 dla maks. PŻ daje +500 PŻ, a 10 dla krytyka daje 10 punktów procentowych.",设置属性加成的数值。例如，生命上限填 500 表示增加 500 点生命值，暴击率填 10 表示增加 10 个百分点。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dfb464b6c033,How to remove the copies in game,Jak usunąć egzemplarze w grze,如何在游戏中移除所有同类物品,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:97921b368401,How to unblock item deletion,Jak odblokować usunięcie przedmiotu,如何解除物品删除限制,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e174954c722f,Ice resistance,,冰抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0f6c122f5bfa,Ice resistance +{}%,,冰属性抗性 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:716f63b96e0c,Icon,Ikona,图标,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c9d0fb88d47b,Icon filename,Nazwa pliku ikony,图标文件名,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:36c59a37fd1f,Icon from the package,Ikona z paczki,压缩包内的图标,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:71242b108189,Icons could not be matched unambiguously to %d models. Choose an icon in each weapon card to show it in the inventory preview.,Nie udało się jednoznacznie przypisać ikon do %d modeli. Wybierz ikonę w karcie każdej broni — wtedy pojawi się w podglądzie ekwipunku.,有 %d 个模型无法唯一匹配图标。请在各武器卡片中手动选择图标，以便在背包中预览。,"panel: module text / panel: editsql/custom_weapon_sets.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:87ed863148c4,Icons in the package,Ikony z paczki,资源包内的图标,"panel: module text / panel: editsql/custom_weapon_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4060a7c626b6,"Identifiers, sockets and technical settings.","Identyfikatory, gniazda i ustawienia techniczne.",标识符、镶嵌孔及技术设置。,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b790caa97a98,Identifies our seal system. Keep this value.,Identyfikuje nasz system pieczęci. Zachowaj tę wartość.,用于识别本服封印系统，请保留此数值。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:cc1ebdd04e76,Idle,Postój,闲置时间,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6af1b9fcfc37,Idle variants,Warianty postoju,待机动画变体,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:29e29679f121,Immunity codes,Skróty odporności,免疫代码,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4d4e5380785a,Immunity to curses.,Odporność na klątwę.,免疫诅咒。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:aa2f8636beb3,Immunity to fear.,Odporność na strach.,免疫恐惧。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1072615e5818,Immunity to paralysis.,Odporność na paraliż.,免疫麻痹。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6c91d678c854,Immunity to poison.,Odporność na zatrucie.,免疫中毒。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:41c00855faa5,Immunity to sleep.,Odporność na uśpienie.,免疫睡眠。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7e8678d155aa,Immunity to slowing.,Odporność na spowolnienie.,免疫减速。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:18ad8e80e274,Immunity to stun.,Odporność na omdlenie.,免疫眩晕。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b93a1206bdce,Import appearance from files,Import wyglądu z plików,从文件中导入外观设置,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4cca8de9a624,In no special shop.,W żadnym sklepie specjalnym.,未在任何特殊商店出售。,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5348719a6956,In shops,W sklepach,出售商店,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c69f247cca71,In special shops (%d),W sklepach specjalnych (%d),特殊商店（%d）,"panel: module text / panel: editsql/modules.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:303ceb34d3f0,In-game name,Nazwa w grze,游戏内名称,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:756b02e90d5a,"Include .gr2 animations for idle, walking and running. If motlist.txt is present, the wizard also reads its additional idle variants. Without a list it recognizes names such as stay00.gr2, walk.gr2 and run.gr2. Select them manually if needed. You can include .msa files alongside the .gr2 animations.","Dołącz animacje .gr2 dla postoju, chodu i biegu. Jeśli jest plik motlist.txt, kreator odczyta z niego także dodatkowe warianty postoju. Przy braku listy rozpoznaje m.in. stay00.gr2, walk.gr2 i run.gr2. W razie potrzeby wskaż je ręcznie. Pliki .msa możesz załączyć razem z animacjami .gr2.",请提供待机、行走和奔跑的 .gr2 动作文件。如果包含 motlist.txt，向导还会读取其中列出的其他待机动作。没有动作列表时，向导会识别 stay00.gr2、walk.gr2 和 run.gr2 等文件名。必要时可手动选择。也可以将 .msa 文件与 .gr2 动作文件一同放入资源包。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:21f0e0224a5c,"Include all images referenced by the model. Supported formats are .dds, .tga and .png up to 4096×4096 px. Keep the original folders in the ZIP, especially when textures share a filename.","Dołącz wszystkie obrazy, do których odwołuje się model. Obsługiwane są .dds, .tga i .png do 4096×4096 px. W ZIP zachowaj oryginalne foldery, zwłaszcza gdy tekstury mają takie same nazwy.",请包含模型引用的全部图片，支持 .dds、.tga 和 .png，最大尺寸为 4096×4096 像素。请在 ZIP 中保留原有的文件夹结构，尤其是有同名纹理文件时。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:92c439b2a5ef,Include this item,Dodaj ten przedmiot,包含此物品,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3ee501599cff,Increase per grade,Przyrost na każdy poziom,每级增量,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:896a3bb3c362,Instead of: {name},,替换：{name},"panel: module text | keep: {name} | the classic web panel (browser, UTF-8: any letter)",new
+p:660503e0a701,Intelligence +{},,智力 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:587a4b702aef,Invalid action.,Nieprawidłowa operacja.,操作无效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:82ad00081e8e,Invalid ranking switch.,Nieprawidłowy stan rankingu.,排行榜开关值无效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:edce15b775b8,Invalid row key: %r.,Niepoprawny klucz wiersza: %r.,行键无效：%r。,"panel: module text / panel: editsql/__init__.py | keep: %r | the classic web panel (browser, UTF-8: any letter)",new
+p:38add448047a,Invalid row number: %r.,Niepoprawny numer wiersza: %r.,行号无效：%r。,"panel: module text / panel: editsql/__init__.py | keep: %r | the classic web panel (browser, UTF-8: any letter)",new
+p:6b8f64719af1,Inventory removal,Usuwanie z ekwipunku,背包移除,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4234f1d69425,It did not work: {0},,操作失败，原因：{0},"panel: module text | keep: {0} | the classic web panel (browser, UTF-8: any letter)",new
+p:06f959186d46,Item #{item} does not exist. Remove its rule or choose an available item.,,物品 #{item} 不存在。请移除对应规则或选择可用物品。,"panel: module text | keep: {item} | the classic web panel (browser, UTF-8: any letter)",new
+p:f1675bfb0783,Item #{n} is a chest to open that draws from this group.,,物品 #{n} 是宝箱，打开时从本组抽取奖励。,"panel: module text | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:6513eaf9acb8,Item Shop offer,Oferta ItemShopu,商城商品,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0e3b8fd74afe,Item Shop storage,Magazyn ItemShopu,道具商城存储,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:933ef4d8c05e,Item addition undone.,Cofnięto dodanie przedmiotu.,已撤销添加物品。,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:66303549d9eb,Item awaiting collection,Przedmiot czeka na odbiór,待领取的道具,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f99ba569d7de,Item awaiting delivery,Przedmiot czeka na wydanie,待发放物品,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f07358c86080,Item creation,Tworzenie przedmiotów,锻造,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:537456671239,Item deleted from the game,Usunięto przedmiot z gry,物品已从游戏中删除,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:12e853a079f7,Item details,Dane przedmiotu,物品详情,"panel: module text / panel: editsql/custom_appearance_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:44b4fa6d0aeb,Item drafts published (%d).,Zastosowano projekty przedmiotów (%d).,已发布物品草稿（%d）。,"panel: module text / panel: editsql/__init__.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:c5ef04101b7d,Item icon,Ikona przedmiotu,物品图标,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d112de747128,"Item icon, plus a model for weapons.","Ikona przedmiotu, a dla broni także model.",道具需提供图标，武器还需提供模型。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5abce8ff1e73,Item linked to a monster,Przedmiot powiązany z potworem,与怪物关联的道具,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c583e2541080,Item no longer exists,,物品已不存在,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f209f167dfd3,Item saved. Choose “Apply and restart” to enable it in the game.,"Przedmiot zapisany. Wybierz „Zastosuj i zrestartuj”, aby włączyć go w grze.",物品已保存。请选择“应用并重启”使其在游戏中生效。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:97c5651bd2d1,Item upgrades,Ulepszanie przedmiotu,物品强化,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0dd0ed565f14,Item with an icon,Przedmiot z ikoną,带图标的物品,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dd3b6e85b2f2,Items changed since preview.,Przedmioty zmieniły się od podglądu.,道具在预览后发生了变化。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5006dc01c7df,Items deleted (%d). Restart the server to apply the change in game.,"Usunięto przedmioty (%d). Zrestartuj serwer, aby zastosować zmianę w grze.",已删除 %d 项物品。重启服务器后，修改才会在游戏中生效。,"panel: module text / panel: editsql/custom_item_delete.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:e538892a9235,Items deleted from the game,Usunięto przedmioty z gry,已从游戏中删除物品,"panel: module text / panel: editsql/inventory_removal.py | the classic web panel (browser, UTF-8: any letter)",new
+p:cb12163b73f2,Items in package,Przedmioty w paczce,压缩包中的物品,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:51afdc51b3b8,Items in the regular drop group of every selected entry.,,全部选中条目的常规掉落组内的物品。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1df63615a546,Items in the regular drop of every selected Metin stone. A range means the chances differ.,,这里列出所有选中陨石都能常规掉落的道具。若掉落概率不同，则显示为区间。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:308d711551b3,Items in this monster's drops,,此怪物掉落的物品,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a07ea0ff75ad,Items restored. Restart the server from the “Apply” page.,Przywrócono przedmioty. Zrestartuj serwer w zakładce „Zastosuj”.,道具已恢复。请在「应用」页面重启服务器。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a50654724dbc,Items waiting to be applied,Przedmioty oczekujące na zastosowanie,等待应用的物品,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5e55b9e92a5d,Items with an icon detected: %d.,Wykryte przedmioty z ikoną: %d.,已检测到 %d 件带图标的物品。,"panel: module text / panel: editsql/custom_appearance_sets.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:7e6c3b9a0ebb,Items {first}–{last} of {total},,第 {first}–{last} 件，共 {total} 件物品,"panel: module text | keep: {first} {last} {total} | the classic web panel (browser, UTF-8: any letter)",new
+p:a00cd5c15c15,"Items, monsters, shops and crafting",,道具、怪物、商店和制作配方,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ecdc6d8b8b2b,Jewel,Klejnot,珠宝,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dc60ffabde92,Keep current quantities,,保留当前数量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:84b5029b0bb4,Keep refining,Ulepszaj dalej,继续强化,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a8f3fba1a661,Keep the refining recipe and upgrade target,Zachowaj przepis i przedmiot po ulepszeniu,保留强化配方和强化目标,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2352a22b9f35,Knight,,骑士,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3e2ad227dfab,"LEVEL - the minimum level, REPUTATION - the reputation needed, BUY_PER_TIME - seconds between purchases, ACCOUNT - how many times an account; NONE - no limit.","LEVEL - minimalny poziom, REPUTATION - wymagana reputacja, BUY_PER_TIME - sekundy między zakupami, ACCOUNT - ile razy na konto; NONE - bez ograniczenia.",LEVEL 表示最低等级，REPUTATION 表示所需声望，BUY_PER_TIME 表示购买间隔（秒），ACCOUNT 表示每个账号的购买次数，NONE 表示不限。,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:615d5e8941c7,Learning success chance x,,学习成功率倍率 ×,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:de92d5b968f5,Learning success chance x{},,学习成功率 ×{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:6b0c0b7d6913,Leather,Skóra,皮革,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fcca3545534c,Leave 0 and 0 if the row always sells the same item.,"Zostaw 0 i 0, jeśli wiersz sprzedaje zawsze ten sam przedmiot.",如果这一行始终出售同一件物品，两项均填 0。,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7d483a9c037d,Leave blank for “Seal [mount name]”.,Puste pole użyje nazwy „Pieczęć [nazwa wierzchowca]”.,留空将使用“封印 [坐骑名称]”。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:34db8fe33eb6,Leave out Metin stone numbers (comma separated),,排除的陨石编号（以英文逗号分隔）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:25975655a7a8,Legacy clock mode,Tryb starszego zegara,旧版计时模式,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e461a8b3bc12,Legacy clock — minutes equipped,Starszy zegar — minuty noszenia,旧版计时方式 · 装备时长（分钟）,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:773c4ee7f592,Legacy clock — seconds,Starszy zegar — sekundy,旧版计时器（秒）,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c1d1dfe901f3,Lightning Resistance,,雷电抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e6b4bef9a225,Lightning Resistance {}%,,雷电抗性 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:1b0580d7541a,Limit 1,Ograniczenie 1,限制条件 1,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8d65ec181b60,Limit 1 - value,Ograniczenie 1 - wartość,限制 1 的数值,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f5182dab4e4a,Limit 2,Ograniczenie 2,限制 2,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:46f29c40b6b0,Limit 2 - value,Ograniczenie 2 - wartość,限制 2 的数值,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:61a0ae3b849d,Limits,Limity,上限,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:014bcd654c60,Links,Powiązania,关联项,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a3ea4d25cac5,Load files,Wczytaj pliki,加载文件,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e6c1b7f91ef8,Load preview,Wczytaj podgląd,加载预览,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d09fb9bada58,Load template,Wczytaj wzór,加载模板,"panel: module text / panel: editsql/refining_batch.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3d617522d133,Load the appearance files to view the model.,,加载外观文件后即可查看模型。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:88a65a588dd4,Loading and checking the package…,Wczytywanie i sprawdzanie paczki…,正在加载并检查资源包…,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:297e993d41d6,Loading drops…,,正在加载掉落数据…,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a3e50f80e020,Loading the 3D model…,,正在加载三维模型…,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:85fd656a04e7,Loading the character…,Wczytywanie postaci…,正在加载角色……,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d219c68101f5,Location,Miejsce,位置,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:05997c625881,"Log into the game as the character who holds the item. If it is equipped, unequip it. If it is in storage or an offline shop, move it to your inventory first.","Zaloguj się w grze na postać, która ma przedmiot. Jeśli jest założony, zdejmij go. Jeśli jest w magazynie albo w sklepie offline, najpierw przenieś go do ekwipunku.",请使用持有该物品的角色登录游戏。若已装备，请先卸下。若存放在仓库或离线店铺，请先移入背包。,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4e5a2893bdcc,Login,Login,登录,"panel: module text / panel: panel_theme/m2_theme_src.py | the classic web panel (browser, UTF-8: any letter)",new
+p:79f88d6aa7f3,"Login 4-16 letters/digits, password 6-16 characters. The account works in game at once.","Login 4–16 liter/cyfr, hasło 6–16 znaków. Konto od razu działa w grze (status OK).",账号由 4 至 16 位字母或数字组成，密码为 6 至 16 个字符。创建后可立即登录游戏。,"panel: module text / panel: panel_theme/m2_theme_src.py | the classic web panel (browser, UTF-8: any letter)",new
+p:58067199beb2,Lower bound of base magic attack.,Dolna granica bazowego ataku magicznego.,基础魔法攻击力下限。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3f67c4ea25d4,Lower bound of base physical attack.,Dolna granica bazowego ataku fizycznego.,基础物理攻击下限。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:00fdcbebb2a5,MONSTERS AND REWARDS,,怪物与奖励,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:2d2d6fb66d35,Magic Resistance,,魔法抗性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0630907f73f0,Magic Resistance {}%,,魔法抗性 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:1453fec87248,Magic attack,,魔法攻击力,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a42f84ff9803,Magic attack +{}%,,魔法攻击力 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:903eeb8a1e12,Magic attack value: {},Wartość Magicznego Ataku: {},魔法攻击力：{},"panel: module text / panel: editsql/item_tooltip.py | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:6cee87b36fbd,Magic damage,,魔法伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7ec3514362e4,Magic damage +{}%,,魔法伤害 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:48679fe0dda9,Magic damage against monsters,,对怪物的魔法伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5647816da3e1,Magic damage against monsters +{}%,,对怪物魔法伤害 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:84df01119933,Magic defence in the tooltip,Obrona magiczna w opisie,物品提示中的魔法防御,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1cc537877d70,Magic defence shown in the item tooltip.,Wartość obrony magicznej pokazywana w opisie przedmiotu.,物品说明中显示的魔法防御力。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a9a3a086b841,Magic defence {},Magiczna Obrona {},魔法防御力 {},"panel: module text / panel: editsql/item_tooltip.py | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:fb31213414fd,Magic/melee attack,,魔法及近战攻击力,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:172bb50f89f3,Magic/melee attack +{}%,,魔法及近战攻击力 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:f39f0111dd0c,Magical Attack Value,,魔法攻击力,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fa4f8b256d65,Magical Attack Value +{},,魔法攻击力 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:7f01d72ba8c8,Magical Defence,,魔法防御力,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9cc604b41266,Magical Defence +{},,魔法防御力 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:73ea167833eb,Main GR2 filename,Nazwa głównego modelu GR2,主 GR2 文件名,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3f3a489c72de,Male,Męska,男,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:374c99ccc173,Male body model,Model męskiej sylwetki,男性角色模型,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3f51ecb96d33,Material %d,Materiał %d,材料 %d,"panel: module text / panel: editsql/item_refining.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:1d23ec94bf7f,Material VNUM %d was deleted.,Materiał o VNUM %d został usunięty.,编号为 %d 的材料已删除。,"panel: module text / panel: editsql/item_refining.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:22eebe9ef887,Material VNUM %d was deleted. Fix the recipe in the upgrade project.,Materiał o VNUM %d został usunięty. Popraw przepis w projekcie ulepszeń.,编号为 %d 的材料已删除。请在强化方案中修正配方。,"panel: module text / panel: editsql/item_refining.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:f329ba98e0f9,Material {number},Materiał {number},材料编号：{number},"panel: module text / panel: editsql/fields.py | keep: {number} | the classic web panel (browser, UTF-8: any letter)",new
+p:be27b9240dc5,Materials copied.,Skopiowano materiały.,已复制材料。,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:eb55a0310c13,Max. Endurance,,耐力上限,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:827acc8e9126,Max. Endurance +{},,耐力上限 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:1a7377b70f1c,Max. HP +{},,生命上限 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:b72bca00ec84,Max. HP +{}%,,生命值上限 +{}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:8c3e41c399c1,Max. SP,,魔法上限,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9cbef838b639,Max. SP +{},,魔法值上限 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:531c3b8d5b11,Max. SP +{}% ,,法力值上限 +{}% ,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:198b60bef3a8,Max. magic attack,Atak magiczny maks.,最大魔法攻击力,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5c6c18488495,Max. physical attack,Atak fizyczny maks.,物理攻击上限,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:25d19c046fdd,Maximum player level,,玩家最高等级,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9d7199a2f6be,Maximum stack size. Stacking also requires flag 4.,Maksymalna liczba sztuk w stosie. Do łączenia stosów potrzebna jest też flaga 4.,每组最多可堆叠的数量。还需启用标志位 4 才能堆叠。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:51ad5d3e2632,Meaning depends on type and subtype. Use a matching template if you are unsure.,"Znaczenie zależy od typu i podtypu. Użyj wartości ze zgodnego wzoru, gdy nie znasz przeznaczenia pola.",具体含义取决于物品类型和子类型。不确定时，请选用同类型的模板。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0f6ed3b2dc25,Measured from the model during import.,Wartość zmierzona z modelu podczas importu.,导入时根据模型测量。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:566fa7499582,Metin stones in scope,,范围内的陨石,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7ce60ff7e963,Min. bonus,Min. premia,最低附加属性值,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d261b083530b,Min. magic attack,Atak magiczny min.,最低魔法攻击,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:434a53959fe6,Min. physical attack,Atak fizyczny min.,最小物理攻击力,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:edd8ebb062b6,Minimum attack must be at most maximum attack.,Minimalny atak musi być mniejszy lub równy maksymalnemu.,最小攻击力不能高于最大攻击力。,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c9fd52698563,Minimum damage must be at most maximum damage.,Minimalne obrażenia muszą być mniejsze lub równe maksymalnym.,最小伤害不能超过最大伤害。,"panel: module text / panel: editsql/custom_items.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e0ccfdf9ce7e,Minimum player level,,最低玩家等级,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:092f99ea11a3,Minutes,Minuty,会议记录,"panel: module text / panel: editsql/item_duration.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9991c1b28f9b,Missing animation file %s.,,缺少动作文件 %s。,"panel: module text | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:f217b8bb151d,Missing file %s.,,缺少文件 %s。,"panel: module text | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:9335d5b43e7c,Missing model texture: %s. Add this file to the package and upload it again. Choosing another item icon does not replace a model texture.,,缺少模型贴图 %s。请将此文件添加到资源包后重新上传。选择其他物品图标不能替代模型贴图。,"panel: module text | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:019422525011,Missing refining reference (%s).,Brak powiązania ulepszenia (%s).,缺少强化关联项（%s）。,"panel: module text / panel: editsql/custom_items.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:91b855010691,Mixed values,Różne wartości,数值不一致,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:68c2cc7f0cea,Model,Model,模型,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7a8e9e58592a,Model only,Sam model,仅模型,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ce2b6640b57c,Model preview unavailable,Podgląd modelu niedostępny,模型预览不可用,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4f2177371686,Model shine intensity. 0 disables the shine set by this field.,Intensywność połysku modelu. 0 wyłącza połysk zapisany w tym polu.,模型光泽强度。设为 0 可关闭本字段控制的光泽。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1fd7f93de1b3,Model textures,Tekstury modelu,模型贴图,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:be778dd5c261,Model textures · %s,Tekstury modelu · %s,模型纹理 · %s,"panel: module text / panel: editsql/custom_weapon_sets.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:d0ede688ee51,Model validation timed out. Try a smaller package.,,模型验证超时，请换用较小的文件包。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:643358161022,"Model: %s
+%s",,"模型 %s
+%s","panel: module text | keep: %s %s | new lines allowed | the classic web panel (browser, UTF-8: any letter)",new
+p:76338a4935ac,Monster drop,Drop z potwora,怪物掉落,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2dcfb7cac6a1,"Monster loot, drop groups and chest contents",,怪物战利品、掉落组和宝箱内容,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:91495ee52cf8,Monster name or number,,怪物名称或编号,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:079151f11dba,Monster name or number…,,怪物名称或编号…,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e12e77542695,Monster not found.,Nie znaleziono potwora.,未找到怪物。,"panel: module text / panel: editsql/mob_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4cd722a2f912,Monster's custom setting: {chance}%,,怪物自定义概率：{chance}%,"panel: module text | keep: {chance} | the classic web panel (browser, UTF-8: any letter)",new
+p:fbdf9f68a835,Monster-specific drops,,怪物专属掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:54b1105fbf6e,Monsters affected: {n},,受影响的怪物：{n},"panel: module text | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:42912baca564,Monsters in scope,,范围内的怪物,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f9b7b18fdd56,Moonlight Chests directly to inventory (bots and players),Szkatułki prosto do ekwipunku (boty i gracze),月光宝箱直接进入背包（机器人与玩家）,"panel: module text / panel: playerbot_world_settings.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bf7117ef3cae,More filters,,更多筛选条件,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3c31b3a53c84,More than one texture is named %s. Include the original folders in a ZIP.,,有多张纹理同名为 %s。请保留原有文件夹结构并打包为 ZIP。,"panel: module text | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:1354dc0486bf,Most common first,,常见物品优先,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:25ee09590909,Mount,Wierzchowiec,坐骑,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a1317463064a,Mount %d,Wierzchowiec %d,坐骑：%d,"panel: module text / panel: editsql/custom_mount_sets.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:30c1605ed98b,Mount and seal,Wierzchowiec i pieczęć,坐骑与印章,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:95575d79e0f1,Mount animation files,Pliki animacji wierzchowca,坐骑动画文件,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7a81dcbeb624,Mount animations,Animacje wierzchowca,坐骑动作,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:05307b11a10a,Mount model,Model wierzchowca,坐骑模型,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:78bcafeaf6a7,Mount model identifier,Identyfikator modelu wierzchowca,坐骑模型编号,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:738f66287e03,Mount name,Nazwa wierzchowca,坐骑名称,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ed7214255131,Mount seals require a compatible server core and a running importer.,Obsługa pieczęci wymaga uruchomienia zgodnego rdzenia serwera i importera.,坐骑封印需要兼容的游戏核心，并且导入服务必须正在运行。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:eac69bce2915,Mount support file checksum mismatch.,,坐骑支持文件校验值不符。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b7f0bfc8418c,Mount · needs a compatible server,Wierzchowiec · wymaga zgodnego serwera,坐骑 · 需服务器支持,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7042adcce4ec,"Mounts require a compatible server. If the package includes another type, select it below.","Wierzchowce wymagają zgodnego serwera. Jeśli paczka zawiera inny typ, wybierz go poniżej.",坐骑需要兼容的服务器。如果资源包包含其他类型，请在下方选择。,"panel: module text / panel: editsql/appearance_import.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d408157ade40,Movement speed bonus,Premia do szybkości ruchu,移速加成,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:315a2e38684d,Movement speed bonus while riding.,Premia do szybkości podczas jazdy.,骑乘时的移动速度加成。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8a87d22a488d,Moving Speed,,移动速度,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:24e3bbcbe7cd,Moving Speed {}%,,移动速度 {}%,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:9bbe66ff0eb0,Multiple branches lead to this grade. Check the links in the item editor.,Do tego stopnia prowadzi kilka gałęzi. Sprawdź powiązania w edycji przedmiotów.,多条强化路线通向此等级，请在物品编辑器中检查关联关系。,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:376091c124ea,NPC shop,Sklep NPC,NPC 店铺,"panel: module text / panel: editsql/custom_item_delete.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1f489871b285,"NPC shops for items or reputation, e.g. the Alchemist's Time Elixirs.","Sklepy NPC za przedmioty albo reputację, np. Eliksiry Czasu Alchemika.",以物品或声望兑换商品的 NPC 商店，例如炼金术士出售的时光药剂。,"panel: module text / panel: editsql/render.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0b986e625a92,"Narrows the type, for example a sword or bow for a weapon.","Doprecyzowuje typ, np. miecz lub łuk dla broni.",进一步指定子类型，例如将武器分为剑、弓等。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dd60283ddeed,Needle,Igła,针,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fd93454b7d07,New grade,Nowy stopień,新强化等级,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4a91d6da8265,New item,Nowy przedmiot,新道具,"panel: module text / panel: editsql/item_tooltip.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e05378e0443f,New special shop row,Nowy wiersz sklepu specjalnego,特殊商店新条目,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7b48d8ed1082,Next item,Następny przedmiot,下一件物品,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4bfc194b68a3,Next page,,下一页,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:498558d83c9d,No active chance — this item currently does not drop as a special drop.,,未设置有效概率，此物品目前不会作为特殊掉落出现。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:55d6c8acded0,No animation in this preview,,此预览无动画,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:33ea3d711ac7,No changes to later grades.,Brak zmian na kolejnych stopniach.,未更改后续强化等级。,"panel: module text / panel: editsql/item_refining.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f3d81d34aca0,"No dungeon settings table - restart the world, the migrator makes it.","Brak tabeli ustawień lochu - zrestartuj świat, migrator ją założy.",缺少副本设置表，请重启游戏世界，数据库迁移程序会自动创建。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:653eed6e07bd,No eligible class,Żadna klasa,无适用职业,"panel: module text / panel: editsql/item_tooltip.py | the classic web panel (browser, UTF-8: any letter)",new
+p:26517d5ba7fe,No extra requirement,,没有额外的要求,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f0fd182b34af,No fishing pool data (static/fishing_pool.json) - update the panel.,Brak danych o puli łowienia (static/fishing_pool.json) - zaktualizuj panel.,缺少钓鱼奖池数据（static/fishing_pool.json），请更新面板。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:117ad6fa2ad4,"No game core answered now: the game takes it at its next start, if its image has this feature.","Żaden rdzeń gry teraz nie odpowiedział: gra przyjmie to przy następnym starcie, jeśli jej obraz ma tę funkcję.",当前没有游戏进程响应。如果服务器镜像支持此功能，更改将在下次启动时生效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0d679c3f289b,No item in item_proto with VNUM: ,Nie ma w item_proto przedmiotu o VNUM: ,在 item_proto 中找不到以下编号（VNUM）的物品： ,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
