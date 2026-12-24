@@ -1,0 +1,701 @@
+id,english,polski,translation,notes,status
+c:locale_game:GMP_ERR_NO_TEXT,Enter the notice text,,请输入公告内容,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_EVENTS,Events (empire bonus),,国家加成活动,client: game texts (localeInfo),new
+c:locale_game:GMP_EV_EXP,Exp %,,经验加成 %,client: game texts (localeInfo),new
+c:locale_game:GMP_EV_DROP,Drop %,,掉落加成 %,client: game texts (localeInfo),new
+c:locale_game:GMP_EV_YANG,Yang %,,金币 %,client: game texts (localeInfo),new
+c:locale_game:GMP_EV_HOURS,Hours,,小时,client: game texts (localeInfo),new
+c:locale_game:GMP_EMPIRE_ALL,All,,全部,client: game texts (localeInfo),new
+c:locale_game:GMP_EMPIRE_SHINSOO,Shinsoo,,盛唐国,client: game texts (localeInfo),new
+c:locale_game:GMP_EMPIRE_CHUNJO,Chunjo,,秦皇国,client: game texts (localeInfo),new
+c:locale_game:GMP_EMPIRE_JINNO,Jinno,,汉武国,client: game texts (localeInfo),new
+c:locale_game:GMP_EV_START,Start event,,开启活动,client: game texts (localeInfo),new
+c:locale_game:GMP_EV_STOP,Stop events,,停止活动,client: game texts (localeInfo),new
+c:locale_game:GMP_EV_HINT,"Extra percent, e.g. 100 = double. Empty/0 = unchanged.",,填写额外加成百分比。100表示翻倍，留空或填0表示不变。,client: game texts (localeInfo),new
+c:locale_game:GMP_EV_STARTED,Event started,,活动已开启,client: game texts (localeInfo),new
+c:locale_game:GMP_EV_STOPPED,Events stopped,,活动已停止,client: game texts (localeInfo),new
+c:locale_game:GMP_ERR_EVENT_EMPTY,"Enter an Exp, Drop or Yang percent",,请填写经验、物品或金币加成比例,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_WORLD,World,,世界管理,client: game texts (localeInfo),new
+c:locale_game:GMP_NIGHT,Night,,夜晚,client: game texts (localeInfo),new
+c:locale_game:GMP_DAY,Day,,白天,client: game texts (localeInfo),new
+c:locale_game:GMP_SNOW_ON,Snow,,开始降雪,client: game texts (localeInfo),new
+c:locale_game:GMP_SNOW_OFF,No snow,,停止降雪,client: game texts (localeInfo),new
+c:locale_game:GMP_USERS,Players here,,本地玩家,client: game texts (localeInfo),new
+c:locale_game:GMP_WHO,Online count,,在线人数,client: game texts (localeInfo),new
+c:locale_game:GMP_END_DUELS,End duels,,结束决斗,client: game texts (localeInfo),new
+c:locale_game:GMP_EVENT_FLAGS,Event flags,,活动标记,client: game texts (localeInfo),new
+c:locale_game:GMP_MAINT_ON,Maintenance...,,开启维护...,client: game texts (localeInfo),new
+c:locale_game:GMP_MAINT_OFF,End maintenance,,结束维护,client: game texts (localeInfo),new
+c:locale_game:GMP_Q_MAINT,Block new logins (maintenance)?,,确定开启维护并禁止新玩家登录？,client: game texts (localeInfo),new
+c:locale_game:GMP_RESTART,Restart server...,,重启服务器...,client: game texts (localeInfo),new
+c:locale_game:GMP_Q_RESTART,Restart the server? Everyone will be disconnected.,,确定重启服务器？所有在线玩家将断开连接。,client: game texts (localeInfo),new
+c:locale_game:GMP_RESTART_OK,Restart requested,,已提交重启请求,client: game texts (localeInfo),new
+c:locale_game:GMP_CLEAR,Clear,,清空,client: game texts (localeInfo),new
+c:locale_game:GMP_CAT_STONES,Stones,,灵石,client: game texts (localeInfo),new
+c:locale_game:GMP_PICK_ITEM,Pick an item,,选择物品,client: game texts (localeInfo),new
+c:locale_game:GMP_PICK_BONUS,Pick bonus %d,,选择第%d条属性,client: game texts (localeInfo) | keep: %d,new
+c:locale_game:GMP_PICK_STONE,Pick stone %d,,选择第%d颗灵石,client: game texts (localeInfo) | keep: %d,new
+c:locale_game:GMP_LOADING,Loading...,,正在加载...,client: game texts (localeInfo),new
+c:locale_game:GMP_NO_RESULTS,No results,,没有匹配结果,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_NEW_ITEM,New item,,创建物品,client: game texts (localeInfo),new
+c:locale_game:GMP_ITEM,Item:,,物品,client: game texts (localeInfo),new
+c:locale_game:GMP_NO_ITEM,none selected,,尚未选择,client: game texts (localeInfo),new
+c:locale_game:GMP_COUNT,Count:,,数量,client: game texts (localeInfo),new
+c:locale_game:GMP_FOR,For:,,接收人,client: game texts (localeInfo),new
+c:locale_game:GMP_PLACE_INV,Inventory,,背包,client: game texts (localeInfo),new
+c:locale_game:GMP_PLACE_SAFE,Storeroom,,仓库,client: game texts (localeInfo),new
+c:locale_game:GMP_PLACE_MALL,Item-shop storage,,商城仓库,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_BONUS,Bonuses (click to pick),,附加属性(点击选择),client: game texts (localeInfo),new
+c:locale_game:GMP_BONUS_NONE,no bonus,,无属性,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_STONES,Stones,,镶嵌灵石,client: game texts (localeInfo),new
+c:locale_game:GMP_EMPTY,empty,,空槽,client: game texts (localeInfo),new
+c:locale_game:GMP_CREATE,Create item,,创建物品,client: game texts (localeInfo),new
+c:locale_game:GMP_RESET_FORM,Reset form,,重置,client: game texts (localeInfo),new
+c:locale_game:GMP_ERR_NO_ITEM,Pick an item from the list,,请从列表选择物品,client: game texts (localeInfo),new
+c:locale_game:GMP_ITEM_CREATED,Item created,,物品已创建,client: game texts (localeInfo),new
+c:locale_game:GMP_ERR_OWNER_OFFLINE,The recipient is not online,,接收人不在线,client: game texts (localeInfo),new
+c:locale_game:GMP_ERR_BADVNUM,No such item,,物品不存在,client: game texts (localeInfo),new
+c:locale_game:GMP_ERR_SAFEBOX,The recipient must open the storeroom first,,接收人须先打开仓库,client: game texts (localeInfo),new
+c:locale_game:GMP_ERR_MALL,The recipient must open the item-shop storage first,,接收人须先打开商城仓库,client: game texts (localeInfo),new
+c:locale_game:GMP_ERR_NOSPACE,No space,,空间不足,client: game texts (localeInfo),new
+c:locale_game:GMP_ACC_CHECK,Check account,,查询账号,client: game texts (localeInfo),new
+c:locale_game:GMP_ACC_STATUS,"Account: %s, lock: %s",,账号 %s，封禁状态 %s,client: game texts (localeInfo) | keep: %s %s,new
+c:locale_game:GMP_HDR_BAN,Account ban,,账号封禁,client: game texts (localeInfo),new
+c:locale_game:GMP_DAYS,%d days,,%d天,client: game texts (localeInfo) | keep: %d,new
+c:locale_game:GMP_BAN_DAYS,Days:,,封禁天数,client: game texts (localeInfo),new
+c:locale_game:GMP_BAN_TEMP,Ban for days...,,限时封禁...,client: game texts (localeInfo),new
+c:locale_game:GMP_BAN_PERM,Permanent...,,永久封禁...,client: game texts (localeInfo),new
+c:locale_game:GMP_UNBAN,Unban,,解除封禁,client: game texts (localeInfo),new
+c:locale_game:GMP_Q_BAN_TEMP,Ban %s for %s days?,,确定封禁 %s 共%s天？,client: game texts (localeInfo) | keep: %s %s,new
+c:locale_game:GMP_Q_BAN_PERM,Ban %s PERMANENTLY?,,确定永久封禁 %s？,client: game texts (localeInfo) | keep: %s,new
+c:locale_game:GMP_KICK_ACC,Kick...,,踢下线...,client: game texts (localeInfo),new
+c:locale_game:GMP_MUTE_LIST,Muted list,,禁言名单,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_MUTE,Chat,,聊天,client: game texts (localeInfo),new
+c:locale_game:GMP_MUTE_10M,Mute 10 min,,禁言10分钟,client: game texts (localeInfo),new
+c:locale_game:GMP_MUTE_1H,Mute 1 h,,禁言1小时,client: game texts (localeInfo),new
+c:locale_game:GMP_MUTE_1D,Mute 1 day,,禁言1天,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_GM,GM rank,,GM权限等级,client: game texts (localeInfo),new
+c:locale_game:GMP_RANK_LOW,Low Wizard,,初级GM,client: game texts (localeInfo),new
+c:locale_game:GMP_RANK_HIGH,High Wizard,,高级GM,client: game texts (localeInfo),new
+c:locale_game:GMP_RANK_GOD,God,,超级GM,client: game texts (localeInfo),new
+c:locale_game:GMP_RANK_IMPL,Implementor,,最高管理员,client: game texts (localeInfo),new
+c:locale_game:GMP_GM_ADD,Grant rank,,授予权限,client: game texts (localeInfo),new
+c:locale_game:GMP_GM_REMOVE,Remove GM...,,撤销GM权限...,client: game texts (localeInfo),new
+c:locale_game:GMP_Q_GM_REMOVE,Remove the GM rank of %s?,,确定撤销 %s 的GM权限？,client: game texts (localeInfo) | keep: %s,new
+c:locale_game:GMP_GM_HINT,Only an Implementor changes other ranks. Applies at once.,,仅最高管理员可修改他人权限。修改立即生效。,client: game texts (localeInfo),new
+c:locale_game:GMP_GM_SAVED,Rank saved,,权限已保存,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_BOTS,Bots,,机器人,client: game texts (localeInfo),new
+c:locale_game:GMP_BOT_PID,Bot PID:,,角色编号,client: game texts (localeInfo),new
+c:locale_game:GMP_PICK_DOTS,Pick...,,选择...,client: game texts (localeInfo),new
+c:locale_game:GMP_BOT_SPAWN,Spawn bots,,生成机器人,client: game texts (localeInfo),new
+c:locale_game:GMP_BOT_DESPAWN,Despawn bots,,移除机器人,client: game texts (localeInfo),new
+c:locale_game:GMP_BOT_ACTIVE,Active bots,,在线机器人,client: game texts (localeInfo),new
+c:locale_game:GMP_BOTS_DONE,Bots: %s of %s (total %s),,机器人 %s/%s (共%s),client: game texts (localeInfo) | keep: %s %s %s,new
+c:locale_game:GMP_ERR_EMPIRE,Pick an empire,,请选择国家,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_MOBS,Monsters and metins,,怪物与陨石,client: game texts (localeInfo),new
+c:locale_game:GMP_MOB,Monster:,,怪物,client: game texts (localeInfo),new
+c:locale_game:GMP_METIN,Metin:,,陨石,client: game texts (localeInfo),new
+c:locale_game:GMP_SPAWN,Spawn,,召唤,client: game texts (localeInfo),new
+c:locale_game:GMP_SPAWNED,Spawned %s of %s,,已生成 %s/%s,client: game texts (localeInfo) | keep: %s %s,new
+c:locale_game:GMP_ERR_NO_MOB,No such monster,,怪物不存在,client: game texts (localeInfo),new
+c:locale_game:GMP_LIST_AVAILBOTS,Free bots (click to fill the PID),,空闲机器人(点击填入角色编号),client: game texts (localeInfo),new
+c:locale_game:GMP_LIST_BOTS,Active bots,,在线机器人,client: game texts (localeInfo),new
+c:locale_game:GMP_LIST_MOBS,Monsters,,怪物,client: game texts (localeInfo),new
+c:locale_game:GMP_LIST_METINS,Metins,,陨石,client: game texts (localeInfo),new
+c:locale_game:GMP_CLOSE_LIST,Close list,,关闭列表,client: game texts (localeInfo),new
+c:locale_game:GMP_PICKED,Picked: %s,,已选择 %s,client: game texts (localeInfo) | keep: %s,new
+c:locale_game:GMP_HDR_QUICK,"Quick spawn (regular metins, all bosses)",,快速召唤(普通陨石和全部首领),client: game texts (localeInfo),new
+c:locale_game:GMP_QUICK_HINT,Pool... shows the bosses of a tier,,点击首领列表查看本等级段的首领,client: game texts (localeInfo),new
+c:locale_game:GMP_BOSS_1,1 boss,,1个首领,client: game texts (localeInfo),new
+c:locale_game:GMP_BOSS_5,5 bosses,,5个首领,client: game texts (localeInfo),new
+c:locale_game:GMP_METIN_1,1 metin,,1块陨石,client: game texts (localeInfo),new
+c:locale_game:GMP_METIN_3,3 metins,,3块陨石,client: game texts (localeInfo),new
+c:locale_game:GMP_POOL,Pool...,,首领列表,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_CITIES,Cities,,城镇,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_MAPS,Maps,,野外地图,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_DUNGEONS,Dungeons,,副本,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_SPECIAL,Special,,特殊地点,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_SHINSOO_1,Shinsoo M1,,盛唐国-长安城 M1,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_SHINSOO_2,Shinsoo M2,,盛唐国-江陵府 M2,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_CHUNJO_1,Chunjo M1,,秦皇国-咸阳城 M1,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_CHUNJO_2,Chunjo M2,,秦皇国-易水县 M2,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_JINNO_1,Jinno M1,,汉武国-洛阳城 M1,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_JINNO_2,Jinno M2,,汉武国-陈仓县 M2,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_GVILLAGE_1,Guild village 1,,帮会村一,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_GVILLAGE_2,Guild village 2,,帮会村二,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_GVILLAGE_3,Guild village 3,,帮会村三,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_SEUNGRYONG,Seungryong Valley,,虎丘,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_YONGBI,Yongbi Desert,,悲影沙漠,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_SOHAN,Mount Sohan,,雪寒山,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_FIRELAND,Fireland,,炎魔火地,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_GHOSTWOOD,Ghost Wood,,鬼木林,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_REDWOOD,Red Wood,,赤鬼密林,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_GIANTS,Land of Giants,,寂静平原,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_WLPASS,Pass (wl_pass),,山口,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_CAPE,Cape Dragon Fire,,龙头谷,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_DAWNMIST,Dawnmist Wood,,晓雾林,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_BLACKSAND,Bay Black Sand,,黑沙湾,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_THUNDER,Thunder Mountains,,雷声山,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_HWANG,Hwang Temple,,秘教寺院,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_DEVILTOWER,Demon Tower,,亡灵塔,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_SPIDER1,Spider Dungeon 1,,盘丝洞1层,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_SPIDER2,Spider Dungeon 2,,盘丝洞2层,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_MONKEY_E,Monkey Dungeon (easy),,下仙洞,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_MONKEY_N,Monkey Dungeon (normal),,中仙洞,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_MONKEY_H,Monkey Dungeon (hard),,上仙洞,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_EXILE1,Grotto of Exile 1,,天意迷城1层,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_EXILE2,Grotto of Exile 2,,天意迷城2层,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_BERAN,Beran-Setaou's Lair,,龙之密室,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_CATACOMB,Devil's Catacomb,,恶鬼洞,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_RAZADOR,Razador's Fortress,,赤龙要塞,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_ICE,Ice Dungeon,,寒冰地牢,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_LABYRINTH,Labyrinth,,迷宫,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_OX,OX Arena,,是非问答赛场,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_WEDDING,Wedding Hall,,婚礼殿堂,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_DUEL,Duel Arena,,决斗场,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_WAR1,Empire War 1,,国战场一,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_WAR2,Empire War 2,,国战场二,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_WAR3,Empire War 3,,国战场三,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_GMROOM,GM Room,,GM房间,client: game texts (localeInfo),new
+c:locale_game:GMP_GO,Go,,传送,client: game texts (localeInfo),new
+c:locale_game:GMP_TP_HINT,X/Y in global metres. Ctrl + click on the map = teleport.,,横纵坐标采用世界坐标(米)。按住Ctrl点击地图即可传送。,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_WAYPOINTS,My places,,我的传送点,client: game texts (localeInfo),new
+c:locale_game:GMP_WP_EMPTY,%d. empty,,%d. 空位,client: game texts (localeInfo) | keep: %d,new
+c:locale_game:GMP_WP_SAVE,Save here,,保存当前位置,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_RATES,Server rates (%),,服务器倍率(%),client: game texts (localeInfo),new
+c:locale_game:GMP_SAVE,Save,,保存,client: game texts (localeInfo),new
+c:locale_game:GMP_FETCH,Fetch,,读取,client: game texts (localeInfo),new
+c:locale_game:GMP_RATES_HINT,"1-10000, 100 = normal. Applies at once.",,范围1至10000，100为正常倍率，立即生效。,client: game texts (localeInfo),new
+c:locale_game:GMP_ERR_RATE,Rate: a number 1-10000,,倍率应为1至10000之间的数字,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_AI,Bot behaviour,,机器人行为,client: game texts (localeInfo),new
+c:locale_game:GMP_AI_WAIT,Fetching bot settings...,,正在读取机器人设置...,client: game texts (localeInfo),new
+c:locale_game:GMP_AI_HINT,Changes apply within seconds,,修改将在数秒内生效,client: game texts (localeInfo),new
+c:locale_game:GMP_HDR_RESTART,Restart,,服务器重启,client: game texts (localeInfo),new
+c:locale_game:GMP_CMDS_HINT,Click a command to print it in chat,,点击命令可在聊天窗口显示用法,client: game texts (localeInfo),new
+c:locale_game:TARGET_BUTTON_GM_BAN,Ban,,封禁,client: game texts (localeInfo),new
+c:locale_game:TARGET_BUTTON_GM_INFO,Info,,资料,client: game texts (localeInfo),new
+c:locale_game:LOGIN_FAILURE_TIMEOUT,Server did not respond. Please try again.,,服务器未响应，请重试。,client: game texts (localeInfo),new
+c:locale_interface:ACCEPT,Accept,Akceptuj,接受,client: window texts (uiScriptLocale),new
+c:locale_interface:ATTACH_METIN_INFO,Do you want to use the Spirit Stone?,Czy chcesz użyć Kamienia Duszy?,确定要镶嵌这颗宝石吗？,client: window texts (uiScriptLocale),new
+c:locale_interface:ATTACH_METIN_TITLE,Use Spirit Stone,Użyj Kamienia Duszy,镶嵌宝石,client: window texts (uiScriptLocale),new
+c:locale_interface:CANCEL,Cancel,Anuluj,取消,client: window texts (uiScriptLocale),new
+c:locale_interface:CHANGE_PASSWORD_CONFIRM,Confirm new Password,Potwierdź nowe Hasło,确认新密码,client: window texts (uiScriptLocale),new
+c:locale_interface:CHANGE_PASSWORD_NEW,New Password,Nowe Hasło,新密码,client: window texts (uiScriptLocale),new
+c:locale_interface:CHANGE_PASSWORD_OLD,Old Password,Stare Hasło,旧密码,client: window texts (uiScriptLocale),new
+c:locale_interface:CHANGE_PASSWORD_TITLE,Password Change,Zmiana Hasła,更改密码,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_ACTION,Emotion,Emocje,动作,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_EMOTICON,Emotion,Emocje,表情,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_MAIN,Character,Postać,角色,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_MUTUAL_ACTION,Mutual Emotion,Emocje wspólne,相互作用动作,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_NORMAL_ACTION,Normal Emotion,Emocje podstawowe,一般动作,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_QUEST,Missions,Misje,任务,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_SKILL,Skill,Umiejętności,技能,client: window texts (uiScriptLocale),new
+c:locale_interface:CLOSE,Close,Zamknij,关闭,client: window texts (uiScriptLocale),new
+c:locale_interface:COSTUME_TITLE,Costumes,Kostiumy,时装,client: window texts (uiScriptLocale),new
+c:locale_interface:COSTUME_WINDOW_TITLE,Costumes,Kostiumy,时装,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_ATT_GRADE,STR,SIŁA,力量,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_CREATE,Create,Utwórz,创建,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_DEX_GRADE,DEX,ZRĘ,敏捷,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_HP,HP,PŻ,体力,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_LAST_POINT,Points,Punkty,剩余点数,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_MAN,Man,Mężczyzna,男性,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_NAME,Name,Nazwa,角色名称,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_NEXT,Next,Dalej,下一步,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_PREV,Back,Wróć,返回,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_SEX,Gender,Płeć,性别,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_SHAPE,Shape,Wygląd,基本着装,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_SP,INT,INT,智力,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_STAT_RESET,Reset,Reset,初始化,client: window texts (uiScriptLocale),new
+c:locale_interface:CREATE_WOMAN,Woman,Kobieta,女性,client: window texts (uiScriptLocale),new
+c:locale_interface:CUBE_INFO_TITLE,Refinement Handbook,Podręcznik Uszlachetnień,精炼手册,client: window texts (uiScriptLocale),new
+c:locale_interface:CUBE_REQUIRE_MATERIAL,Required materials,Wymagane materiały,需要材料,client: window texts (uiScriptLocale),new
+c:locale_interface:CUBE_REQUIRE_MATERIAL_OR,or,lub,或者,client: window texts (uiScriptLocale),new
+c:locale_interface:CUBE_TITLE,Refinement Window,Okienko uszlachetniania,制作窗,client: window texts (uiScriptLocale),new
+c:locale_interface:DO_REFINE,Refine,Uszlachetnij,确定强化,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_ACTIVATE,Activate,Aktywuj,激活,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_PAGE_BUTTON_1,Rough,Surowy,普通,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_PAGE_BUTTON_2,Cut,Szlifowany,华丽,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_PAGE_BUTTON_3,Rare,Rzadki,稀有,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_PAGE_BUTTON_4,Antique,Antyczny,上古,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_PAGE_BUTTON_5,Legendary,Legendarny,传说,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_REFINE_WINDOW_TITLE,Refinement Window,Okienko uszlachetniania,龙魂石强化,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_TAP_TITLE_1,Dragon Diamond,Smoczy Diament,冰龙石,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_TAP_TITLE_2,Dragon Ruby,Smoczy Rubin,火龙石,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_TAP_TITLE_3,Dragon Jade,Smoczy Jadeit,风龙石,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_TAP_TITLE_4,Dragon Sapphire,Smoczy Szafir,地龙石,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_TAP_TITLE_5,Dragon Garnet,Smoczy Granat,雷龙石,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_TAP_TITLE_6,Dragon Onyx,Smoczy Onyks,魔龙石,client: window texts (uiScriptLocale),new
+c:locale_interface:DRAGONSOUL_TITLE,Dragon Stone Alchemy,Alchemia Smoczych Kamieni,龙魂石,client: window texts (uiScriptLocale),new
+c:locale_interface:EMPIRE_EXIT,Exit,Wyjdź,退出,client: window texts (uiScriptLocale),new
+c:locale_interface:EMPIRE_NEXT,Next,Dalej,下一步,client: window texts (uiScriptLocale),new
+c:locale_interface:EMPIRE_PREV,Back,Wstecz,返回,client: window texts (uiScriptLocale),new
+c:locale_interface:EMPIRE_SELECT,Choose,Wybierz,选择,client: window texts (uiScriptLocale),new
+c:locale_interface:EXCHANGE_ACCEPT,Accept,Akceptuj,接受,client: window texts (uiScriptLocale),new
+c:locale_interface:EXCHANGE_TITLE,Trade,Handel,交易,client: window texts (uiScriptLocale),new
+c:locale_interface:GAMEOPTION_TITLE,Game Options,Opcje Gry,游戏设置,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_EXIT_OBSERVER,End Observer Mode,Zakończ Obserwowanie,结束观战,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_HELP,Help,Pomoc,帮助,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_QUEST,Tasks,Zadania,任务,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_SKILL_UP,Raise Skills,Podnieś Umiejętności,技能修炼,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_STAT_UP,Raise State,Podnieś Status,属性修炼,client: window texts (uiScriptLocale),new
+c:locale_interface:GRADE,Class,Klasa,等级,client: window texts (uiScriptLocale),new
+c:locale_interface:GRADE_SELECT,Class,Klasa,等级强化,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BASENAME,Base Name,Podstawowa Nazwa,基地名称,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BOARD_ID,Name,Nick,帐号,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BOARD_REFRESH,Refresh (F5),Odśwież (F5),刷新(F5),client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BOARD_TEXT,Message,Wiadomość,内容,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_CATEGORY_TITLE,Building Units,Jednostki Budowlane,建筑物种类,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_CHANGE,Change,Zmień,变更,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_DIRECTION,Orientation,Kierunek,方向,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_GRADE,Rank,Ranga,级别,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_INFO,Buildings and Cost Information,Informacje o Budynkach i Kosztach,建筑物信息及维持信息,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_LIST_TITLE,Building List,Lista Budowli,建筑物列表,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_LOG,Log,Pień,圆木,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_NAME,Building name,Nazwa Budowli,建筑物名称,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_OPERATE,Operate,Operuj,启动,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_PLY,Plywood,Dykta,合板,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_POSITION,Position,Miejsce,位置,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_PREVIEW,Preview,Podgląd,预览,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_PRICE,Price,Cena,价格,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_REFRESH,Refresh (F5),Odśwież (F5),刷新(F5),client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_STONE,Stone,Kamień,硝石,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_BUILDING_TITLE,Guild House Building,Budowa Siedziby Gildii,建造帮会建筑物,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_CRYSTAL,Crystal,Kryształ,水晶,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_DEPOSIT,Deposit,Depozyt,存钱,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_DROP_RESOURCE1,Here,Tutaj,把资源,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_DROP_RESOURCE2,Drop Resource,Upuść Surowiec,丢在这里,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_GEM,Gem,Klejnot,宝石,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_GRADE_CHANGE_GRADE_NAME,New rank name,Nowa nazwa Rangi,请输入新的职位名,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_GRADE_NUM,Nr.,Nr,级别,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_GRADE_PERMISSION_DELETE,Kick,Usuń,强行退出,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_GRADE_PERMISSION_JOIN,Invite,Zapraszanie,加入帮会,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_GRADE_PERMISSION_NOTICE,Write,Pisanie,帮会公告,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_GRADE_PERMISSION_SKILL,Skills,Umiejętności,帮会技能,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_GRADE_RANK,Rank,Ranga,职位,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_GRADE_WRITE,Write,Napisz,上传文章,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO,Guild Information,Informacje o Gildii,帮会基本信息,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_CUR_EXP,Experience,Doświadczenie,经验值,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_DECALRE_WAR,Declare War,Wypowiedz Wojnę,帮会宣战,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_ENEMY_GUILD,Enemy Guild,Wrogie Gildie,正在战争中的帮会,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_ENEMY_GUILD_EMPTY,None,Brak,无,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_LEVEL,Guild Level,Poziom Gildii,帮会等级,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_MARK,Guild Sign,Logo Gildii,帮会会徽,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_MASTER,Leader,Lider,帮会会长,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_MASTER_VALUE,Leader,Lider,帮会会长,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_MEMBER_AVG_LEVEL,Average Level,Średni Poziom,帮会会员平均等级,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_MEMBER_NUM,No. of members,Liczba członków,帮会人数,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_NAME,Guild name,Nazwa Gildii,帮会名称,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_NAME_VALUE,This is a Guild Name,To jest nazwa Gildii,帮会名称,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_OFFER_EXP,Invest,Inwestuj,分配,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_REST_EXP,Needed Exp.,Wymagane PD,升级经验值,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_UPLOAD_MARK,Upload Sign,Wgraj Logo,重新上载,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_UPLOAD_SYMBOL,Upload Flag,Wgraj Flagę,上传会徽,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_MARK,Guild Sign,Znak Gildii,帮会会徽,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_MEMBER_JOB,Class,Klasa,职业,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_MEMBER_KNIGHT,Leader,Lider,将领,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_MEMBER_LEVEL,Level,Poziom,等级,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_MEMBER_NAME,Name,Nazwa,名称,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_MEMBER_RANK,Rank,Ranga,职位,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_MEMBER_SPECIFIC_GRAVITY,Invested,Inwest.,贡献度,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_METIN_STONE,Spirit Stone,Kamień Metin,宝石,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_MINENAL,Mineral,Minerał,矿石,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_MONEY,Yang,Yang,金币,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_NAME,Guild,Gildia,帮会,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_RESOURCE_INFO,Resources Information,Informacja o surowcach,资源信息,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_SKILL_ACTIVE,Active,Aktywne,主动,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_SKIlL_HEAL_GSP,Win back Power,Regeneracja,龙神力恢复,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_SKILL_PASSIVE,Passive,Pasywne,辅助,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_SKILL_POWER,Energy,Energia,龙神力,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_SKILL_STATE,Skills of the Guild,Umiejętności Gildii,帮会技能,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_SYMBOL,Guild Flag,Flaga Gildii,帮会会标,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WAR_ACCEPT,Accept War Declaration,Akceptuj Deklarację Wojny,接受帮战挑战,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WAR_BATTLE_TYPE,Battle Type,Rodzaj bitwy,战争类型,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WAR_CTF,Flag,Flagi,颠覆战,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WAR_DECLARE,Declare Guild War,Deklaruj Wojnę Gildii,申请帮会战,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WAR_ENEMY,Enemy,Wróg,对方帮会,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WAR_NORMAL,Field,Pole,地盘战,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WAR_WARP,Arena,Arena,霸王战,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WATER,Water,Woda,水,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WATER_STONE,Waterstone,Kamień Wodny,浮石,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WITHDRAW,Take,Weź,取钱,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_ATTACK_KEY,Attack: left mouse button or space bar,Atak: lewy przycisk myszy lub spacja,- 用<Space>键或鼠标左键进行攻击,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_CHANGE_PK_MODE,Change attack mode: change setting of left mouse button,Zmiana trybu ataku: zmień akcję Lewego Przycisku Myszy,更改鼠标左键设置可切换攻击模式,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_CHARACTER_BUTTON1,"(Character Window, Inventory Window,","(Okno Postaci, Ekwipunek","(打开角色, 物品, 聊天",client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_CHARACTER_BUTTON2,List of Friends and Options),oraz Lista Przyjaciół i Opcje),窗口),client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_CONTROL_CAMERA_BY_MIDDLEBUTTON,Camera View: middle or right mouse button,Widok Kamery: środkowy lub prawy przycisk myszy.,按住鼠标中键或右键调整视角,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_CONTROL_CAMERA_BY_RIGHTBUTTON,Camera View: right or middle mouse button,Widok Kamery: prawy oraz środkowy przycisk myszy.,按住鼠标右键或中键调整视角,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_EXP,Experience,Doświadczenie,经验值,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_FURY,Ingame Item Shop,Sklep z Przedmiotami w grze,游戏商城,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_GUILD_WINDOW,Open Guild Window: Alt + G,Otwórz Okno Gildii: ALT + G,- 按－<Alt>+<G>可以打开或关闭帮会窗口,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_HELP,Display help: H,Wyświetl Pomoc: H,- 可以按 <H>键或按打开系统帮助菜单将获得帮助,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_HP,Hit Points (HP),Punkty Życia (PŻ),生命值,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_MESSENGER_WINDOW,Open Friends List: Alt + M,Otwórz Listę Przyjaciół: ALT + M,按－<Alt>+<M>可以打开或关闭聊天窗口,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_MOUSE_LEFT,Function of the Left Mouse button,Funkcja Lewego Przycisku Myszy,鼠标左键功能,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_MOUSE_RIGHT,Function of the Right Mouse button,Funkcja Prawego Przycisku Myszy,鼠标右键功能,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_MOVE_KEY,"Panel: W, A, S, D or arrow keys","Sterowanie: W, S, A, D lub klawisze strzałek",移动用W、A、S、D或方向键,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_OPEN_CHARACTER,Open character window: C,Otwórz Okno Postaci: C,- 按 <C> 键，打开角色窗口,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_OPEN_CHAT,Open chat window: Enter,Otwórz Okno Chatu: Enter,"- 按<ENTER>键,打开聊天窗口",client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_OPEN_INVENTORY,Open inventory window: I,Otwórz Okno Ekwipunku: I,"- 按<I>键,打开物品窗口",client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_OPEN_LOG,Open Chatlog: L,Otworzenie Panelu Wiadomości: L,"- 按 <L> 键,可以独立打开聊天窗口",client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_OPEN_MINIMAP,Open mini map: Shift + M,Otwórz Mini Mapę: Shift + M,- <Shift> + <M>键，打开和关闭小地图窗口,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_OPEN_QUEST,Open Task Window: N,Otwórz Okno Zadań: N,"- 按<N>键,打开任务窗口",client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_OPEN_SKILL,Open Skill Window: V,Otwórz Okno Umiejętności: V,"- 按<V> 键,打开技能窗口",client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_OPEN_WHISPER,Open Whisper Window: Shift + Enter,Otwórz Okno Szeptania: Shift + Enter,私聊窗口 Shift+回车键,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_OPEN_ZONEMAP,Open Large Map: M,Otwórz Podgląd Mapy: M,- <M>键，可以打开和关闭整体地图窗口,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_PICK_ITEM,Collect Items: ^ or Y or left mouse button,"Podnoszenie Przedmiotów: ` (tylda), Z lub Lewy Przycisk Myszki",拾取用^键、Y键或鼠标左键,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_QUICKSLOT,Fast Access Fields,Pole Szybkiego Dostępu,快捷菜单,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_SCREEN_CAPTURE,"Save Screenshot: Print (will be saved in file ""Metin2\screenshot"")","Zapisz Screenshota:  Print (Screen będzie zapisany w podkatalogu gry ""Metin2\screenshot"")",按Print键截图，保存至Metin2截图目录,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_SHOW_ALL_NAME,Display Names: Alt,Pokaż Nazwy: Alt,"- 按住<Alt>键,显示角色和地上物品名称",client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_SP,Spell Points (SP),Punkty Energii (PE),精力值,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_SYSTEM_BUTTON,System buttons,Przycisk Systemowy,系统按扭,client: window texts (uiScriptLocale),new
+c:locale_interface:INVENTORY_PAGE_BUTTON_TOOLTIP_1,Inventory page 1,1. Ekwipunek,背包第1页,client: window texts (uiScriptLocale),new
+c:locale_interface:INVENTORY_PAGE_BUTTON_TOOLTIP_2,Inventory page 2,2. Ekwipunek,背包第2页,client: window texts (uiScriptLocale),new
+c:locale_interface:INVENTORY_TITLE,Inventory,Ekwipunek,背包,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEM_MALL,Item Shop,Sklep z Przedmiotami,物品商店,client: window texts (uiScriptLocale),new
+c:locale_interface:LOAD_ERROR,The File is damaged. Please install new. Press ESC now.,Plik jest uszkodzony. Proszę zainstalować nowy. Wciśnij teraz ESC.,文件已损坏，请按Esc退出后重新安装。,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_CONNECT,Connect,Połącz,连接,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_CONNECTING,You will be connected to the Server,Zostaniesz połączony z Serwerem,正在登录,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_DEFAULT_SERVERADDR,"Servername, Channel 1","Nazwa Serwera, Kanał 1",服务器 1线,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_EXIT,Exit,Wyjdź,退出,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_REGION_TITLE,Choose Place for issuing an invoice.,Wybierz miejsce wydania faktury.,选择大区,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_SELECT_BUTTON,Choose,Wybierz,选择,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_SELECT_EXIT,Exit,Wyjdź,退出,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_SELECT_OK,OK,OK,确定,client: window texts (uiScriptLocale),new
+c:locale_interface:LOGIN_SELECT_TITLE,Choose Server,Wybierz Serwer,选择服务器,client: window texts (uiScriptLocale),new
+c:locale_interface:MALL_PASSWORD_TITLE,Password,Hasło,密码,client: window texts (uiScriptLocale),new
+c:locale_interface:MALL_TITLE,Item Shop Storeroom,Przedmioty z ItemShop,收费物品仓库,client: window texts (uiScriptLocale),new
+c:locale_interface:MARKET_TITLE,Load,Ładuj,市场,client: window texts (uiScriptLocale),new
+c:locale_interface:MARKLIST_REFRESH,Refresh,Odśwież,更新,client: window texts (uiScriptLocale),new
+c:locale_interface:MARKLIST_TITLE,Register Guild Sign,Zarejestruj Znak Gildii,上载帮会会徽,client: window texts (uiScriptLocale),new
+c:locale_interface:MESSAGE,This is a Message,To jest Wiadomość,信息,client: window texts (uiScriptLocale),new
+c:locale_interface:MESSENGER_ADD_FRIEND,Add friend,Dodaj przyjaciela,添加好友,client: window texts (uiScriptLocale),new
+c:locale_interface:MESSENGER_DELETE_FRIEND,Delete friend,Usuń,删除朋友,client: window texts (uiScriptLocale),new
+c:locale_interface:MESSENGER_MOBILE,Send Text Message,Wyślij SMS,发短信,client: window texts (uiScriptLocale),new
+c:locale_interface:MESSENGER_OPEN_GUILD,Open Guild Window,Otwórz Okno Gildii,打开帮会窗口,client: window texts (uiScriptLocale),new
+c:locale_interface:MESSENGER_TITLE,Friends,Przyjaciele,信息,client: window texts (uiScriptLocale),new
+c:locale_interface:MESSENGER_USE_GUILD_MOVE_SKILL,Use the Guild Moving Skill,Użyj Umiejętności Przemieszczania Gildii,使用帮会移动技能,client: window texts (uiScriptLocale),new
+c:locale_interface:MESSENGER_WHISPER,Whisper,Szept,私聊,client: window texts (uiScriptLocale),new
+c:locale_interface:MINIMIZE,Minimize,Minimalizuj,最小化,client: window texts (uiScriptLocale),new
+c:locale_interface:MOUSEBUTTON_ATTACK,Attack,Atak,攻击,client: window texts (uiScriptLocale),new
+c:locale_interface:MOUSEBUTTON_AUTO_ATTACK,Attack automatically,Auto Atak,自动,client: window texts (uiScriptLocale),new
+c:locale_interface:MOUSEBUTTON_CAMERA,Camera,Kamera,视角,client: window texts (uiScriptLocale),new
+c:locale_interface:MOUSEBUTTON_SKILL,Skills,Umiejętności,技能,client: window texts (uiScriptLocale),new
+c:locale_interface:MUSICLIST_TITLE,Music Choices,Wybór muzyki,背景音乐目录,client: window texts (uiScriptLocale),new
+c:locale_interface:NO,No,Nie,否,client: window texts (uiScriptLocale),new
+c:locale_interface:OK,OK,OK,确定,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_ALWAYS_SHOW_NAME,Name,Nazwa,查看名称,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_ALWAYS_SHOW_NAME_OFF,Limited,Ograniczony,一时,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_ALWAYS_SHOW_NAME_ON,Always,Zawsze,一直,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_BLOCK,Block,Blokuj,切断,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_BLOCK_EXCHANGE,Trade,Handel,交易,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_BLOCK_FRIEND,Friends,Przyjaciele,好友,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_BLOCK_GUILD,Guild,Gildia,帮会,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_BLOCK_PARTY,Group,Grupa,组队邀请,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_BLOCK_PARTY_REQUEST,Request,Prośba,申请组队,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_BLOCK_WHISPER,Whisper,Szept,私聊,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_CAMERA_DISTANCE,Camera,Kamera,视角,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_CAMERA_DISTANCE_LONG,Far,Dalej,远视角,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_CAMERA_DISTANCE_SHORT,Close,Bliżej,关闭,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_DELETE_MOBILE_BUTTON,Delete Cell Phone Number,Usuń Numer Telefonu Komórkowego,删除号码,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_EFFECT,Hit Info,Info o traf.,伤害值,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_FOG,Fog,Mgła,雾设定,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_FOG_DENSE,Dense,Gęsta,浓雾,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_FOG_LIGHT,Light,Światło,淡雾,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_FOG_MIDDLE,Middle,Środek,普通,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_INPUT_MOBILE_BUTTON,Enter Cell Phone Number,Wybierz Numer Telefonu Komórkowego,输入号码,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_MOBILE,Cell Phone,Telefon Komórkowy,手机,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_MUSIC,Music,Muzyka,音乐,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_MUSIC_CHANGE,Change,Zmień,设定音乐,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_MUSIC_DEFAULT_THEMA,Standard Music of Metin2,Standardowa Muzyka Metin2,倚天2默认音乐,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_NAME_COLOR,Name Color,Kolor Nazw,名称颜色,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_NAME_COLOR_EMPIRE,Kingdom Color,Królestwa,帝国颜色,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_NAME_COLOR_NORMAL,Normal,Normalny,默认颜色,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_PVPMODE,PvP Mode,Tryb PvP,PvP 模式,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_PVPMODE_FREE,Free,Wolny,自由,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_PVPMODE_FREE_TOOLTIP,You can attack all players.,Możesz atakować wszystkich graczy.,可以主动攻击所有玩家,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_PVPMODE_GUILD,Guild,Gildia,帮会,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_PVPMODE_GUILD_TOOLTIP,You can attack players outside your guild.,Możesz atakować wszystkich graczy oprócz Członków swojej Gildii.,可攻击本帮会以外的玩家。,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_PVPMODE_PEACE,Peace,Pokój,和平,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_PVPMODE_PEACE_TOOLTIP,You cannot attack players from your kingdom.,Nie możesz zaatakować żadnego gracza swojego królestwa.,无法攻击本国玩家。,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_PVPMODE_REVENGE,Hostile,Wrogi,善恶,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_PVPMODE_REVENGE_TOOLTIP,You can attack players with a negative rank.,"Możesz atakować tylko tych, którzy mają negatywną Rangę.",可攻击善恶值为负的玩家。,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SALESTEXT,Shop name,Nazwa sklepu,摊位招牌,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SALESTEXT_VIEW_OFF,Hide,Ukryj,隐藏,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SALESTEXT_VIEW_ON,Show,Pokaż,显示,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SOUND,Sound Effects,Efekty,声效,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_TARGET_BOARD,Target Menu,Menu Celu,他国信息,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_TARGET_BOARD_NO_VIEW,Close,Zamknij,关闭,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_TARGET_BOARD_VIEW,Show,Pokaż,想知道,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_TILING,Graphic,Grafika,显示,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_TILING_APPLY,Apply,Zastosuj,应用,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_TILING_CPU,CPU,CPU,处理器,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_TILING_GPU,GPU,GPU,显卡,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_TITLE,Options,Opcje,选项,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_VIEW_CHAT,Chat Line,Linia Czatu,聊天窗口,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_VIEW_CHAT_OFF,Hide,Ukryj,屏蔽,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_VIEW_CHAT_ON,Show,Pokaż,查看,client: window texts (uiScriptLocale),new
+c:locale_interface:PARTY_MEMBER_INFO_NAME,Name of the Group member,Nazwa Członka Grupy,帮会会员名称,client: window texts (uiScriptLocale),new
+c:locale_interface:PASSWORD_DESC_1,Enter your password,"Podaj hasło,",请输入仓库密码,client: window texts (uiScriptLocale),new
+c:locale_interface:PASSWORD_DESC_2,to open the storeroom.,by otworzyć magazyn.,以打开仓库。,client: window texts (uiScriptLocale),new
+c:locale_interface:PASSWORD_DESC_3,Already changed your password?,Zmieniłeś/aś już hasło?,已经更改密码了?,client: window texts (uiScriptLocale),new
+c:locale_interface:PASSWORD_DESC_4,"If not, your password will be '000000'.","Jeśli nie, to Twoim hasłem jest: ""000000"".",初始密码为000000。,client: window texts (uiScriptLocale),new
+c:locale_interface:PASSWORD_DESC_5,Change your password in storage.,Zmień swoje hasło w magazynie.,在商店修改密码.,client: window texts (uiScriptLocale),new
+c:locale_interface:PASSWORD_TITLE,Saving Password,Zapamiętywanie Hasła,仓库密码,client: window texts (uiScriptLocale),new
+c:locale_interface:PICK_MONEY_TITLE,Divide,Podziel,要拿出的金额,client: window texts (uiScriptLocale),new
+c:locale_interface:PRIVATE_SHOP_CLOSE_BUTTON,Close shop,Zamknij Sklep,关闭,client: window texts (uiScriptLocale),new
+c:locale_interface:PRIVATE_SHOP_NAME,Name of the shop,Nazwa Sklepu,商店名称,client: window texts (uiScriptLocale),new
+c:locale_interface:PRIVATE_SHOP_TITLE,Open private shop,Otwórz własny Sklep,开设个人商店,client: window texts (uiScriptLocale),new
+c:locale_interface:REFINE_COST,Upgrading Costs: 0 Yang,Ulepszanie Kosztuje: 0 Yang,强化费用 0金币,client: window texts (uiScriptLocale),new
+c:locale_interface:REFINE_INFO,Chance to upgrade successfully: 100%,Szansa na udane Ulepszenie: 100%,强化成功率 100%,client: window texts (uiScriptLocale),new
+c:locale_interface:REFINE_MONEY,Refinement fee,Opłata za uszlachetnienie,强化费用,client: window texts (uiScriptLocale),new
+c:locale_interface:REFINE_SELECT,Refinement,Uszlachetnienie,强化选择,client: window texts (uiScriptLocale),new
+c:locale_interface:REFINE_TTILE,Upgrades,Ulepszanie,改良,client: window texts (uiScriptLocale),new
+c:locale_interface:RESTART_HERE,Restart here,Rozpocznij tutaj,原地复活,client: window texts (uiScriptLocale),new
+c:locale_interface:RESTART_TOWN,Restart in the City,Rozpocznij w Mieście,回城复活,client: window texts (uiScriptLocale),new
+c:locale_interface:SAFE_CHANGE_PASSWORD,Change Password,Zmień Hasło,修改密码,client: window texts (uiScriptLocale),new
+c:locale_interface:SAFE_TITLE,Storeroom,Magazyn,仓库,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_ATT_GRADE,STR,SIŁA,力量,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_CREATE,Create,Stwórz,创建,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_DELETE,Delete,Usuń,删除,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_DEX_GRADE,DEX,ZRĘ,敏捷,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_EMPIRE_NAME,Name of Kingdom,Nazwa Królestwa,国家名称,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_EXIT,Close,Zamknij,关闭,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_HP,HP,PŻ,体力,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_LEVEL,Level,Poziom,等级,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_METIN_STONE_TITLE,Select Spirit Stone,Wybierz Kamień Duszy,选择使用的宝石,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_NAME,Name,Nazwa,名称,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_NO_GUILD,No Guild,Brak Gildii,没有加入任何帮会,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_PLAYTIME,Playtime (min.),Czas gry,游戏时间,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_SELECT,Start,Start,开始,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_SP,SP,PE,智力,client: window texts (uiScriptLocale),new
+c:locale_interface:SELECT_TITLE,Choose Title,Wybierz Tytuł,尊号,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_BUY,Buy,Kup,购买,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_SELL,Sell,Sprzedaj,出售,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_TITLE,Shop,Sklep,商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SKILL_SUPPORT_TITLE,Standard Skills,Standardowe Umiejętności,基础技能,client: window texts (uiScriptLocale),new
+c:locale_interface:STEP,Clarity grade,Stopień jakości,品质,client: window texts (uiScriptLocale),new
+c:locale_interface:STEP_SELECT,Clarity grade,Stopień jakości,品质强化,client: window texts (uiScriptLocale),new
+c:locale_interface:STRENGTH,Strengthen,Wzmocnienie,强化,client: window texts (uiScriptLocale),new
+c:locale_interface:STRENGTH_SELECT,Level,Poziom,加成强化,client: window texts (uiScriptLocale),new
+c:locale_interface:SYSTEMOPTION_TITLE,System Options,Opcje Systemowe,系统设置,client: window texts (uiScriptLocale),new
+c:locale_interface:SYSTEM_CHANGE,Change Character,Zmień Postać,转换角色,client: window texts (uiScriptLocale),new
+c:locale_interface:SYSTEM_EXIT,Exit Game,Wyjdź z Gry,退出游戏,client: window texts (uiScriptLocale),new
+c:locale_interface:SYSTEM_HELP,Help,Pomoc,帮助,client: window texts (uiScriptLocale),new
+c:locale_interface:SYSTEM_LOGOUT,Log Out,Wyloguj,退出登录,client: window texts (uiScriptLocale),new
+c:locale_interface:SYSTEM_MALL,Item Shop,Sklep z Przedmiotami,收费物品商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SYSTEM_OPTION,System Options,Opcje Systemowe,系统设置,client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_CHARACTER,Character [C/V/B/N],Postać [C/V/B/N],角色 [C/V/B/N],client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_CHAT,Chat Window [Enter],Okno Chatu [Enter],聊天 [回车键],client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_DISABLE,Deactivated,Dezaktywowano,龙魂石,client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_DRAGON_SOUL,Dragon Stone Alchemy,Alchemia Smoczych Kamieni,龙魂石,client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_EXPAND,Expand window,Powiększ okno,扩展窗,client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_INVENTORY,Inventory [I],Ekwipunek [I],背包 [I],client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_MESSENGER,Friends [Alt+M],Przyjaciele [Alt+M],好友 [Alt+M],client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_NEXT_QUICKSLOT,"Next Fast Access Field [Shift+Number, Alt]",Następne Szybkie Pole Dostępu [Alt],下一组快捷栏 [Shift+数字、Alt],client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_PREV_QUICKSLOT,Previous Fast Access Field [Shift+Number],Poprzednie Szybkie Pole Dostępu,上一组快捷栏 [Shift+数字],client: window texts (uiScriptLocale),new
+c:locale_interface:TASKBAR_SYSTEM,Options[ESC],Opcje [ESC],选项 [Esc],client: window texts (uiScriptLocale),new
+c:locale_interface:WHISPER_BAN,Block,Blokuj,切断,client: window texts (uiScriptLocale),new
+c:locale_interface:WHISPER_NAME,Whisper,Szept,私聊,client: window texts (uiScriptLocale),new
+c:locale_interface:WHISPER_REPORT,Report,,举报,client: window texts (uiScriptLocale),new
+c:locale_interface:WHISPER_SEND,Send,Wyślij,发送,client: window texts (uiScriptLocale),new
+c:locale_interface:YES,Yes,Tak,是,client: window texts (uiScriptLocale),new
+c:locale_interface:ZONE_MAP,Large Map,Podgląd Mapy,整体地图,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_STATUS_TITLE,Character Status,,角色状态,client: window texts (uiScriptLocale),new
+c:locale_interface:CHARACTER_ATTRIBUTES_TITLE,Attributes,,属性,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_CATEGORIES,Categories,,分类,client: window texts (uiScriptLocale),new
+c:locale_interface:ITEMSHOP_ACCOUNT_STATE,Account,,账号,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_ALWAYS_SHOW_NAME_GROUP,Group,Grupuj,队伍,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SHOW_DAMAGE_TARGET,Target,Cel,目标,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_VIEW_SHOP,Shop display,Widok sklep,摊位显示,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_VIEW_SHOP_ON,Show,Pokaż,显示,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_VIEW_SHOP_FOUND,Search only,Wyszukanie,仅搜索,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SALESTEXT_RANGE,Shop range,Zakres sklepów,摊位范围,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SHADOW,Shadow quality,Jakość cieni,阴影质量,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_MOB_INFO,Monster info,Info potw.,怪物信息,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_MOB_INFO_AGGR,Aggressive,Agresywny,主动攻击,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_MOB_INFO_LEVEL,Level,Poziom,等级,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_NIGHT_MODE,Night,Noc,夜晚,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_NIGHT_MODE_ON,On,WŁ,开,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_NIGHT_MODE_OFF,Off,WYŁ,关,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_ENV_EFFECT,Environment,Otoczenie,环境,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_ENV_EFFECT_ON,On,WŁ,开,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_ENV_EFFECT_OFF,Off,WYŁ,关,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SNOW_MODE,Snowfall,Opady śniegu,降雪,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SNOW_MODE_ON,On,WŁ,开,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SNOW_MODE_OFF,Off,WYŁ,关,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SNOW_TEXTURE_MODE,Snow,Śnieg,开始降雪,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SNOW_TEXTURE_MODE_ON,On,WŁ,开,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_SNOW_TEXTURE_MODE_OFF,Off,WYŁ,关,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_FOG_MODE,Fog,Mgła,雾效,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_FOG_MODE_ON,On,Włącz,开,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_FOG_MODE_OFF,Off,Wyłącz,关,client: window texts (uiScriptLocale),new
+c:locale_interface:OPTION_VIEW_DISTANCE,View distance,Zakres widoku,视野距离,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_NIGHT_TITLE,Night mode,Tryb Nocy,夜间模式,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_NIGHT_0,Off,Wyłączony,关,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_NIGHT_1,On,Włączony,开,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_NIGHT_2,Auto,Auto,自动,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_NIGHT_INFO1,Enables night mode on most maps.,Włącza tryb nocy na większości map.,在大多数地图启用夜间模式。,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_NIGHT_INFO_AUTO1,Night lasts from 22:00 to 06:00.,Noc trwać będzie od 22:00 do 6:00.,夜间时段为22点至次日6点。,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_NIGHT_INFO_AUTO2,Uses your computer's clock.,Według zegara systemowego.,以电脑本地时间为准。,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_QUEST_TEXT_TITLE,Quest text,Tekst misji,任务文字,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_QUEST_TEXT_DELAY_0,Normal,Domyślny,普通,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_QUEST_TEXT_DELAY_1,Fast,Szybki,快速,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_QUEST_TEXT_DELAY_2,Instant,Błyskaw.,立即显示,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_FLOATING_TEXT,Effect info,Info o efekt.,效果信息,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_FLOATING_TEXT_0,Left,Na Lewo,左,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_FLOATING_TEXT_1,Right,Na Prawo,右,client: window texts (uiScriptLocale),new
+c:locale_interface:GAME_OPTIONS_FLOATING_TEXT_2,Hide,Ukryj,隐藏,client: window texts (uiScriptLocale),new
+c:locale_interface:BOT_TITLES_LABEL,Bot titles,,机器人称号,client: window texts (uiScriptLocale),new
+c:locale_interface:BOT_TITLES_PERSONALITY,Personality,,性格,client: window texts (uiScriptLocale),new
+c:locale_interface:BOT_TITLES_OFF,Off,,关,client: window texts (uiScriptLocale),new
+c:locale_interface:SYSTEM_VERSION,Version: %d.%d.%d%s,,版本 %d.%d.%d%s,client: window texts (uiScriptLocale) | keep: %d %d %d %s,new
+c:locale_interface:SYSTEM_ESCAPE,Unstuck,Uwolnij się,脱离卡点,client: window texts (uiScriptLocale),new
+c:locale_interface:SYSTEM_MOVE_CHANNEL,Change Channel,Zmień kanał,切换频道,client: window texts (uiScriptLocale),new
+c:locale_interface:HORSE_INVENTORY,Saddlebags,Juki Konne,坐骑背包,client: window texts (uiScriptLocale),new
+c:locale_interface:POCKET_DEPOSIT,Item Shop Storage,Depozyt ItemShop,商城仓库,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE,Shop,Sklep,商店,client: window texts (uiScriptLocale),new
+c:locale_interface:INVENTORY_SORT_STACK,Stack and sort,,合并并整理,client: window texts (uiScriptLocale),new
+c:locale_interface:INVENTORY_PAGE_BUTTON_TOOLTIP_3,Inventory page 3,,背包第3页,client: window texts (uiScriptLocale),new
+c:locale_interface:INVENTORY_PAGE_BUTTON_TOOLTIP_4,Inventory page 4,,背包第4页,client: window texts (uiScriptLocale),new
+c:locale_interface:INVENTORY_AUTOSTACK,Stack all items,Połącz wszystkie przedmioty,合并可叠加物品,client: window texts (uiScriptLocale),new
+c:locale_interface:REPORT_PLAYER_TITLE,Report Player,Zgłoś gracza,举报玩家,client: window texts (uiScriptLocale),new
+c:locale_interface:REPORT_PLAYER_REASON,Reason:,Powód zgłoszenia:,原因,client: window texts (uiScriptLocale),new
+c:locale_interface:REPORT_PLAYER_SUBMIT,Report,Zgłoś,举报,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_NAME,Shop name,Nazwa sklepu,商店名称,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_TIMEOUT,Shop duration,Czas trwania sklepu,开店时长,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CREATE,Create,Stwórz,创建,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CREATE_PRICE,Cost: ,Koszt: ,费用 ,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CREATE_DAY,day,dzień,天,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CREATE_DAYS,days,dni,天,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CREATE_HOUR,hour,godz.,小时,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CREATE_HOURS,hours,godz.,小时,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CREATE_NORMAL,Normal shop,Zwykły sklep,普通商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CREATE_SELECT_OFFLINE,%d hours / %s,%d godz. | %s,%d小时 / %s,client: window texts (uiScriptLocale) | keep: %d %s,new
+c:locale_interface:SHOP_CREATE_SELECT_OFFLINE_DAYS,%d days / %s,%d dni | %s,%d天 / %s,client: window texts (uiScriptLocale) | keep: %d %s,new
+c:locale_interface:SHOP_CREATE_SELECT_NORMAL,Normal shop / %s,Zwykły sklep | %s,普通商店 / %s,client: window texts (uiScriptLocale) | keep: %s,new
+c:locale_interface:SHOP_CREATE_SELECT_DEFAULT,Select duration,Wybierz czas,选择时长,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_NAME_EMPTY,Please enter a shop name.,Proszę wpisać nazwę sklepu,请输入商店名称。,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_TIMEOUT_EMPTY,Please select a shop duration.,Proszę wybrać czas trwania sklepu,请选择开店时长。,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_WINDOW_NAME,Your Shops,Twoje sklepy,我的商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_WINDOW_CREATE,Create Shop,Tworzenie sklepu,创建店铺,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_GET_YANG,Collect Yang,Pobierz Yang,提取金币,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CHANGE_NAME,Rename,Zmień nazwę,改名,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_ENTER_NEW_NAME,Enter a new name,Wpisz nową nazwę,输入新名称,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CLOSE,Close shop,Zamknij sklep,关闭商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CLOSE_QUEST,"Are you sure you want to close shop ""%s""?","Czy jesteś pewny że chcesz zamknąć sklep ""%s""?",确定关闭商店“%s”？,client: window texts (uiScriptLocale) | keep: %s,new
+c:locale_interface:SHOP_OPEN,Open shop,Otwórz sklep,开店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE_TITLE,Manage Shop,Zarządzaj sklepem,管理商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_EDIT,Edit,Edytuj,编辑,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_REMOVE_ITEM,Remove,Usuń,移除,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CHANGE_PRICE,Change price,Zmień cenę,修改价格,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_EDIT_SHOP_WINDOW,Edit Shop,Edytowanie sklepu,编辑商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_EDIT_SHOP_CANCEL,Cancel editing,Anuluj edycje,取消编辑,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_SELECT,Select,Wybierz,选择,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_REMOVE_ITEM_QUEST,Are you sure you want to remove this item?,Czy na pewno chcesz usunąć ten przedmiot?,确定下架该物品？,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_NOT_EARNED_YANG,This shop has not earned any Yang yet.,Sklep nie zarobił żadnych Yang do tej pory!,本店暂无收益。,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_YANG_QUEST,"Collect %s from shop ""%s""?","Czy jesteś pewny że chcesz pobrać %s ze sklepu ""%s"" ?",确定提取%s，来自商店“%s”？,client: window texts (uiScriptLocale) | keep: %s %s,new
+c:locale_interface:SHOP_INFORMATION,Shop Information,Informacje o sklepie ,商店信息,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_HISTORY_TITLE,Shop History,Historia Sklepu,交易记录,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_HISTORY_CLEAR,Clear history.,Wyczyść historię.,清空记录,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_COLUMN_FIRST,Action,Akcja,操作,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_COLUMN_SECOND,Date,Data,日期,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_SEARCH_ATTR,With bonus,Z bonusem,含附加属性,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_SEARCH,Search,Szukaj,搜索,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_SEARCH_TITLE,Item Search,Wyszukiwarka przedmiotów,物品搜索,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_SEARCH_TOOLTIP,Item Search [F5],Wyszukiwarka przedmiotów [F5],物品搜索 [F5],client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_SEARCH_CLEAR,Clear,Wyczyść,清空,client: window texts (uiScriptLocale),new
+c:locale_interface:ATTRIBUTE_LIST_TITLE,Character Bonuses,Bonusy postaci,角色加成,client: window texts (uiScriptLocale),new
+c:locale_interface:POTION_RECHARGE_TITLE,Refill Elixir,Ładowanie Eliksiru,补充药剂,client: window texts (uiScriptLocale),new
+c:locale_interface:POTION_RECHARGE_BUTTON_TOOLTIP,Refill elixir,Naładuj eliksir,补充药剂,client: window texts (uiScriptLocale),new
+c:locale_interface:SOCKET_EXTRACT_TITLE,Remove Spirit Stone,Wyjmij Kamień Duszy,移除宝石,client: window texts (uiScriptLocale),new
+c:locale_interface:SOCKET_EXTRACT_BUTTON,Remove,Wyjmij,移除,client: window texts (uiScriptLocale),new
+c:locale_interface:MESSENGER_BLOCK,Block player,Zablokuj gracza,屏蔽玩家,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_TITLE,Settings,Ustawienia,设置,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_RESOLUTION,Resolution,Rozdzielczość,分辨率,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SOUND,Sound,Dźwięk,声音,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_WINDOW,Display mode,Tryb ekranu,显示模式,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_CUSTOM_RESOLUTION,Custom resolution,Własna Rozdzielczość,自定义分辨率,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_FONT,Font,Czcionka,字体,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_WINDOW_WINDOWED,Windowed,Okno,窗口模式,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_WINDOW_FULL,Fullscreen,Pełny ekran,全屏,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_WINDOW_FULL_WINDOWED,Borderless,Pełne okno,无边框,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SAVE,Save,Zapisz,保存,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_RENDER_DISTANCE,View distance,Zakres rysowania,视野距离,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_RENDER_DISTANCE_LEVEL1,Very short,Bardzo krótki,极近,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_RENDER_DISTANCE_LEVEL2,Short,Krótki,近,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_RENDER_DISTANCE_LEVEL3,Medium,Średni,中,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_RENDER_DISTANCE_LEVEL4,Long,Długi,远,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_RENDER_DISTANCE_LEVEL5,Very long,Bardzo długi,极远,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_RENDER_DISTANCE_LEVEL6,Ultra,Ultra,超高,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_RENDER_DISTANCE_LEVEL7,Maximum,Maksymalny,最高,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_MULTISAMPLING,Anti-aliasing,Wygładzanie Krawędzi,抗锯齿,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_MUTLISAMPLING_LEVEL0,Off,Wyłączone,关,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_NEED_RESTART,Some changes require a restart. Continue?,"Pewne zmiany wymagają restartu gry, kontynuować?",部分修改需要重启才能生效，继续吗？,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SCALE_MODE,Interface scaling,Skaluj Interfejs,界面缩放,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SCALE_MODE_NONE,Off,Nie skaluj,关,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SCALE_MODE_YES,On,Skaluj,开,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SHADOWS,Shadows,Cienie,阴影,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SHADOW_NONE,None,Brak,无,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SHADOW_GROUND,Terrain,Teren,地形,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SHADOW_GROUND_AND_SOLO,Terrain and player,Teren i Gracz,地形和玩家,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SHADOW_GROUND_ALL,"Terrain, player and NPCs","Teren, Gracz i NPC",地形、玩家和其他角色,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SHADOW_GROUND_ALL_HIGH,Low,Jakość Niska,低,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SHADOW_GROUND_ALL_MAX,Medium,Jakość Średnia,中,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SHADOW_GROUND_ALL_MAX_4K,High,Jakość Wysoka,高,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_SHADOW_GROUND_ALL_MAX_8K,Ultra,Jakość Ultra,超高,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_TEXTURE,Textures,Tekstury,纹理,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_TEXTURE_0,Default,Domyślne,默认,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_TEXTURE_1,Classic textures,Stare tekstury,经典纹理,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_TEXTURE_2,Classic effects,Stare efekty,经典特效,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_TEXTURE_3,Classic textures and effects,Stare tekstury i efekty,经典纹理和特效,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_LANGUAGE,Language,Język,语言,client: window texts (uiScriptLocale),new
+c:locale_interface:COMB_APPEARANCE,Costume 1,Kostium 1,时装1,client: window texts (uiScriptLocale),new
+c:locale_interface:COMB_ATTRIBUTE,Costume 2,Kostium 2,时装2,client: window texts (uiScriptLocale),new
+c:locale_interface:COMB_SKILLBOOK_TILE,Exchange books,Wymień księgi,兑换书籍,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_WAR_EXIT,Leave war,Opuść wojnę,退出战场,client: window texts (uiScriptLocale),new
+c:locale_interface:GUILD_INFO_WITHDRAW_GOLD,Withdraw,Wypłać,取出,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_STATS,Open Statistics: Y,Otwórz Okno Statystyk: Y,统计信息 Y,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_EARNED_YANG,Yang earned: ,Zarobionych yang: ,获得金币 ,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_SOLD_ITEMS,Items sold: ,Sprzedanych przedmiotów: ,已售物品 ,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_REST_ITEMS,Items remaining: ,Pozostałe przedmioty: ,剩余物品 ,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_TIME_TO_CLOSE,Closes in: ,Pozostało do zamknięcia: ,距关店 ,client: window texts (uiScriptLocale),new
+c:locale_interface:GIFT_WINDOW_NAME,Your Gifts,Twoje podarki,我的礼物,client: window texts (uiScriptLocale),new
+c:locale_interface:GIFT_PREV_PAGE,Previous page,Poprzednia strona,上一页,client: window texts (uiScriptLocale),new
+c:locale_interface:GIFT_NEXT_PAGE,Next page,Następna strona,下一页,client: window texts (uiScriptLocale),new
+c:locale_interface:GIFT_FROM,Sender,Wysłał,发件人,client: window texts (uiScriptLocale),new
+c:locale_interface:GIFT_REASON,Reason,Powód,原因,client: window texts (uiScriptLocale),new
+c:locale_interface:GIFT_GET_ALL,Collect all,Odbierz wszystkie,全部领取,client: window texts (uiScriptLocale),new
+c:locale_interface:GIFT_GET_QUEST,"Collect the item ""%s""?","Czy jesteś pewny że chcesz odebrać przedmiot ""%s""?",确定领取“%s”？,client: window texts (uiScriptLocale) | keep: %s,new
+c:locale_interface:GIFT_GET_QUEST_ALL,Collect all items?,Czy jesteś pewny że chcesz odebrać wszystkie przedmioty ?,确定领取所有物品？,client: window texts (uiScriptLocale),new
+c:locale_interface:GIFT_MONEY_DESC,Your shop earnings.,Twoje zarobione Yangi z sklepu.,商店收益。,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE_TOOLTIP_REOPEN,Reopen shop,Otwórz ponownie,重新开店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE_TOOLTIP_LOGS,Shop history,Historia sklepu,交易记录,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE_TOOLTIP_EDIT_SHOP,Edit shop,Edytuj sklep,编辑商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE_TOOLTIP_FIND_SHOP,Find shop,Znajdź sklep,查找商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE_TOOLTIP_EDIT_SIGN,Rename shop,Edytuj nazwę,商店改名,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE_TOOLTIP_CLOSE_SHOP,Close shop,Zamknij sklep,关闭商店,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE_TOOLTIP_WITHDRAW,Withdraw Yang,Wypłać Yang,提取金币,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_MANAGE_TOOLTIP_WITHDRAW_ITEMS,Collect all items,Odbierz wszystkie przedmioty,领取全部物品,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_CLOSED,Closed,Zamknięty,已关闭,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_NEAR_CLOSED,under %d minutes,poniżej %d minut,不足%d分钟,client: window texts (uiScriptLocale) | keep: %d,new
+c:locale_interface:SHOP_PREMIUM_SLOT,Unlock these slots with a Premium Shop.,Te miejsca odblokujesz za pomocą Sklepu Premium.,高级商店可解锁这些栏位。,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_LOCKED_SLOT,Unlock these slots through in-game activities.,Te miejsca odblokujesz aktywnościami w grze.,参与游戏活动可解锁这些栏位。,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_OWNER_ONLINE,The owner is online. Send a whisper.,Właściciel sklepu jest online. Wyślij PW.,店主在线，可发送私聊。,client: window texts (uiScriptLocale),new
+c:locale_interface:SHOP_OWNER_OFFLINE,The owner is offline.,Właściciel sklepu jest offline.,店主离线。,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_FISHING_GAME1,Control the fish with the space bar.,Kontrolujesz rybkę używając spacji,按空格键控制鱼。,client: window texts (uiScriptLocale),new
+c:locale_interface:HELP_FISHING_GAME2,Keep the fish inside the area.,Rybka nie może wyjść poza pole,让鱼保持在指定区域内。,client: window texts (uiScriptLocale),new
+c:locale_interface:REFRESH,Refresh,Odśwież,刷新,client: window texts (uiScriptLocale),new
+c:locale_interface:SEARCH_ITEM,Search for an item,Wyszukaj przedmiot,搜索物品,client: window texts (uiScriptLocale),new
+c:locale_interface:CRAFT_QUANTITY,Quantity,Ilość,数量,client: window texts (uiScriptLocale),new
+c:locale_interface:CRAFTING_WINDOW,Crafting,Wytwarzanie przedmiotów,制作,client: window texts (uiScriptLocale),new
+c:locale_interface:CRAFT,Craft,Wytwórz,制作,client: window texts (uiScriptLocale),new
+c:locale_interface:RULES_TITLE,Terms of Use,Warunki Użytkowania,使用条款,client: window texts (uiScriptLocale),new
+c:locale_interface:ACCEPT_RULES,I have read and accept the rules.,Przeczytałem/am i akceptuję zasady.,我已阅读并同意游戏规则。,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_FONT_SMALL,Tahoma,Tahoma,宋体,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_FONT_BIG,Arial,Arial,Arial,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_MUTLISAMPLING_LEVEL1,2x,2x,2x,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_MUTLISAMPLING_LEVEL2,4x,4x,4x,client: window texts (uiScriptLocale),new
+c:locale_interface:CONFIG_MUTLISAMPLING_LEVEL3,8x,8x,8x,client: window texts (uiScriptLocale),new
+c:locale_interface:LANGUAGE_OPTION_DEFAULT,Polski,Polski,波兰语,client: window texts (uiScriptLocale),new
+c:locale_interface:LANGUAGE_OPTION_ENGLISH,English,English,简体中文,client: window texts (uiScriptLocale),new
+c:locale_interface:CREDENTIALS_SAVE,Save,Zapisz,保存,client: window texts (uiScriptLocale),new
