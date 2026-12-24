@@ -1,0 +1,701 @@
+id,english,polski,translation,notes,status
+p:d245e54216f6,Zoom 50%,,放大 50%,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:cdba2951eada,a '# remove' line after the first group (line {line}),linia „# remove” po pierwszej grupie (linia {line}),首个分组之后出现了“# remove”行（第 {line} 行）,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:5da61b31733b,a '}}' outside every group ends the file at line {line},„}}” poza grupą kończy plik w linii {line},第 {line} 行出现组外的“}}”，游戏会在此停止读取文件,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:5053ccef062f,a Group line needs exactly one name (line {line}),linia Group potrzebuje dokładnie jednej nazwy (linia {line}),Group 行只能有一个组名（第 {line} 行）,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:845a16ebdba5,a NUL byte in the file,bajt NUL w pliku,文件中含有 NUL 字节,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:913ff59b65b4,a bad '# remove' key (line {line}),zły klucz „# remove” (linia {line}),“# remove”的键无效（第 {line} 行）,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:92504ba7e225,"a chest with no line gives nothing, and opening it crashes the core","skrzynia bez linii nic nie daje, a jej otwarcie wywraca rdzeń",空宝箱不会给予物品，打开还会导致游戏进程崩溃,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:033938261014,a group whose second line is not '{{' (line {line}),"grupa, której druga linia to nie „{{” (linia {line})",分组的第二行应为“{{”（第 {line} 行）,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:71c6e1edc77c,a group with no line drops nothing - remove the group instead,grupa bez linii nic nie daje - zamiast tego usuń grupę,空掉落组不会掉落任何物品，请直接移除此组,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:975f08581563,a group without its closing '}}',grupa bez zamykającego „}}”,分组缺少结束符“}}”,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dcc75d78b6fd,a group without its key (line {line}),grupa bez klucza (linia {line}),分组缺少键（第 {line} 行）,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:64554a994802,a restart of the cores was requested,,已请求重启游戏核心,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0a1f3479a0e6,a system database,baza systemowa,系统数据库,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a4d959412cb4,a table without a primary key - read only,tabela bez klucza głównego - tylko do odczytu,表中没有主键，仅可查看,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:02eae3fc91f6,"a value with a space, a quote, a brace, a # or a letter outside ASCII","wartość ze spacją, cudzysłowem, klamrą, # albo literą spoza ASCII",数值含有空格、引号、大括号、# 或非 ASCII 字符,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8f53ed0fec22,abandoned,,已放弃,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ca20728d35f0,account,konto,账号,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6570a34d5bdf,accounts are not edited in this form,kont nie edytuje się z tego formularza,此表单不支持编辑账号,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2bb6b986c5d6,active,,活跃的,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c3805175370d,addition,dodanie,新增,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8e7e337c4b47,after a restart of the cores,po restarcie rdzeni,重启游戏进程后,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d87c448044de,all,wszystkie,全部,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9a235101af50,all accounts,,所有账号,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5760e9a60fba,all classes,wszystkie klasy,全职业,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:79712ac867f8,all in progress,,全部进行中的任务,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fb649a9c477c,and %d more,i %d więcej,另有 %d 项,"panel: module text / panel: editsql/editor.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:afd95096bc5d,at least X% cheaper,co najmniej X% taniej,至少便宜 X%,"panel: module text / panel: market_preview/texts.py | keep: % c | the classic web panel (browser, UTF-8: any letter)",new
+p:977af9a3687c,at most {n} lines,najwyżej {n} linii,最多 {n} 行,"panel: module text / panel: drop_tables.py | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:e548afc48835,at once,od razu,立即,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:84f6bb20d960,at the blacksmith,,王铁匠,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a53d90aa36d5,at the guild forge,,帮会熔炉,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a178769da51b,avg ,,平均 ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4fc3dbf46f9a,avg. HP %d,śr. PŻ %d,平均生命值 %d,"panel: module text / panel: editsql/labels.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:869413988a85,back to automatic,,恢复自动分配,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9b4e473e4de7,bag,,背包,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ac6944e565e2,base price from the price list for +{row}: {p},cena bazowa z CENY dla +{row}: {p},价目表中 +{row} 的基础价格：{p},"panel: module text / panel: market_preview/texts.py | keep: {p} {row} | the classic web panel (browser, UTF-8: any letter)",new
+p:5a11f00b367a,below tier,,品阶不足,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8f6c6078ac9b,"bin/db reads items, monsters, refining and shops from the database when it starts.","bin/db czyta przedmioty, potwory, ulepszenia i sklepy z bazy przy starcie.",bin/db 启动时会从数据库加载物品、怪物、强化和商店数据。,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:302b0d3ea4ab,bin/game reads the experience table when it starts too.,bin/game czyta tabelę doświadczenia też przy starcie.,bin/game 启动时也会加载经验表。,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:57da3dfbbb4a,bonus,,加成,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5ef499572472,bonus name,nazwa bonusu,附加属性名称,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:06e5751d6fa8,bonuses,,附加属性,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4a7989430725,bosses: ,,击败首领： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0b6c38ca950b,bots only,tylko boty,仅机器人,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b8114546a306,building,budynek,建筑物,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a9e2e1950cbc,building NPC,NPC budynku,建筑 NPC,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:65ad7556b0c9,building upgrade,ulepszenie budynku,建筑升级,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7550b672e162,change,zmiana,变化,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f0db3fa401ae,character,postac,角色,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bac11dee60e4,"chest {key} gives nothing, and opening it reads an empty table (the core crashes)","skrzynia {key} nic nie daje, a jej otwarcie czyta pustą tabelę (rdzeń pada)",宝箱 {key} 未配置任何奖励。开启时会读取空表，导致游戏核心崩溃。,"panel: module text / panel: drop_tables.py | keep: {key} | the classic web panel (browser, UTF-8: any letter)",new
+p:4a60197f922b,chest {key}: the weights add up past 2^31,skrzynia {key}: wagi sumują się powyżej 2^31,宝箱 {key} 的权重总和超过 2^31,"panel: module text / panel: drop_tables.py | keep: {key} | the classic web panel (browser, UTF-8: any letter)",new
+p:c73bcd7ac51a,"count: %d at most - one stack of item %d holds that many (stack in item_proto), it is %d","count: najwyżej %d - tyle mieści jeden stos przedmiotu %d (stack w item_proto), jest %d",数量上限为 %d。道具 %d 每组最多堆叠这么多件（见 item_proto 的 stack），当前填写了 %d 件,"panel: module text / panel: editsql/safety.py | keep: %d %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:4dc88ca590b0,count: item %d has a stack of 0 in item_proto - the ItemShop cannot sell it,count: przedmiot %d ma w item_proto stos 0 - ItemShop go nie sprzeda,数量错误：物品 %d 在 item_proto 中的堆叠上限为 0，商城无法出售。,"panel: module text / panel: editsql/safety.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:43451ffee254,crafting result,wynik wytwarzania,制作结果,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:54198309009a,damage,obrażenia,伤害,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:728c6204001b,database: %s,baza: %s,数据库：%s,"panel: module text / panel: editsql/__init__.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:bcc9270bf25a,default %s,domyślnie %s,默认值 %s,"panel: module text / panel: editsql/render.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:13eddb8a01af,distinct VNUMs,,按物品编号去重,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:14f2c5afac71,distinct items,,物品种类,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:610c379e2301,does not affect the game,nie wpływa na grę,不会影响游戏的正常进行,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dc5de5592c5d,done: ,,已完成： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:76a4e12c213d,draw,,随机分配,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5bfaa623517e,draw / growth,,随机分配或成长变化,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ceb8a4d9a8ce,e.g. ,np. ,例如 ,"panel: module text / panel: editsql/labels.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2e3909d2ea83,"e.g. 500k, 1.5kk","np. 500k, 1.5kk",例如 500k、1.5kk,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:cd8b14a7b083,e.g. MAX_HP or CRITICAL,np. MAX_HP albo CRITICAL,例如 MAX_HP 或 CRITICAL,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9ead47a82a0d,edit,edytuj,编辑,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ad87109bfff0,empty,puste,空空的,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b93b73a64659,every line has probability 0: the chest gives nothing and its opening crashes the core,"każda linia ma szansę 0: skrzynia nic nie daje, a jej otwarcie wywraca rdzeń",所有条目的概率都为 0，宝箱没有任何奖励，打开时还会导致游戏进程崩溃。,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:eebc8cf2b3b3,everybody,wszyscy,全部卖家,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5f5f8758f5f2,failed,,失败,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:96bc84a332f9,failed +7…+9,,强化至 +7 至 +9 失败,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:15140ab5ce68,failed: ,,失败： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:2da0b68df884,field,,字段,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:70f132fe13e6,fields,,字段,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:068fb1e03e84,first seen,,首次记录,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0b1e95cfd977,from,od,最低,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6b0d1996d1d0,from %d,od %d,从 %d 起,"panel: module text / panel: editsql/safety.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:23eb98b6a536,from lv,od lv,最低等级,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:72b7c80e3b81,from lv {n},od {n} lv,{n} 级起,"panel: module text / panel: market_preview/texts.py | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:e2d5c25c6402,from stalls,,摊位成交,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:2791445acfad,grades 1–5: %s,stopnie 1–5: %s,1 至 5 级：%s,"panel: module text / panel: editsql/modules.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:34a7962212ab,growth,,成长变化,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3c3b3206267d,guild,gildia,帮会,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2c76da7a81e0,has a soul stone,ma KD,已镶嵌灵魂石,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c36551215cb2,in ,,统计范围： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7bcf8d578926,index: position %s exists already - pick a free number,index: pozycja %s już istnieje - wybierz wolny numer,索引错误：位置 %s 已被占用，请选择空闲编号。,"panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:f28bd418fc1f,"inserts are limited to shop, crafting and ItemShop rows",,仅可向店铺、制作配方和商城数据表插入新行,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:58dcad556e2f,inside the plot,w obrębie działki,地块范围内,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f0ef0988ac73,invalid entry number,niepoprawny numer wpisu,条目编号无效,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5060f3bbd71f,invalid identifier: %r,niepoprawna nazwa identyfikatora: %r,无效的标识符：%r,"panel: module text / panel: editsql/db.py | keep: %r | the classic web panel (browser, UTF-8: any letter)",new
+p:b89ba0c5db22,it is a view - write in the source table,to widok - zapisuj w tabeli źródłowej,这是视图，请在源数据表中修改,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:806ba3356715,items of a Quest group or of a group numbered under 30000 are used under the group's number (a quest's sig_use) - check the quests that use them,"przedmioty grupy Quest albo grupy o numerze poniżej 30000 są używane pod numerem grupy (sig_use questa) - sprawdź questy, które ich używają",Quest 组或编号小于 30000 的组中，物品会通过组编号被任务调用（sig_use）。请检查使用这些物品的任务,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3a165ba12503,key %s matches %d rows (it must be exactly 1) - not saving,klucz %s wskazuje %d wierszy (musi dokładnie 1) - nie zapisuję,键 %s 匹配了 %d 行，必须恰好匹配 1 行，未保存,"panel: module text / panel: editsql/safety.py | keep: %s %d | the classic web panel (browser, UTF-8: any letter)",new
+p:1bc33b0c77b7,key: ,klucz: ,键： ,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8d2c137e22af,"kill: one line by weight about every kill_drop kills; drop: each line has its own percent; limit: like drop, from level level_limit; thiefgloves: like drop, only with the Thief's Glove. The world's drop rate and the level difference still scale the percents.",,kill：平均每击杀 kill_drop 次，按权重抽取一项。drop：每项按各自的百分比独立判定。limit：规则同 drop，但要求达到 level_limit 级。thiefgloves：规则同 drop，仅佩戴盗贼手套时生效。世界掉落倍率和等级差仍会影响实际概率。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c53d23d79298,kill_drop must be 0..{high},kill_drop musi być od 0 do {high},kill_drop 必须在 0 至 {high} 之间,"panel: module text / panel: drop_tables.py | keep: {high} | the classic web panel (browser, UTF-8: any letter)",new
+p:ff04bf098a71,kingdom %s,królestwo %s,王国 %s,"panel: module text / panel: editsql/labels.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:e0aa5cc61e9a,last 24 h: ,,近 24 小时： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:53f1cbabe7c9,last grade,ostatni stopień,最高品级,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ad60c535ff88,level,,等级,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:15cd06333cb6,level %s,poziom %s,%s 级,"panel: module text / panel: editsql/editor.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:394bc0d4d5f1,level_limit must be 1..{high},level_limit musi być od 1 do {high},level_limit 必须在 1 至 {high} 之间,"panel: module text / panel: drop_tables.py | keep: {high} | the classic web panel (browser, UTF-8: any letter)",new
+p:c36bb9647dd4,line {line} is longer than the game reads at once ({n} characters),"linia {line} jest dłuższa, niż gra czyta naraz ({n} znaków)",第 {line} 行超过游戏单次可读取的长度（{n} 个字符）,"panel: module text / panel: drop_tables.py | keep: {line} {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:c066d3ff7805,"line {line}: 'Group' needs exactly one name, without spaces - the core exits","linia {line}: „Group” potrzebuje dokładnie jednej nazwy, bez spacji - rdzeń się wyłącza",第 {line} 行的 Group 后必须有且仅有一个不含空格的名称，否则游戏进程会退出,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:7ede4a3621d5,"line {line}: 'mob' takes a monster's number as its count, and {value} is none","linia {line}: „mob” bierze numer potwora jako ilość, a {value} nim nie jest",第 {line} 行：mob 的数量字段应填写怪物编号，{value} 不是有效的怪物编号,"panel: module text / panel: drop_tables.py | keep: {line} {value} | the classic web panel (browser, UTF-8: any letter)",new
+p:0532a01655a0,"line {line}: '{type}' is no drop type (kill, drop, limit, thiefgloves)","linia {line}: „{type}” to nie typ dropu (kill, drop, limit, thiefgloves)",第 {line} 行：“{type}”不是有效的掉落类型（kill、drop、limit、thiefgloves）,"panel: module text / panel: drop_tables.py | keep: {line} {type} | the classic web panel (browser, UTF-8: any letter)",new
+p:01a93616b0da,line {line}: a chest group without its Vnum,linia {line}: grupa skrzyni bez Vnum,第 {line} 行：宝箱组缺少 Vnum,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:e679b598c53e,"line {line}: a chest line needs an item, a count and a probability","linia {line}: linia skrzyni potrzebuje przedmiotu, ilości i szansy",第 {line} 行：宝箱条目需要物品、数量和概率,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:d250158060eb,line {line}: a drop group without its Mob,linia {line}: grupa dropu bez Mob,第 {line} 行：掉落组缺少 Mob,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:ad2fc7c73c47,line {line}: a drop group without its Type,linia {line}: grupa dropu bez Type,第 {line} 行：掉落组缺少 Type,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:257a28fcc93c,line {line}: a drop line needs a count of at least 1,linia {line}: linia dropu potrzebuje ilości co najmniej 1,第 {line} 行：掉落数量至少为 1,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:e3f443d751cd,line {line}: a key without a value ends its group early,linia {line}: klucz bez wartości przedwcześnie kończy grupę,第 {line} 行：键没有对应值，分组会提前结束,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:3a68d89e57d4,line {line}: a kill group without its kill_drop,linia {line}: grupa kill bez kill_drop,第 {line} 行：kill 组缺少 kill_drop,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:7c76421516aa,"line {line}: a kill line needs its rare chance, 0..100","linia {line}: linia kill potrzebuje szansy na rzadki, od 0 do 100",第 {line} 行：kill 条目需要填写 0 至 100 的稀有概率,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:bddb7a80f84a,line {line}: a kill line's weight must be 1..{high},linia {line}: waga linii kill musi być od 1 do {high},第 {line} 行：kill 条目的权重必须在 1 至 {high} 之间,"panel: module text / panel: drop_tables.py | keep: {high} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:67b8ba15bf95,line {line}: a kill line's weight must not be 0,linia {line}: waga linii kill nie może być 0,第 {line} 行：kill 条目的权重不能为 0,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:3e718b4e7c56,line {line}: a limit group without its level_limit,linia {line}: grupa limit bez level_limit,第 {line} 行：limit 组缺少 level_limit,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:2ef379ace860,line {line}: a {type} line needs {n} values,linia {line}: linia {type} potrzebuje {n} wartości,第 {line} 行：{type} 条目需要 {n} 个值,"panel: module text / panel: drop_tables.py | keep: {line} {n} {type} | the classic web panel (browser, UTF-8: any letter)",new
+p:17dac71ae3c5,line {line}: an attribute line needs a type and a value,linia {line}: linia atrybutu potrzebuje typu i wartości,第 {line} 行：属性条目需要类型和值,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:4a0fbb243433,"line {line}: an entry is '<item number><TAB><chance>', the chance with a dot","linia {line}: wpis to „<numer przedmiotu><TAB><szansa>”, szansa z kropką",第 {line} 行：请按“<item number><TAB><chance>”格式填写物品编号、制表符和概率，概率的小数点请使用英文句点。,"panel: module text / panel: drop_tables.py | keep: {line} | keep the HTML tags exactly: <TAB> <chance> <item number> | the classic web panel (browser, UTF-8: any letter)",new
+p:b11edabc7dfd,line {line}: only a kill line has a rare chance,linia {line}: tylko linia kill ma szansę na rzadki,第 {line} 行：只有 kill 条目可设置稀有概率,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:ba49d8587951,line {line}: the amount must be 1..{high},linia {line}: kwota musi być od 1 do {high},第 {line} 行：数值必须在 1 至 {high} 之间,"panel: module text / panel: drop_tables.py | keep: {high} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:9382304cb496,line {line}: the chance {chance} must be over 0 and at most 100,linia {line}: szansa {chance} musi być większa od 0 i najwyżej 100,第 {line} 行：概率 {chance} 必须大于 0 且不超过 100,"panel: module text / panel: drop_tables.py | keep: {chance} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:4d6c247f3565,line {line}: the count must be 1..{high},linia {line}: ilość musi być od 1 do {high},第 {line} 行：数量必须在 1 至 {high} 之间,"panel: module text / panel: drop_tables.py | keep: {high} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:bb3588b996d3,line {line}: the count must be a whole number,linia {line}: ilość musi być liczbą całkowitą,第 {line} 行：数量必须为整数,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:f8937cdff26a,"line {line}: the percent must be a number 0..{high}, with a dot","linia {line}: procent musi być liczbą od 0 do {high}, z kropką",第 {line} 行：百分比必须在 0 至 {high} 之间，小数点请使用英文句点,"panel: module text / panel: drop_tables.py | keep: {high} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:447112486c13,line {line}: the probability must be a whole number 0..{high},linia {line}: szansa musi być liczbą całkowitą od 0 do {high},第 {line} 行：概率必须为 0 至 {high} 之间的整数,"panel: module text / panel: drop_tables.py | keep: {high} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:e67ad579a4df,line {line}: the rare chance must be 0..100,linia {line}: szansa na rzadki musi być od 0 do 100,第 {line} 行：稀有概率必须在 0 至 100 之间,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:8943fa96aeac,line {line}: there is no item {item} in item_proto,linia {line}: nie ma przedmiotu {item} w item_proto,第 {line} 行：item_proto 中不存在物品 {item},"panel: module text / panel: drop_tables.py | keep: {item} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:58b5e1ce2690,line {line}: {item} is no chest group number,linia {line}: {item} to nie numer grupy skrzyni,第 {line} 行：{item} 不是宝箱组编号,"panel: module text / panel: drop_tables.py | keep: {item} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:60c0a3f60ddb,line {line}: {item} names no chest group of this file,linia {line}: {item} nie wskazuje żadnej grupy skrzyni w tym pliku,第 {line} 行：此文件中不存在宝箱组 {item},"panel: module text / panel: drop_tables.py | keep: {item} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:cd0e6a0d0446,load: ,,负载： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:cbc91f6aa0f9,lv1–lv5: the bonus's value at each grade.,lv1–lv5: wartość bonusu na kolejnym stopniu.,lv1 至 lv5：各品级的属性数值。,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fb7ac949abb0,map %d,mapa %d,地图 %d,"panel: module text / panel: editsql/modules.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:fb428d1e4c6c,max. %s,maks. %s,最高 %s,"panel: module text / panel: editsql/modules.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:a7a17e7c4daa,"median of {n} offers on the market: the same item, plus and number of bonuses","mediana {n} ofert na rynku: ten sam przedmiot, plus i liczba bonusów",市场上同物品、同强化等级、同属性条数的 {n} 条报价的中位数,"panel: module text / panel: market_preview/texts.py | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:9831d0bdd8dc,min. maximum bonuses,min. bonusów maksymalnych,最少满值属性条数,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b1d3f9492673,min. value,min. wartość,最低值,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5a013c495082,missing,brak,缺失,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9a65519f1ee3,monster it comes back as,potwor po odrodzeniu,复活后变成的怪物,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6ae999552a0d,name,nazwa,名称,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fd1286353570,no,nie,否,"panel: module text / panel: panel_theme/m2_theme_src.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0c801a313d5c,no bits set,brak ustawionych bitów,未设置任何标记,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3060a393d6aa,no bonuses,bez bonusów,无附加属性,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1f07f6dd9ed0,no core reads this table - a save will not change the game.,żaden rdzeń nie czyta tej tabeli - zapis nie zmieni gry.,游戏核心不会读取此表，保存后不会影响游戏。,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:103944bc7444,no game database is visible,nie widze zadnej bazy gry,未找到可用的游戏数据库,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5f5e7972b215,no item,żaden przedmiot,无物品,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1bd268a9a929,no key: there is no telling which row to change,"brak klucza: nie wiem, ktory wiersz zmienic",缺少主键，无法确定要修改的行,"panel: module text / panel: editsql/safety.py | the classic web panel (browser, UTF-8: any letter)",new
+p:678ee8c17f69,no materials,bez materiałów,没有任何材料,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4ea26d69d5b2,no name,bez nazwy,未命名,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:320ee1b77189,no picture of map %s,brak rysunku mapy %s,无地图 %s 的图片,"panel: module text / panel: editsql/modules.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:c13092528a60,no restart script in this environment - restart the cores by hand,brak skryptu restartu w tym środowisku - zrestartuj rdzenie ręcznie,当前环境没有重启脚本，请手动重启游戏进程,"panel: module text / panel: editsql/safety.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6a2be2bb3e1c,no such item,nie ma przedmiotu,找不到此道具,"panel: module text / panel: editsql/render.py | the classic web panel (browser, UTF-8: any letter)",new
+p:028011887765,no such monster,nie ma potwora,无此怪物,"panel: module text / panel: editsql/render.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7ff6005d3fb5,no such recipe in crafting_proto - the game skips it,nie ma takiego przepisu w crafting_proto - gra go pomija,crafting_proto 中没有此配方，游戏会跳过该条目,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6caddf394946,not for your character,nie dla Twojej postaci,当前角色不可用,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:de04fa0e29f9,of,z,共,"panel: module text / panel: editsql/render.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2449d652417b,of ,,共 ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7a85f4764bbd,ok,,ok,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f7ad1c9d26ca,ok / all · rate ,,成功次数 / 总次数 · 成功率 ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:db3d405b1067,on,,开启,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:056ce636f42b,on the channels,,所有频道合计,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:52d1a5bdb235,only for my character,tylko dla mojej postaci,仅显示当前角色可用的物品,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bdb795013356,open recipe #%s,otwórz przepis #%s,打开配方 #%s,"panel: module text / panel: editsql/editor.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:1db1e9d889d0,open stalls,,正在营业的摊位,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:579233b2c479,owner,wlasciciel,所有者,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d9df9b57549c,package file,plik paczki,资源包文件,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:889c6853a117,player,,玩家,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:04925aae9da4,players only,tylko gracze,仅玩家,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0fee558eeb6a,plot,dzialka,地块,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bc114e1be50c,plus too low,,强化等级不足,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3b82dccc1de9,polymorph item,przedmiot polimorfii,变身道具,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bfb17db89158,postponed,,已推迟,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:50644481c7cd,present,jest,存在,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2097c33723b6,price,cena,价格,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:102e4d6058f4,price list × bonuses × yang rate × inflation,cennik × bonusy × przelicznik yang × inflacja,价目表 × 附加属性系数 × 金币倍率 × 通胀系数,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:513c55f13f52,price list × yang rate × inflation × supply,cennik × przelicznik yang × inflacja × podaż,价目表 × 金币倍率 × 通胀系数 × 供给系数,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b42468026343,prompt('The action “'+c.querySelector('b').textContent+'” ,,prompt('操作“'+c.querySelector('b').textContent+'” ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1088d042d381,put aside,,已搁置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:80fa8d4ab535,put aside: ,,已搁置： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:cecb007f4581,quests,,任务,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fdb0f3e31916,queue: %s,kolejka: %s,队列：%s,"panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:ff3087095d87,rank %s,ranga %s,品级 %s,"panel: module text / panel: editsql/labels.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:a7afddb68260,read,,阅读成功,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f903771f2380,read only,tylko do odczytu,只读,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8c427177098d,read: ,,采集时间： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d1e0081e5eff,"recipe: %d ingredients at most (the engine skips the rest), there are %d","recipe: najwyżej %d składników (silnik pomija resztę), jest %d",配方：最多支持 %d 种材料（引擎会跳过其余材料），当前有 %d 种,"panel: module text / panel: editsql/safety.py | keep: %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:251ba36cff02,"recipe: a recipe needs at least one ingredient (vnum,count)","recipe: przepis potrzebuje co najmniej jednego składnika (vnum,ilość)","配方至少需要一种材料，请填写道具编号和数量（vnum,count）。","panel: module text / panel: editsql/safety.py | the classic web panel (browser, UTF-8: any letter)",new
+p:678a95cdd7c7,"recipe: an empty place between commas (e.g. ""50901,,5"") - the db core cannot read such a recipe and will not start","recipe: puste miejsce między przecinkami (np. „50901,,5”) - rdzeń db nie wczyta takiego przepisu i nie wstanie","配方的逗号之间存在空值（例如 50901,,5），数据库进程无法读取这份配方，将无法启动","panel: module text / panel: editsql/safety.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a9743103f8ce,recipe: an ingredient's vnum must be above zero (it is %d),recipe: vnum składnika musi być większy od zera (jest %d),配方材料编号必须大于零，当前为 %d,"panel: module text / panel: editsql/safety.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:f303a2cd31af,recipe: item %d is in the ingredients twice - add the counts together,recipe: przedmiot %d jest w składnikach dwa razy - połącz ilości,配方错误：材料中重复列出了物品 %d，请将两项的数量相加。,"panel: module text / panel: editsql/safety.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:f686a27fc595,recipe: the count of ingredient %d must be 1 to 2147483647 (it is %d),recipe: ilość składnika %d musi być od 1 do 2147483647 (jest %d),配方中第 %d 种材料的数量必须介于 1 至 2147483647，当前为 %d,"panel: module text / panel: editsql/safety.py | keep: %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:6c75c946e68e,"recipe: the ingredients are numbers only, separated by commas (vnum,count,...), and there is: %s","recipe: składniki to same liczby rozdzielone przecinkami (vnum,ilość,...), a jest: %s","配方：材料只能使用数字，以逗号分隔（vnum,count,...），当前内容为 %s","panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:08e777923553,"recipe: the last ingredient has no count (vnum,count pairs are needed)","recipe: ostatni składnik nie ma ilości (potrzebne pary vnum,ilość)","配方的最后一种材料缺少数量。请成对填写道具编号和数量（vnum,count）。","panel: module text / panel: editsql/safety.py | the classic web panel (browser, UTF-8: any letter)",new
+p:be79e07caaea,refining recipe,przepis ulepszenia,强化配方,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bd6d3f54d532,refining result,wynik ulepszenia,强化结果,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:26b56c1bdfb0,refresh,odśwież,刷新,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2a89f5d8edec,removal,usunięcie,移除,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e8cdc05b346a,row,,行,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0e2d5fa49e4e,row key,klucz wiersza,行键,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6c30d2615392,rows,,行,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:75ebcb361c65,score,,评分,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:272aa98482b4,seller's name,nazwa sprzedawcy,卖家名称,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:852624c4a707,set from the panel,,管理面板指定,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5042d1466675,shop,sklep,商店,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1f0a8ec124c2,shop NPC,NPC sklepu,商店非玩家角色（NPC）,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b2ae3fb73d1a,shop closed,sklep zamknięty,商店已关闭,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1c4778b9af0b,show all,pokaż wszystkie,显示全部,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e9d60efe83a6,skills: ,,技能升级： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1d94fb60ee77,special drop,drop specjalny,特殊掉落,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ac5d84bfae72,stage,,阶段,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c3ee137d4f22,table,tabela,数据表,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bcf0401e745b,table: %s,tabela: %s,数据表：%s,"panel: module text / panel: editsql/__init__.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:7b6065bb71eb,text outside a group (line {line}),tekst poza grupą (linia {line}),组外出现文本（第 {line} 行）,"panel: module text / panel: drop_tables.py | keep: {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:6fc9f460b014,"the change takes effect after a restart of the cores (bin/db reads the data when it starts) - once every change is saved, go to “Apply”.",zmiana zadziała po restarcie rdzeni (dane czyta bin/db przy starcie) - po zapisaniu wszystkich zmian wejdź w „Zastosuj”.,重启游戏核心后生效，bin/db 会在启动时读取数据。保存所有更改后，请前往“应用”页面。,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:fb14d576197f,the change takes effect at once.,zmiana działa od razu.,更改立即生效。,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a909af2197bf,"the chest type must be normal, Pct, Quest or special","typ skrzyni musi być zwykły, Pct, Quest albo special",宝箱类型必须是 normal、Pct、Quest 或 special,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:386dcc68c9cc,the chest's number must be a whole number from 1,numer skrzyni musi być liczbą całkowitą od 1,宝箱编号必须是大于等于 1 的整数,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:946f40085664,"the client keeps its own copy of this table (pack\gamedata) and shows the change - the item's tooltip, its NPC price, a monster's level - only after a sync: in the launcher OPEN WEB PANEL → “Synchronize item data to the client”, and for a friend or a client on a VPS a package to download.","klient ma własną kopię tej tabeli (pack\gamedata) i pokaże zmianę - opis przedmiotu, cenę u NPC, poziom potwora - dopiero po synchronizacji: w launcherze OTWÓRZ PANEL WWW → „Synchronizuj dane przedmiotów z klientem”, a dla znajomego albo klienta na VPS paczka do pobrania.",客户端在 pack\gamedata 中保留一份独立的数据表副本。物品提示、NPC 售价、怪物等级等更改需要同步后才会显示。请在启动器中选择“打开网页面板 → 将物品数据同步到客户端”。朋友或使用 VPS 的玩家可下载同步资源包。,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b397c95e768d,the effect in the game is not confirmed for this table.,efekt w grze nie jest potwierdzony dla tej tabeli.,尚未确认该表在游戏中的作用。,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:53e1b09b35ce,the first line is not '# m2-drop-override {format} {file}',pierwsza linia to nie „# m2-drop-override {format} {file}”,首行必须是“# m2-drop-override {format} {file}”,"panel: module text / panel: drop_tables.py | keep: {file} {format} | the classic web panel (browser, UTF-8: any letter)",new
+p:fe78b536db25,the game would stop reading the merged file: {why},gra przestałaby czytać połączony plik: {why},游戏会停止读取合并后的文件：{why},"panel: module text / panel: drop_tables.py | keep: {why} | the classic web panel (browser, UTF-8: any letter)",new
+p:f3256b46c53b,the game's file had this group {n} times; one is written,plik gry miał tę grupę {n} razy; zapisana zostaje jedna,原游戏文件中此组出现了 {n} 次，仅写入一次,"panel: module text / panel: drop_tables.py | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:00098651ab85,"the game's own line {line} names item {item}, which item_proto lacks (the game skips it)","własna linia gry {line} wskazuje przedmiot {item}, którego nie ma w item_proto (gra ją pomija)",原版文件第 {line} 行引用了 item_proto 中不存在的道具 {item}，游戏会跳过它,"panel: module text / panel: drop_tables.py | keep: {item} {line} | the classic web panel (browser, UTF-8: any letter)",new
+p:43d656849fda,the group is written {n} times,grupa jest zapisana {n} razy,此组已写入 {n} 次,"panel: module text / panel: drop_tables.py | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:e79865c14209,"the group's name cannot start with {{ }} # "" or hold a space","nazwa grupy nie może zaczynać się od {{ }} # "" ani mieć spacji","组名不能以 {{ }} # "" 中的任一字符开头，也不能包含空格","panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4331984ae6e0,"the group's name: letters, digits, _ . - only, at most 48","nazwa grupy: tylko litery, cyfry, _ . -, najwyżej 48 znaków",组名只能包含字母、数字、下划线、点和连字符，最多 48 个字符,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4dfeb95d990b,the key {key} twice,klucz {key} dwa razy,键 {key} 重复出现,"panel: module text / panel: drop_tables.py | keep: {key} | the classic web panel (browser, UTF-8: any letter)",new
+p:b7e34998e483,the log database is read only,baza logów jest tylko do odczytu,日志数据库为只读,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:15ebe88b67e2,"the merged file's groups are not the ones the game reads ({engine} to the game, {merge} to the merge)","grupy połączonego pliku to nie te, które czyta gra ({engine} dla gry, {merge} dla scalania)",合并文件中的分组与游戏实际读取的分组不一致（游戏读取 {engine}，合并结果为 {merge}）,"panel: module text / panel: drop_tables.py | keep: {engine} {merge} | the classic web panel (browser, UTF-8: any letter)",new
+p:9a7d4775105f,the new row's number - must be free,numer nowego wiersza - musi być wolny,新行编号，须使用未占用的编号,"panel: module text / panel: editsql/editor.py | the classic web panel (browser, UTF-8: any letter)",new
+p:930c87edbafd,the override file: {why},plik z Twoimi grupami: {why},覆盖文件：{why},"panel: module text / panel: drop_tables.py | keep: {why} | the classic web panel (browser, UTF-8: any letter)",new
+p:e96870d3266c,the queue could not be used: %s,kolejki nie udało się użyć: %s,无法使用队列：%s,"panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:987358b0e138,the restart could not be requested: %s,restartu nie udało się zlecić: %s,无法请求重启：%s,"panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:145afc4ae8d7,the table is read only,tabela poza listą edycji / table is read-only,此表为只读,"panel: module text / panel: editsql/schema.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d85187b1afd2,"the type must be kill, drop, limit or thiefgloves","typ musi być kill, drop, limit albo thiefgloves",类型必须是 kill、drop、limit 或 thiefgloves,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c505a6ebf880,the weights add up past 2^31,wagi sumują się powyżej 2^31,权重总和超过 2^31,"panel: module text / panel: drop_tables.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b36b466a54d9,there is no monster {mob} in mob_proto,nie ma potwora {mob} w mob_proto,mob_proto 中不存在怪物 {mob},"panel: module text / panel: drop_tables.py | keep: {mob} | the classic web panel (browser, UTF-8: any letter)",new
+p:4802d8810df8,there is no player.web_admin_queue table,brak tabeli player.web_admin_queue,不存在数据表 player.web_admin_queue,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:457f21977a2d,there is no such column: %r,nie ma takiej kolumny: %r,不存在此列：%r,"panel: module text / panel: editsql/safety.py | keep: %r | the classic web panel (browser, UTF-8: any letter)",new
+p:32a370a38b17,there is no such table,nie ma takiej tabeli,不存在此数据表,"panel: module text / panel: editsql/safety.py | the classic web panel (browser, UTF-8: any letter)",new
+p:77f90bb34b51,this quest has no automatic completion yet,,该任务暂不支持自动完成,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3e6948245d2f,"title=""Equipment, storage and shop""",,"title=""装备、仓库和商店""","panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4374aaee247f,to,do,最高,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4f78579b0c28,to lv,do lv,最高等级,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a35ba2244795,top level: ,,最高等级： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8357985baf4d,tries: ,,尝试次数： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0e6c5e97acf1,type %s,typ %s,类型 %s,"panel: module text / panel: editsql/labels.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:5c6fa26f4938,undo,cofnięcie,撤销,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d0a838b326e1,units in the world,,全服存量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6809b796d5bb,up: ,,已运行： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8f3a07543988,view,widok,查看,"panel: module text / panel: editsql/pages.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7a97daa1d930,vnum: recipe #%s already exists - pick a free number,vnum: przepis #%s już istnieje - wybierz wolny numer,配方 #%s 已存在，请选择未占用的编号。,"panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:12625ba3c14e,waiting,czeka,等待中,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:04ae0d81a432,weight %d,waga %d,权重 %d,"panel: module text / panel: editsql/editor.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:167b6c4a4e41,yang,yang,金币,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e3c04c320463,yang / unit,,金币 / 件,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fc3225e7d9f5,yang listed,,在售物品的金币标价合计,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fb360f9c09ac,yes,tak,是,"panel: module text / panel: panel_theme/m2_theme_src.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4491cc3f3301,{key} is not among the game's own groups: nothing to take out,{key} nie jest grupą gry: nie ma czego usuwać,游戏原有分组中不含 {key}，无需移除,"panel: module text / panel: drop_tables.py | keep: {key} | the classic web panel (browser, UTF-8: any letter)",new
+p:13db6d478aab,{key} still names the removed group {item},{key} nadal wskazuje usuniętą grupę {item},{key} 仍引用已删除的组 {item},"panel: module text / panel: drop_tables.py | keep: {item} {key} | the classic web panel (browser, UTF-8: any letter)",new
+p:f1347da89ecd,{map} · CH{ch},{map} · CH{ch},{map} · {ch} 频道,"panel: module text / panel: market_preview/texts.py | keep: {ch} {map} | the classic web panel (browser, UTF-8: any letter)",new
+p:ec9bfb443cdb,{m} average damage (AVG price),{m} średnie obrażenia (cena ŚR),{m} 平均伤害定价,"panel: module text / panel: market_preview/texts.py | keep: {m} | the classic web panel (browser, UTF-8: any letter)",new
+p:4a05ed7a203c,{m} bonuses outside the base,{m} bonusy poza bazą,{m} 超出基准的附加属性,"panel: module text / panel: market_preview/texts.py | keep: {m} | the classic web panel (browser, UTF-8: any letter)",new
+p:50737bf03ab8,{m} for maximal bonuses,{m} za bonusy maksymalne,{m} 满值属性系数,"panel: module text / panel: market_preview/texts.py | keep: {m} | the classic web panel (browser, UTF-8: any letter)",new
+p:574b56e2a16a,{m} inflation,{m} inflacja,{m} 通胀系数,"panel: module text / panel: market_preview/texts.py | keep: {m} | the classic web panel (browser, UTF-8: any letter)",new
+p:6618f027aa1a,{m} soul stones,{m} kamienie dusz,{m} 灵魂石系数,"panel: module text / panel: market_preview/texts.py | keep: {m} | the classic web panel (browser, UTF-8: any letter)",new
+p:a44f4c3539f0,{m} yang rate,{m} przelicznik yang,{m} 金币倍率,"panel: module text / panel: market_preview/texts.py | keep: {m} | the classic web panel (browser, UTF-8: any letter)",new
+p:598d660e1a06,{m} {t},{m} {t},{m} {t},"panel: module text / panel: market_preview/texts.py | keep: {m} {t} | the classic web panel (browser, UTF-8: any letter)",new
+p:5a560dbd8aa6,{m} {t} (max),{m} {t} (maks.),{m} {t}（满值）,"panel: module text / panel: market_preview/texts.py | keep: {m} {t} | the classic web panel (browser, UTF-8: any letter)",new
+p:5e75ed449a74,{n} bonuses,{n} bonusów,{n} 条附加属性,"panel: module text / panel: market_preview/texts.py | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:ea88fc16c788,{n} line(s) the game never read (a gap in the numbering) are left out,"{n} linii, których gra nigdy nie czytała (przerwa w numeracji), zostaje pominiętych",有 {n} 行因编号不连续而未被游戏读取，已略过,"panel: module text / panel: drop_tables.py | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:7df09e604b16,{n} offers,{n} ofert,共 {n} 条在售商品,"panel: module text / panel: market_preview/texts.py | keep: {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:15118d91451c,{n}% dearer than usual,{n}% drożej niż zwykle,比常价高 {n}%,"panel: module text / panel: market_preview/texts.py | keep: % d; {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:e33abced7ef3,{n}% under the usual price - over {u}%: no bargain but a price to check (written to the panel's diagnostics).,"{n}% poniżej zwykłej ceny - ponad {u}%: to nie okazja, tylko cena do sprawdzenia (zapisana w diagnostyce panelu).",比常价低 {n}%，超过 {u}% 的阈值。该报价需要核实，已记入面板诊断记录，不计入低价商品。,"panel: module text / panel: market_preview/texts.py | keep: % u; {n} {u} | the classic web panel (browser, UTF-8: any letter)",new
+p:c1a22510f17e,{p} yang / pc.,{p} yang / szt.,每件 {p} 金币,"panel: module text / panel: market_preview/texts.py | keep: {p} | the classic web panel (browser, UTF-8: any letter)",new
+p:a44ec893e3cc,— bonus —,— bonus —,— 选择附加属性 —,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2453f1df1b27,— no character —,— bez postaci —,— 未选择角色 —,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:867f3e8a58d9,— none —,— żadne —,— 无 —,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:af32412b953f,"“Preview changes” saves nothing yet - it shows was/will be, and only there do you confirm the save.",„Podgląd zmian” niczego jeszcze nie zapisuje - pokazuje było/będzie i dopiero tam potwierdzasz zapis.,点击“预览变更”可对照修改前后的数值，此时尚未保存。请在预览页确认后保存。,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:412fe66b227d,“Preview the new offer” saves nothing yet.,„Podgląd nowej pozycji” niczego jeszcze nie zapisuje.,“预览新增商品”不会保存任何内容。,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e6559bae77c5,“Preview the new recipe” saves nothing yet.,„Podgląd nowego przepisu” niczego jeszcze nie zapisuje.,“预览新增配方”不会保存任何内容。,"panel: module text / panel: editsql/__init__.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a27c2834b29b,‹ Previous,‹ Poprzednia,‹ 上一页,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f922bf48250a,← Back to the panel,← Wróć do panelu,← 返回管理面板,"panel: module text / panel: market_preview/texts.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ed52faad1c95,⏳ Restarting…,,⏳ 正在重启中…,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b049beee8ec7,⚠ WARNING: these actions CANNOT BE UNDONE without a manual backup of the database. Each one acts on all bots at once.,,⚠ 警告！以下每项操作都会立即影响全部机器人。若没有手动备份数据库，将无法撤销。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:341fb81c57ee,✅ Server running.,,✅ 服务器运行正常。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:40ec70f8363b,❌ Last restart failed: ,,❌ 上次重启失败： ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:35645b2b23c4,"%s: a unique with the limit “Time worn” (9) counts its time only while it is worn - the limit's value is the seconds of wear, and a piece made earlier under the real-time limit takes no more than that at its next wearing. This is how the server works from 2.2.144; an older one removes such a unique a minute after it goes on. After the save run “Client data” so the client's tooltip agrees. The save is not blocked.","%s: unikat z limitem „Czas noszenia” (9) liczy swój czas tylko wtedy, gdy jest założony - wartość limitu to sekundy noszenia, a sztuka zrobiona wcześniej przy czasie rzeczywistym dostanie przy następnym założeniu najwyżej tyle. Tak działa serwer od 2.2.144; starszy usuwa taki unikat minutę po założeniu. Po zapisie zrób „Dane dla klienta”, żeby opis w kliencie się zgadzał. Zapis nie jest zablokowany.",%s 的特殊装备若设为“穿戴时长”（9），仅在穿戴时计时，限值以秒为单位。此前按实际时间限制生成的装备，下次穿戴时剩余时长不会超过该限值。这一规则适用于 2.2.144 及以上版本。旧版本会在穿戴一分钟后移除该装备。保存后请运行“客户端数据”同步物品说明。此提示不影响保存。,"panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:5dd59699ac95,"%s: a move from “Time worn” (9) to “Real time” (7) - the pieces already in the game hold the seconds of wear left in socket 0, and the real-time limit reads them as the end's date (the year 1970), so every one of them runs out at once. New pieces get the full time. The save is not blocked.","%s: zmiana z „Czas noszenia” (9) na „Czas rzeczywisty” (7) - sztuki, które już są w grze, trzymają w sockecie 0 pozostałe sekundy noszenia, a czas rzeczywisty czyta je jako datę końca (rok 1970), więc wszystkie wygasną od razu. Nowe sztuki dostaną pełny czas. Zapis nie jest zablokowany.",%s：你正将“穿戴计时”（9）改成“实时计时”（7）。现有道具在插槽 0 中保存的是剩余穿戴秒数，切换后系统会将其解读为 1970 年的到期时间，导致这些道具全部立即过期。新道具仍可获得完整时长。你仍可继续保存。,"panel: module text / panel: editsql/safety.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:29ce97352f19,"Pick a character to see its saved quests, their stages, flags and the GM actions. A bot of the population and a player's companion are view only.",,选择角色，查看已保存的任务、阶段、标记和管理员操作记录。普通机器人和玩家的伙伴仅供查看。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:159a3f183b7b,This is the server database's copy. While the character plays it can lag behind. Before any reward the server checks the stage the game holds.,,这里显示数据库中保存的进度。角色在线时，数据可能稍有延迟。发奖前，服务器会核实游戏中的实际阶段。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:265bed52f059,Shinsoo Monkey Dungeon (easy),,盛唐国下仙洞,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6a9aac78d55c,Chunjo Monkey Dungeon (easy),,秦皇国下仙洞,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f701d4eeb649,Jinno Monkey Dungeon (easy),,汉武国下仙洞,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ef85ecbfa22c,Monkey Dungeon (easy),,下仙洞,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6600dc2cba76,Shinsoo guild village,,盛唐国帮会村,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c1e6f3834705,Chunjo guild village,,秦皇国帮会村,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1e091a84eed5,Jinno guild village,,汉武国帮会村,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:41df397dca60,Snake Field,,迷途禁地,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:bacd0efc2ec6,Labyrinth,,迷宫,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b8ca24a7e6ea,Wedding map,,爱情岛,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:52fb61e90b9a,Ice Dungeon,,冰霜地牢,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:523d64f623a1,Spider Dungeon 1,,盘丝洞1层,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:67ef04903064,Guild war map (t3),,帮会战地图（t3）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5c91a4882386,Guild war map (t4),,帮会战地图（T4）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:dc1210b84d44,Duel arena,,决斗场,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a1c9072246bb,OX arena,,是非问答赛场,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:35e05fc5dc2e,Empire war 1,,国战 1,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1d2b8fd616a7,Empire war 2,,国战场二,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b837b6eb15f8,Empire war 3,,国战 3,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:caf0cc62ea11,GM guild building map,,GM 帮会建设地图,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5b23bd71b38c,Studio,Studio,工作室,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d37913eab321,I · Moon Coffin (maps 1),,I · 月光棺木（第一村）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b97cce45e2fb,II · Phantom Coffin (maps 3),,II · 幻影棺椁（3 号地图）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1d4274868833,"III · Wraith Coffin (desert, Orc Valley)",,III · 怨灵棺木（沙漠、虎丘）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:cbddfb174765,"IV · Bloody Coffin (Mount Sohan, Fire Land)",,IV · 血染棺木（雪寒山、炎魔火地）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:992e3b098ed4,V · Coffin of the Damned (forests),,V · 诅咒棺木（森林）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c1975b4198f2,Time and coffins,,活动时长与棺木,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4fc1d34e2de6,Length of the night,,苍月之夜持续时间,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:667de1c56e48,hours (168 = 7 days),,小时（168 小时为 7 天）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:2f9876e2ee94,Shops open after the night,,活动结束后商店继续开放时间,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5aedee0964c6,hours,,小时,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:17adfdc83744,Coffins per map,,每张地图的棺木数量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:70b2572de055,1–40; a new number from the next wave,,1 至 40，修改后从下一波生效,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:70e5f07ec756,Coffin wave every,,棺木刷新间隔,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6ced223092d4,Event currencies,,事件货币,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b6284101b4b0,Candy from an ordinary monster,,普通怪物糖果掉率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:715b7e28cffb,Candy from a Hellspawn,,地狱怪物糖果掉率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1b06a4e43ca0,Candies from a Metin – from,,每块陨石掉落糖果的最少数量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:853268f8e046,pcs,,个,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:23a6fa4490a1,Candies from a Metin – to,,每块陨石掉落糖果的最多数量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4705c2f74289,Mask Cards from a hunt boss,,狩猎首领掉落的面具卡数量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:13386a28cfde,Jack Pumpkin and the Scarecrow,,南瓜杰克和稻草人,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:12d870bfbcba,Blessing 30 min,,祝福（30 分钟）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ceb5d40d2df8,candies,,颗糖果,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8c068cae449c,Blessing 1 h,,祝福（1 小时）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:edb5d58b7650,Blessing 2 h,,祝福（2 小时）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3ad79f33a00d,Blood Moon (2 h),,血月（2 小时）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:04e4805c883c,Blood Moon: chance of double loot / a second card,,血月 · 双倍掉落或额外一张面具卡的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f790ca74773c,"Pumpkin Mask (hairstyle, 5 days)",,南瓜面具（发型，5 天）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c8d3756e45b6,cards,,张面具卡,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ba6cc9ebc5df,"Bots take part (1 = yes, 0 = no)",,机器人参与（1 为是，0 为否）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:bb226da5895b,0 or 1,,0或1,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b530bc717d81,Share of bots in the event,,参与活动的机器人比例,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b897f002fa64,% of bots (by PID),,机器人比例（%，按角色编号选取）,"panel: module text | keep: % o | the classic web panel (browser, UTF-8: any letter)",new
+p:b5fc447dac2b,Bots' loot against a player's,,机器人和玩家的战利品对比,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:79ee860586be,"% (candies, pumpkins, cards, chances)",,%（糖果、南瓜、面具卡及掉率）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1c163158e9ce,A bot's price of a blessing,,机器人购买祝福的价格,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c619ca8f7ce6,% of a player's price,,%（相对于玩家价格）,"panel: module text | keep: % o | the classic web panel (browser, UTF-8: any letter)",new
+p:20c655f24d47,Random purchases a day,,每日随机购买次数,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1f9aad4482d8,per bot (scrolls do not count),,每个机器人（不计卷轴）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:443a0320ed34,Town visit every,,进城间隔,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:45bca12c0708,Chance of capes,,披风掉率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:989e2e77cb44,Chance of an item from the coffin's pool,,从棺木奖池额外获得道具的概率,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7cd568543029,Ghost Pumpkins,,幽灵南瓜,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b0ce02beb72b,Capes (when they drop),,披风数量（掉落时）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b6c7c305ec5e,Yang from,,最少金币,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a138e7387a5e,Yang to,,最多金币,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f0045217c1af,Rare item,,稀有道具,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:971d9a800bf2,Jack · shop for Candies,,杰克 · 糖果商店,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c5b44e14f264,Jack · shop for Ghost Pumpkins,,杰克 · 幽灵南瓜商店,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ca2f7c2181ce,Scarecrow · shelf I (after the 1st hunt),,稻草人 · 第一层货架（首次狩猎后开放）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:08730da1e308,Scarecrow · shelf II,,稻草人 · 第二层货架,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:48d00beaff82,Scarecrow · shelf III,,稻草人 · 第三层货架,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ad93b59a1225,Scarecrow · shelf IV,,稻草人 · 第四层货架,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:34938c097aa2,Scarecrow · shelf V,,稻草人 · 第五层货架,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5f13610453fd,pumpkin,,南瓜,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a1e38844b9b6,Town visits,,进城次数,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:42b649609ae5,Bosses killed,,已击杀首领,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f99936b8a424,Coffins broken,,已击破的棺木,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9f84a1353fe6,Mask Cards gained,,已获得面具卡,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:36cd5ca8d658,Candies from monsters,,怪物掉落的糖果,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b8006b4662ed,Candies from Metins,,陨石掉落的糖果,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e304f5a69f1b,Candies from trick or treat,,「不给糖就捣蛋」获得的糖果,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f5fd7add2268,Pumpkins from coffins,,棺木掉落的南瓜,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7b84bb3c2919,Pumpkins from trick or treat,,不给糖就捣蛋活动获得的南瓜,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:81d1d1b9d784,Trick or treat,,不给糖就捣蛋,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c6ace145575c,Hunts taken,,已接取的狩猎任务,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c6752bb6fa40,Hunt targets hit,,命中的狩猎目标,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:cb42ca53165f,Hunt I done,,已完成狩猎任务一,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:70937248ca58,Hunt II done,,已完成狩猎任务二,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9096e6968f19,Hunt III done,,已完成狩猎 III,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1e8aa7843005,Hunt IV done,,狩猎任务四已完成,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:86aa0737fa5e,Hunt V done,,已完成狩猎任务 Ⅴ,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c0227d215105,Pumpkin Masks,,南瓜面具,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:95a11dae0ab5,Blood Moon bought,,已购买血月,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:617aa5dbc4e8,EXP blessing bought,,已购买经验祝福,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:46598abc6cb5,Drop blessing bought,,已购买掉落祝福,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5f8c0aa07126,Purchases for candies,,使用糖果购买,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:62889c53fcdc,Purchases for pumpkins,,使用南瓜购买,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9956c076221a,Candies spent,,已花费的糖果,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3ccad4a4e9cf,Pumpkins spent,,已消耗南瓜,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8752758eed3e,Cards spent,,已消耗的卡片,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8118e028b82b,Capes from coffins,,棺木掉落的披风,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7d7ac2ad6909,Items from the coffins' pool,,棺木奖池道具,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d655aaffbdb1,Rare items from coffins,,棺木掉落的稀有道具,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:69280db57b9b,Double loot (Blood Moon),,双倍掉落（血月）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7f582c09fc2d,Yang from coffins,,棺木中获得的金币,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:066d398a8ab7,The event is not running.,Event nie trwa.,活动尚未开始。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7725e05476ed,Starting,Uruchamiany,正在启动,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:addb34a3e667,The night begins at the first login.,Noc zacznie się przy pierwszym logowaniu.,首位玩家登录时将开启苍月之夜。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1097b553dcf8,Night,Noc trwa,夜晚,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5ec6d06b3138,Started %s · night until %s · shops until %s,Start %s · noc do %s · sklepy do %s,开始时间 %s · 夜间模式持续至 %s · 商店开放至 %s,"panel: module text / panel: admin_panel.py | keep: %s %s %s | the classic web panel (browser, UTF-8: any letter)",new
+p:126f24702ee0,Shops only,Tylko sklepy,仅限商店销售,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e7a2b982601b,The night is over · shops until %s,Noc minęła · sklepy do %s,苍月之夜已结束，商店开放至 %s。,"panel: module text / panel: admin_panel.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:89a8a63d7a95,Ending,Kończy się,即将结束,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d4ac42e1d972,Time is up – the quest switches the event off within a minute.,Czas minął – quest wyłączy event w ciągu minuty.,时间已到，任务脚本会在一分钟内关闭活动。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0b18019afab4,Start the night,Start nocy,▶ 开启苍月之夜,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:5e57cc15b437,End the night,Koniec nocy,结束夜晚,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f3c747334e48,End the event,Koniec eventu,结束此活动,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:980b51cb0474,%s: enter a whole number.,%s: wpisz liczbę całkowitą.,%s：请输入整数。,"panel: module text / panel: admin_panel.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:0240f76aa70f,%s: allowed %d–%d.,%s: dozwolone %d–%d.,%s 的允许范围为 %d 至 %d。,"panel: module text / panel: admin_panel.py | keep: %s %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:da75b436bf3f,"%s: enter a percent, e.g. 2.5.","%s: wpisz procent, np. 2,5.",%s：请输入百分比，例如 2.5。,"panel: module text / panel: admin_panel.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:71c15005080b,%s: allowed %g–%g%%.,%s: dozwolone %g–%g%%.,%s 允许范围为 %g～%g%%。,"panel: module text / panel: admin_panel.py | keep: %s %g %g | the classic web panel (browser, UTF-8: any letter)",new
+p:c3689a6be409,Candies from a Metin: 'to' cannot be lower than 'from'.,Cukierki z metinu: „do” nie może być mniejsze niż „od”.,陨石掉落的糖果数量上限不能低于下限。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0a8582e878b4,Coffin %d: 'Yang to' cannot be lower than 'Yang from'.,Trumna %d: „Yang do” nie może być mniejszy niż „Yang od”.,棺木 %d 的金币上限不能低于下限。,"panel: module text / panel: admin_panel.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:efb007b11699,%s: %d lines (the window holds %d),%s: %d pozycji (okno mieści %d),%s 共 %d 行（窗口最多容纳 %d 行）,"panel: module text / panel: admin_panel.py | keep: %s %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:5365a948ae44,Shelf V shows every shelf's goods: %d lines (the window holds %d),Półka V pokazuje towary wszystkich półek: %d pozycji (okno mieści %d),货架 Ⅴ 会汇总所有货架上的商品，共 %d 条，窗口可容纳 %d 条,"panel: module text / panel: admin_panel.py | keep: %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:9cda6ede83c2,Scarecrow purchases (shelves),Zakupy u Stracha (półki),稻草人商店购买记录（按货架）,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4443339f2f27,The event is running. Tick the confirmation – a new start resets the players' hunt progress.,Event już trwa. Zaznacz potwierdzenie – start od nowa zeruje postępy polowań graczy.,活动正在进行。再次启动会重置玩家的狩猎进度，请勾选确认。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f671d1cb0c38,The event is not running – there is nothing to end.,Event nie trwa – nie ma czego kończyć.,活动未开启，无需结束。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:57c6ceb73d73,The night is already over.,Noc już minęła.,苍月之夜已经结束。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2196b2bbee77,"Command saved – the quest carries it out within a minute (after a game restart, at the first login).","Polecenie zapisane – quest wykona je w ciągu minuty (jeśli od restartu gry nikt się nie zalogował, przy pierwszym logowaniu).",命令已保存，任务将在一分钟内执行。如已重启游戏，则在首次登录时执行。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b6c274907b60,The pending command was cancelled.,Oczekujące polecenie anulowane.,已取消待执行的指令。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1f71f586226d,"Settings saved – the game reads them within a minute, no restart.","Ustawienia zapisane – gra wczyta je w ciągu minuty, bez restartu.",设置已保存，游戏会在一分钟内读取，无需重启。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6ca9426df41f,Default settings restored.,Przywrócono domyślne ustawienia.,已恢复默认设置。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a5051807e053,Unknown shop.,Nieznany sklep.,找不到此商店。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1d75774c0f96,Order,Kolejność,排序,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:04c36538a4f6,Shop saved. The game shows it after a game restart.,Sklep zapisany. W grze zmieni się po restarcie gry.,店铺已保存，重启游戏后即可显示。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:4c83c23e5e5e,Tick the confirmation to restore the default goods.,"Zaznacz potwierdzenie, aby przywrócić domyślne towary.",请勾选确认框以恢复默认商品。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9ad3fb8198df,Default goods restored. The game shows them after a game restart.,Przywrócono domyślne towary. W grze zmienią się po restarcie gry.,已恢复默认商品，重启游戏服务器后生效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:506b162ccbb6,Unknown action.,Nieznane polecenie.,未知操作。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7ed854e7ec14,← Events,,← 活动,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d6571868f32e,Night of the Pale Moon (Halloween),,苍月之夜（万圣节）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:99710a0f3bad,"The game reads drops, prices, times and the bots settings every minute, no restart. Shop goods reach the game after a game restart.",,游戏每分钟读取一次掉落、价格、时间和机器人设置，无需重启。商店商品需重启游戏后才会更新。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:73e7b0849cab,Waiting for the game,,等待游戏响应,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e63c9f1505ea,The quest picks the command up every minute; after a game restart only once any character logs in.,,任务脚本每分钟读取一次指令。游戏重启后，需至少有一个角色登录才会开始读取。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6095f0571e57,Cancel the command,,取消指令,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:91a5868691b6,start over,,重新开始,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:701bd1d20924,Start the Halloween night?,,开启万圣节苍月之夜活动吗？,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a750ca18ac2d,End the night? The shops stay open.,,要结束夜晚吗？商店将继续营业。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9e059c32c3e1,End the night (shops stay),,结束苍月之夜（商店继续开放）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:2cbe62615920,End the whole event? The event currencies vanish from the players at login.,,确定结束整个活动吗？玩家下次登录时，活动货币将被清除。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:16f423faf2fe,"After the event candies, pumpkins and Mask Cards vanish from the inventory at login. Do not use /e halloween_noc 1 while the event runs – it starts it over.",,活动结束后，角色再次登录时，背包中的糖果、南瓜和面具卡将消失。活动期间请勿输入 /e halloween_noc 1，该命令会重新开始活动。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7e73b66bab9f,Bots in the event,,参加活动的机器人,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:791639d93655,The last 24 hours (since %s) and the last hour (%s).,,最近 24 小时（自 %s 起）及最近 1 小时（%s）。,"panel: module text | keep: %s %s | the classic web panel (browser, UTF-8: any letter)",new
+p:41b343ddc6f4,24 h,,24 小时,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:580ee57e8dd9,last hour,,最近一小时,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:50e1174ee6da,What the bots bought (pieces),,机器人购买的物品（件）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c93850a6c320,No data yet – the bots have done nothing in the event.,,暂无数据，机器人还未参与本次活动。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4d9b1e99fd6c,"Drops, prices and bots",,掉落、价格和机器人设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7505d64a54e0,default,,默认,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0fc59b2906c1,Pale Moon coffins,,苍月棺木,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:56536c60c99e,Coffin,,棺木,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5597dabb22c2,Restore the default values?,,要恢复默认值吗？,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:894a58ab60dc,Restore defaults,Przywróć domyślne,恢复默认设置,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:ac06f6562031,Shops,,活动商店,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b47900efdf3f,The panel cannot read world.shop_special – saving a shop may fail.,,面板无法读取 world.shop_special 表，保存商店时可能失败。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:189425710b87,Shop changes reach the game after a game restart.,,商店修改在重启游戏后生效。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:001517ee5d3d,currency,,货币,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c1388282fa97,at the end,,末尾,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c122aa0a9c87,new VNUM,,新物品编号（VNUM）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e60ef362a243,add a line,,添加一行内容,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8f39d95bed1d,Save this shop,,保存此商店,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7c26c3512d4d,I confirm,,我予以确认,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3de82b12bd3d,Restore the default goods,,恢复默认商品,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c3228345f1c8,State unknown,,状态未知,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:363289f70658,Event settings,,事件设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:85d2ca8e44c8,Database error: %s,Błąd bazy: %s,数据库错误（%s）,"panel: module text / panel: admin_panel.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:33c6385230fc,"From every coffin: Ghost Pumpkins and yang always, capes and a pool item at the given chance, a rare item at the last column s chance. 0 switches a loot off.",,每具棺木必定掉落幽灵南瓜和金币，另按设定概率掉落披风和奖池道具。稀有道具的掉率见最后一列。填 0 可关闭对应掉落。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:230c7584e370,"Each line: the item (VNUM), how many the player gets and how much currency it costs. The order is the place in the shop window. The Scarecrow s shelves open with the hunts and add up.",,每行设置道具编号、玩家获得的数量和所需货币。排列顺序与游戏内商店一致。完成狩猎后，稻草人的货架会依次解锁，已解锁的货架保留。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1a77ba5bbc26,Open to players,,向玩家开放,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c3c4494adf20,Open the dungeon,,开放副本,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:635c574f6be7,Close the dungeon,,关闭这个地下城,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8257a85f0931,Dungeon settings,,副本设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0eb066204ac4,Entry fee (Yang per player),,每人入场费（金币）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:87eb8a497179,Plague Passes per player (0 = none),,每人所需瘟疫通行证数量（0 表示无需通行证）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0dc6ddd55fc2,The guard's price of a pass (Yang),,守卫出售通行证的单价（金币）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b23ad21ed13b,The guard sells passes,,守卫是否出售通行证,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e0a3c448294f,yes - at the price beside (0 = free),,是，按设定价格出售（0 表示免费）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:2624b323b915,no - passes come only from drops and rewards,,否，只能通过掉落和奖励获得,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6bc9a7cc80f1,The guard sells passes: choose yes or no.,Strażnik sprzedaje przepustki: wybierz tak albo nie.,请选择守卫是否出售通行证。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f76a12ffb348,Reward: Yang per person (0 = none),,每人金币奖励（0 表示无）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a7d33907316b,Reward: EXP per person (0 = none),,每人获得的经验奖励（0 为无）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:81cd63105945,"Reward item %d (VNUM, 0 = none)",,奖励道具 %d（道具编号，0 表示无）,"panel: module text | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:5e3110302e95,Saved. The next run takes the new settings.,Zapisano. Następna wyprawa weźmie nowe ustawienia.,已保存，下次进入副本时采用新设置。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a9ea2fc4b391,Someone changed the settings in another window. Nothing was saved; check them and save again.,Ktoś zmienił ustawienia w innym oknie. Nic nie zapisano; sprawdź je i zapisz jeszcze raz.,其他窗口已修改设置。本次未保存，请核对后重新保存。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2c0837b5eb27,The dungeon is open and the game knows it already.,"Loch jest otwarty, a gra już o tym wie.",副本已开放，游戏内已生效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c86dc171578d,The dungeon is closed and the game knows it already.,"Loch jest zamknięty, a gra już o tym wie.",地牢已关闭，游戏内已生效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7aa83648da87,Saved; the game takes it at its next start (no core answered now).,Zapisano; gra przyjmie to przy następnym starcie (żaden rdzeń teraz nie odpowiedział).,已保存。当前没有游戏进程响应，设置将在下次启动时生效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:25d025fbf170,Time limit of a run (minutes),,单次挑战时限（分钟）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:643b05178646,"Break from one entry to the next (minutes, 0 = none)",,两次入场的最短间隔（分钟，0 表示不限）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:756c2e601017,Entries per player in a period (0 = no limit),,每人每周期可入场次数（0 表示不限）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e97f6a63b76a,The entry limit's period (hours from the first entry),,入场限制周期（自首次进入起计，单位为小时）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6b247e3788a8,"A run that has started keeps its time; the break and the count are a player's own, from the entry on. Both limits may be on at once.",,已开始的挑战沿用入场时的时限。每位玩家的入场间隔和次数均从进入副本时独立计算，两项限制可同时生效。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0ec59beca2ec,These fields appear after the world's next start (the migrator adds their columns).,,下次启动游戏世界时，迁移程序会添加相应的列，届时即可看到这些字段。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5f1712f30364,Plague Chest - contents,,瘟疫宝箱内容,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a84615452ea8,"The quest's own contents (the default). To change them, make the chest's group in Chests and drops - it starts with these lines.",,当前使用任务自带的默认奖励。要修改，请在「宝箱与掉落」中创建该宝箱的掉落组，系统会预填以下内容。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:94aa584266e6,"The operator's group %s from Chests and drops: one reward an opening, drawn by weight.",,管理员在“宝箱与掉落”中设置的奖励组 %s。每次开箱按权重抽取一件奖励。,"panel: module text | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:c52eb9a71f23,Edit in Chests and drops,,在「宝箱与掉落」中编辑,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:604ab432b6ad,"A change works after the server's restart, as for every chest. Removing the group brings the default back. The chest's switch is above.",,与其他宝箱一样，修改需重启服务器后才生效。移除掉落组可恢复默认值，宝箱开关在页面上方。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:741edc670ef8,"The chest's contents are edited in Chests and drops, which this panel does not have here.",,宝箱内容需在「宝箱与掉落」中编辑，当前面板没有此功能。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1cc72b383732,Entry level from,,最低入场等级,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:26e864ac4415,Entry level up to,,最高入场等级,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:44d1a09e95ab,"Fewest players in a run (0 or 1 = no rule, from 2 a party only)",,最少参与人数（0 或 1 表示不限，2 及以上需组队）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f0df40ffcf20,Classes the run must include (none ticked = no rule),,队伍必须包含的职业（不选表示不限）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c58b6a266c68,In a player-led party the minimum counts players on Sohan. Entry levels apply to each participant. Required classes apply to the whole party.,,玩家带队时，队伍最低人数只计算雪寒山上的玩家。每名参与者均须符合等级要求，职业要求按整个队伍检查。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fea226f40c6a,The entry level from cannot be higher than the level up to.,Poziom wejścia od nie może być wyższy niż poziom do.,最低入场等级不能高于最高入场等级。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d21c0771ba79,Required classes: an unknown class.,Wymagane klasy: nieznana klasa.,职业要求中包含未知职业。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:db62675a7322,Dragon Flame reroll,,龙焰重铸,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d2fbae11c9d2,Flames from bosses and dungeon,,首领和副本掉落龙焰,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1f95d939098c,Plague Chest,,瘟疫宝箱,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:eea969db12d2,Setting saved; it survives a restart.,Zapisano ustawienie; przetrwa restart.,设置已保存，重启后保留。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0c4e27c602bd,Invalid switch.,Nieprawidlowy przelacznik.,开关值无效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c1463ef7621e,Setting saved; it takes effect after a server restart (the core did not confirm the change).,Zapisano ustawienie; wejdzie po restarcie serwera (rdzen nie potwierdzil zmiany).,设置已保存。游戏进程尚未确认修改，将在服务器重启后生效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:cfdee8039486,"NerrVoVy's event: Santa in the three first villages collects the Christmas Spirit; three shared stages decorate the towns, then open the seasonal stones and the world bosses. The Christmas Chest, the Sock Shop and the Advent calendar. Bots and companions take no part.",,圣诞老人在三国第一村收集圣诞之灵。全服共同推进三个阶段，逐步装饰城镇，并解锁节日陨石和世界首领。活动还包括圣诞宝箱、圣诞袜商店和圣诞倒数日历。机器人可在活动页设置是否参与，伙伴随主人行动。活动作者为 NerrVoVy。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:49e791c27281,The game reads these settings every few seconds - no restart. Everything is off until you switch it on here.,,游戏每隔几秒会读取一次设置，无需重启。所有功能默认关闭，可在此处逐项开启。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1f2bd7a5e2f7,The game reads these settings every few seconds - no restart. The event starts by itself on the season's first day and ends by itself after its last; here you can switch it off or move the dates.,,游戏每隔几秒读取一次设置，无需重启。活动在节日首日自动开始，最后一天结束后自动关闭。可在这里提前关闭或修改日期。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:06a9603189ea,Waiting for the season,,等待赛季开始,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e42325010c7b,Season over,,活动已结束,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:62255f5671e8,Season,,活动周期,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:37e68a474ad2,Polish time,,波兰时间,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:768b62a5c73d,The event starts by itself at midnight of the first day.,,活动在首日零点自动开始。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6c3e7875a61f,The event ends by itself at midnight after the last day.,,活动将在最后一天结束后的零点自动关闭。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4c4b692cb710,"The season is over: the event is off, and the players' Christmas Spirit, socks and Bambi seals vanish at their login.",,本期活动结束，活动已关闭。玩家再次登录时，圣诞之灵、圣诞袜和小鹿封印会消失。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:98724fe4658e,The season's first day,,活动开始日期,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:bd3cede677e3,The season's last day,,活动结束日期,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:63c5c82549b3,Save the dates,,保存日期,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:58fa1ad9eb38,"Dates in Polish time (Europe/Warsaw), the last day included, at most 92 days. The Advent calendar has its own dates below.",,日期使用波兰时间（Europe/Warsaw），包含结束当天，最长 92 天。圣诞倒数日历的日期可在下方单独设置。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3cdca38dfe79,Enter both dates of the season as YYYY-MM-DD.,Podaj obie daty sezonu jako RRRR-MM-DD.,请按 YYYY-MM-DD 格式输入赛季的开始和结束日期。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9af435eb6bf8,The season must fall in the years %d-%d.,Sezon musi wypaść w latach %d-%d.,赛季日期须在 %d 年至 %d 年之间。,"panel: module text / panel: admin_panel.py | keep: %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:9d91f74a2e18,The last day cannot come before the first.,Ostatni dzień nie może wypaść przed pierwszym.,结束日期不能早于开始日期。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7dbddf563991,The season can last at most %d days.,Sezon może trwać najwyżej %d dni.,赛季最长可持续 %d 天。,"panel: module text / panel: admin_panel.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:910ff2c3a90c,The Christmas event and the world bosses are on. They start by themselves on the season's days; the bosses appear once stage 3 is reached.,Event Święta i bossowie świata są włączeni. Ruszą sami w dniach sezonu; bossowie pojawią się po osiągnięciu etapu 3.,圣诞活动和世界首领已开启，活动将在设定日期自动开始，达到第三阶段后首领将出现。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2b8f48189d16,From today for (days),,从今天起持续（天）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:cf117048b218,Number of days,Liczba dni,天数,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:784ae7dbfd90,"Switch Christmas on from today? The collection starts from zero, the Advent calendar from its day 1, and the world bosses' master switch goes on with the event.",,今天开始圣诞活动吗？收集进度将归零，圣诞倒数日历从第一天开始，并同时开启世界首领总开关。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:41eda85c3060,"The season is over, but the event can be switched on again at any time: a new period begins today and lasts the days you choose (1-92). The collection of the Christmas Spirit starts from zero (the towns undecorated, the stones and bosses waiting for stage 3 again, every player beginning with Santa's greeting), the Advent calendar counts its days from today in a new edition, and after the last day the Christmas Spirit, socks and Bambi seals vanish again. The thresholds, rewards, shop and bosses stay as they are set.",,本期活动已结束，可随时重新开启。新一期从今天开始，持续 1 至 92 天。圣诞之灵收集进度归零，城镇装饰移除，节日陨石和首领待第三阶段再出现，玩家从圣诞老人的问候开始。倒数日历从今天起重新计时。最后一天结束后，圣诞之灵、圣诞袜及小鹿封印将再次消失。保留原有阶段门槛、奖励、商店和首领设置。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c45d3baccf33,"Dates saved after the season's end, from that end or later, open a new period: the collection from zero, the Advent calendar from the first day.",,活动结束后，将开始日期改至上期结束时或之后并保存，即可开启新一轮活动。收集进度归零，圣诞倒数日历从第一天重新计算。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:128a1cf7f0e9,The season is not over yet - move the dates or use the switch.,Sezon jeszcze się nie skończył - przesuń daty albo użyj przełącznika.,赛季尚未结束，请调整日期或使用开关。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e8738fcc472a,"Christmas runs from today to %s (%d days). The collection started from zero, the Advent calendar from its day 1 (edition %d); the world bosses are on. The game reads it within about 30 seconds.","Święta trwają od dziś do %s (%d dni). Zbiórka zaczęła się od zera, Kalendarz Adwentowy od 1. dnia (edycja %d); bossowie świata są włączeni. Gra odczyta to w ciągu około 30 sekund.",圣诞活动从今天持续至 %s，共 %d 天。收集进度已清零，圣诞倒数日历从第 1 天开始（第 %d 期），世界首领已开启。游戏将在约 30 秒内读取设置。,"panel: module text / panel: admin_panel.py | keep: %s %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:e9d4c8a9546b,Saved. This is a new period of the event: the collection started from zero and the Advent calendar counts its days from the season's first day (edition %d).,"Zapisano. To nowy okres eventu: zbiórka zaczęła się od zera, a Kalendarz Adwentowy liczy dni od pierwszego dnia sezonu (edycja %d).",已保存，新一期活动已开始。收集进度归零，圣诞倒数日历从活动首日起计算（第 %d 期）。,"panel: module text / panel: admin_panel.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:92279ef0ca26,Event running,,活动正在进行中,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8090608ee39d,Event off,,活动已关闭,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ec2bbf57b073,Switch the event on,,开启该事件,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3bc467b09166,Switch the event off,,关闭该事件功能,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:df2d29f1a12c,Switch the Christmas event on? The world bosses' master switch goes on with it.,,确认开启圣诞活动吗？世界首领总开关也将开启。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1124c86e6ca5,Switch the Christmas event off?,,确认关闭圣诞活动吗？,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fc7d0c410a56,Switching on also switches the world bosses on (they appear only after stage 3). Switching off leaves every other setting as it is.,,开启活动时也会打开世界首领总开关，达到第三阶段后首领才会出现。关闭活动将保留其他所有设置。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1288fc8ccb3c,The world lacks some of the event's items and monsters,,当前世界缺少部分活动物品和怪物,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:237212309f62,The migrator says at a start which number another content holds.,,启动时，迁移工具会提示哪些编号已被其他内容占用。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:80355ee236d2,Collection and drops,,收集进度与掉落,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d7f4ff47667e,Christmas Spirit collected,,已收集的圣诞之灵,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:11e425fbc1ed,Stage 1 from,,第一阶段所需数量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:798a54c38ee2,Stage 2 from,,第二阶段所需数量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:9a563d9228fc,Stage 3 from,,第三阶段所需数量,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fa2340ff3b56,Christmas Spirit drop (%),,圣诞之灵掉率（%）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:cfdf2bb3b255,Socks drop with Bambi (%),,携带小鹿时的圣诞袜掉率（%）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3b4ff803ab9f,Seasonal stones after stage 3,,第三阶段开启节日陨石,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7aa3c2f05add,Seasonal stone spawn chance (%),,节日陨石刷新概率（%）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8381879db3b2,Thresholds must rise: 1 ≤ stage 1 < stage 2 < stage 3 ≤ 1 000 000.,Progi muszą rosnąć: 1 ≤ etap 1 < etap 2 < etap 3 ≤ 1 000 000.,"各阶段门槛须逐级提高，1 ≤ 第一阶段 < 第二阶段 < 第三阶段 ≤ 1,000,000。","panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:301beeb0e6a5,Latest donations,,最近捐献记录,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:43dc8532f7e5,Amount,,金额,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e29c3da43ab4,No donation in this collection yet.,,本轮收集尚无捐献记录。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:85299db45e3e,Reset the collection,,重置收集进度,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:388f5a0b1b0b,"A reset sets the collected Spirit to 0 and starts a new collection: the towns lose their decorations, the stones and the bosses wait for stage 3 again, and every player begins with Santa's greeting. The donation history and the daily limits stay.",,重置会将已收集的圣诞之灵清零，移除城镇装饰。节日陨石和首领需等到第三阶段才会再次出现。所有玩家从圣诞老人的问候重新开始。保留捐献记录和每日限额。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:26f04bd8d4c3,I confirm the reset,,确认重置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:96db71958e0d,Reset the collection? This cannot be undone.,,确定重置收集进度吗？此操作无法撤销。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4a6472d6602a,Christmas Chest,,圣诞宝箱,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1740c3e78744,"One chest gives one reward: the enabled rows' chances must add up to exactly 100%. Up to 40 rows; the chest itself and the Christmas Spirit are not allowed, nor items of the Lycan.",,每个宝箱只开出一件奖励，已启用的各项概率之和必须恰好为 100%。最多 40 行，不能添加宝箱本身、圣诞之灵或狼人的专属道具。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:af484c494169,Item (VNUM),,物品编号（VNUM）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ffd06810b930,Draws,,抽奖次数,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:df4cbfeafe6f,Sum of the enabled chances,,已启用的概率合计,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f9856ee6a566,Empty rows are left out. Save the table to see the new sum.,,空行将被忽略。保存表格后可查看新的概率总和。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ea0f9083aeba,Save the chest,,保存宝箱设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:5b201a4df904,Sock Shop,,圣诞袜商店,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c49e014041aa,Shop open,,开放商店,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:875ee57cc8e4,Price (socks),,售价（圣诞袜）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:a78450074014,"Ride time (minutes, seals only)",,骑乘时长（分钟，仅限封印）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ed93a410f94b,"Up to 40 offers, 1 to 1 000 000 socks each. Rudolf's and the Ice Reindeer's seals are sold for a ride time of 1 minute to a year; any other item has none. The socks, the Christmas Spirit and the GM-only dragon seal are never sold.",,最多设置 40 种商品，每种售价 1 至 100 万只圣诞袜。鲁道夫和冰霜驯鹿的封印可设置 1 分钟至 1 年的骑乘时长，其他道具无此设置。禁止出售圣诞袜、圣诞之灵和 GM 专用龙之封印。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:71003069bc9b,Save the shop,,保存商店设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:f0dac104f27b,Advent calendar,,圣诞倒数日历,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:66d173b455eb,Calendar on,,开启日历,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0bca7a60e33d,Edition (year),,届次（年份）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:bc11a38308dc,First day (local date),,开始日期（当地日期）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:0d4a7c4ea9d7,"End (local date, at most 24 days later)",,结束日期（当地日期，最多相隔 24 天）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:ad5beb0d0004,GM test day (0 = none),,GM 测试日（0 关闭）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:01458aa6e999,Require the Biologist's Orc Teeth (checked when a gift is claimed),,必须完成生物学家的鬼牙任务（领取时检查）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:df27bd08fe78,"One reward a day per account, into its ItemShop storage. A day changes at the server's local midnight. A day is ready when its enabled chances add up to 100%; a day without rows gives nothing.",,每个账号每天可领取一份奖励，发放到商城仓库。每日按服务器本地时间零点刷新。当天已启用的奖励概率合计为 100% 时才可领取，没有奖励条目则不发放。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:67f7d4922df0,Save the calendar,,保存日历设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:987b9ced08d4,Day,,天,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:75c0533730ca,ready,,已经准备好了,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:67f2141f8c48,not configured,,尚未配置完成,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:8961abaa81f1,rewards,,奖励,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:99e69fa3d509,Save day %d,,保存第 %d 天,"panel: module text | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:f50abd61203c,claims this edition,,次本期领取记录,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6890dbf63fd2,World bosses,,世界首领,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3af4cf53e7d3,Bosses on (master switch),,世界首领总开关,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:3ac110933ca1,"The bosses appear only while the event is on and stage 3 is reached, on one channel. Strength and respawn count from the next appearance; the drop from the next kill.",,活动开启且达到第三阶段后，首领只会在指定频道出现。强度和刷新间隔从下次出现起生效，掉落从下次击杀起生效。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:32b2812febd9,Boss on,,启用首领,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:fcc07ea6a89a,Respawn every (minutes),Odstęp w minutach,刷新间隔（分钟）,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:57b2b8f555cd,Health points,Punkty życia,健康值,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:9a7a56e854c9,Damage dealt multiplier,Mnożnik zadawanych obrażeń,造成伤害倍率,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2509357bde07,Damage taken multiplier,Mnożnik otrzymywanych obrażeń,承受伤害倍率,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:108337eab462,Save the boss,,保存首领设置,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:30a36cdb4e5c,Next spawn in 30 s,,30 秒后刷新,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:87bba94e18ed,"Every row is drawn on its own, the number of draws times (1-5). The socks and the Christmas Spirit are not allowed, nor items of the Lycan.",,每行根据抽取次数独立判定 1 至 5 次。不能添加圣诞袜、圣诞之灵和狼人专属道具。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:eed8cae63224,Save the drop,,保存掉落物,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:006e1d4a9aa6,alive,,存活,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:1608de1fae3a,next spawn,,下一次重生/出现,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4d5f57280283,last error,,上次错误,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:7712d20dc707,Saved. The game reads it within about 5 seconds.,Zapisano. Gra odczyta to w ciągu około 5 sekund.,已保存。游戏将在约 5 秒内读取设置。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:236354babce3,The Christmas event and the world bosses are on. The bosses appear once stage 3 is reached.,Event Święta i bossowie świata są włączeni. Bossowie pojawią się po osiągnięciu etapu 3.,圣诞活动和世界首领已开启，达到第三阶段后首领将出现。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1e7fd212bd45,The Christmas event is off.,Event Święta jest wyłączony.,圣诞活动已关闭。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b33f0fcbf6b2,The collection was reset. A new collection begins with Santa's greeting; the donation history and the daily limits were kept.,Zbiórkę wyzerowano. Nowa zaczyna się od powitania Mikołaja; historię wpłat i dobowe limity zachowano.,收集进度已重置，新一轮收集从圣诞老人的问候开始。捐献记录和每日限额已保留。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b2c9d454e48a,The boss appears in about 30 seconds (if the event is on and stage 3 reached).,Boss pojawi się za około 30 sekund (jeśli event trwa i etap 3 jest osiągnięty).,如果活动已开启并进入第 3 阶段，首领将在约 30 秒后出现。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d1173c345df0,Someone changed these settings in another window. Nothing was saved; check them and save again.,Ktoś zmienił te ustawienia w innym oknie. Nic nie zapisano; sprawdź je i zapisz jeszcze raz.,有人在另一个窗口修改了这些设置。本次未保存，请核对后重新保存。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1955fca83210,Tick the confirmation to reset the collection.,"Zaznacz potwierdzenie, aby wyzerować zbiórkę.",请先勾选确认框，再重置收集进度。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:7bc59fdd8176,"No Christmas tables - restart the world, the migrator makes them.","Brak tabel Świąt - zrestartuj świat, migrator je założy.",缺少圣诞活动数据表。请重启游戏世界，由迁移程序自动创建。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1ed36788604a,Row %d,Wiersz %d,第 %d 行,"panel: module text / panel: admin_panel.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:a3cf36dc89fc,%s: allowed %s–%s.,%s: dozwolone %s–%s.,%s 允许的范围为 %s–%s。,"panel: module text / panel: admin_panel.py | keep: %s %s %s | the classic web panel (browser, UTF-8: any letter)",new
+p:b2198ed8f253,"%s: 0–100%%, in steps of %s%%.","%s: 0–100%%, krok %s%%.",%s 的范围为 0–100%%，每次调整 %s%%。,"panel: module text / panel: admin_panel.py | keep: %s %s | the classic web panel (browser, UTF-8: any letter)",new
+p:a58d35f29ba6,"%s: choose an item, Yang or EXP.","%s: wybierz przedmiot, Yang albo PD.",%s 请选择物品、金币或经验值。,"panel: module text / panel: admin_panel.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:2b9c054619be,%s: no such item %d.,%s: nie ma przedmiotu %d.,%s 不存在编号为 %d 的物品。,"panel: module text / panel: admin_panel.py | keep: %s %d | the classic web panel (browser, UTF-8: any letter)",new
+p:1c4100e1ccb0,%s: item %d is not allowed in this table.,%s: przedmiot %d jest wykluczony z tej tabeli.,%s：该表不允许使用物品 %d。,"panel: module text / panel: admin_panel.py | keep: %s %d | the classic web panel (browser, UTF-8: any letter)",new
+p:a6ac4a4e8955,%s: items of the Lycan are excluded.,%s: przedmioty likana są wykluczone.,%s：不支持狼族职业的道具。,"panel: module text / panel: admin_panel.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:85a284fef38d,%s: at most %d of this item in one reward.,%s: najwyżej %d tego przedmiotu w jednej nagrodzie.,%s 单次奖励中该物品最多可发放 %d 件。,"panel: module text / panel: admin_panel.py | keep: %s %d | the classic web panel (browser, UTF-8: any letter)",new
+p:0b42dcf27988,%s: 'to' cannot be lower than 'from'.,%s: „do” nie może być mniejsze niż „od”.,%s：上限不能低于下限。,"panel: module text / panel: admin_panel.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:7d095af8697a,%s: a seal is sold one at a time.,%s: pieczęć sprzedaje się po jednej.,%s：封印只能逐个出售。,"panel: module text / panel: admin_panel.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:437535a85aa6,At most %d rows.,Najwyżej %d wierszy.,最多只有 %d行数据。,"panel: module text / panel: admin_panel.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:4ba38426f91a,Add at least one reward.,Dodaj co najmniej jedną nagrodę.,请至少添加一项奖励。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:cea4e497b0b8,"The enabled chances add up to %s%%, not 100%%. One chest gives one reward.","Włączone szanse dają razem %s%%, nie 100%%. Jedna skrzynia daje jedną nagrodę.",已启用奖励的概率之和为 %s%%，应为 100%%。每个宝箱只发放一项奖励。,"panel: module text / panel: admin_panel.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:7bb8302691c2,"Day %d: the enabled chances add up to %s%%; it must be 100%%, or no enabled row.",Dzień %d: włączone szanse dają %s%%; musi być 100%% albo żadnego włączonego wiersza.,第 %d 天：已启用条目的概率之和为 %s%%，总和必须为 100%%，也可以禁用全部条目。,"panel: module text / panel: admin_panel.py | keep: %d %s | the classic web panel (browser, UTF-8: any letter)",new
+p:64c0132bfc70,Enter both dates as YYYY-MM-DD.,Podaj obie daty jako RRRR-MM-DD.,起止日期均须采用 YYYY-MM-DD 格式。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:137bc57a7ab8,The end must come after the first day and at most 24 days later.,Koniec musi wypaść po pierwszym dniu i najwyżej 24 dni później.,结束日期须晚于首日，且与首日相隔不超过 24 天。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:64abb3cf1559,Edition,Edycja,版本,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:77e8d4e68511,Test day,Dzień testowy,测试日,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:f19726286b62,"Choose the Orc Valley, the Yongbi Desert or Mount Sohan.","Wybierz Dolinę Orków, Pustynię Yongbi albo Górę Sohan.",请选择虎丘、悲影沙漠或雪寒山。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:2ae933e44484,"%s: allowed %s–%s, at most 3 decimals.","%s: dozwolone %s–%s, do 3 miejsc po przecinku.",%s：允许的范围为 %s–%s，最多保留 3 位小数。,"panel: module text / panel: admin_panel.py | keep: %s %s %s | the classic web panel (browser, UTF-8: any letter)",new
+p:77c4163d0b7e,Unknown boss.,Nieznany boss.,未知首领。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:dfbab72384a4,Unknown day.,Nieznany dzień.,未知日期。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:c7797edae115,The world bosses' settings are missing - restart the world.,Brak ustawień bossów świata - zrestartuj świat.,缺少世界首领设置，请重启游戏世界。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d4ad453ae330,The event's settings are missing - restart the world.,Brak ustawień eventu - zrestartuj świat.,缺少活动设置，请重启游戏世界。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6c208e949d20,EXP,,经验值,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6596398aa5b4,Herald of Frost,,寒霜使者,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:bd82f652357f,Christmas Thief,,圣诞小偷,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:07669f5ed9a6,Dark Spirit of Winter,,寒冬暗灵,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:434bf1d28347,"Christmas city scenery (new client, stages 0-3)",,圣诞主城场景（新版客户端，第 0 至 3 阶段）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d110d48d049a,Now: 1 (the client's Christmas scenery),,当前为 1（客户端圣诞场景）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:4aef778e9460,Now: 0 (the Christmas decoration NPCs),,当前为 0（圣诞装饰 NPC）,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e410d36495af,"No row yet: the game reads 0 (the Christmas decoration NPCs), and the world's next start sets it to 1.",,暂无记录，游戏按 0 处理（使用圣诞装饰 NPC）。下次启动世界时将自动设为 1。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d5219ae71299,"1: the capitals (maps 1, 21 and 41) show the client pack's Christmas scenery a stage at a time (0-3) in place of version 1.0.0's decoration NPCs. 0: the decoration NPCs come back. The scenery needs the client exe with pack.SetChristmasCityStage and the new client pack - an older client shows no decorations at all in the capitals at 1. It shows only while the event runs; a change is live.",,设为 1 时，三国主城（地图 1、21 和 41）随阶段 0 至 3 依次显示客户端内置的圣诞场景，替代 1.0.0 版本的装饰 NPC。设为 0 时，恢复装饰 NPC。场景需使用支持 pack.SetChristmasCityStage 的客户端程序和新资源包，旧版客户端在设为 1 时将看不到主城装饰。仅活动期间显示，修改即时生效。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e76e5bcd0d29,The Christmas city scenery is on (1) and the game knows it already.,"Świąteczna sceneria miast jest włączona (1), a gra już o tym wie.",城镇圣诞场景已开启（1），游戏内已生效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:cc5d11fbbb38,"The Christmas city scenery is off (0) - the decoration NPCs come back, and the game knows it already.","Świąteczna sceneria miast jest wyłączona (0) - wracają NPC-e dekoracji, a gra już o tym wie.",圣诞主城场景已关闭（0），装饰 NPC 已恢复，游戏中已生效。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6f24482c2c5d, (and %d more), (i %d więcej), （另有 %d 项）,"panel: module text / panel: editsql/__init__.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:c4c7932e4c99, Note: , Uwaga: , 注意： ,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d37495613632, Saved., Zapisano., 已保存。,"panel: module text / panel: playerbot_world_settings.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1e5637a4b2b1,"""Share of a draw"" is an entry's chance once the chest has come up (its weight over the total). ""Per kill"" combines it with this monster's rolls.",,“抽取占比”表示抽中宝箱后获得该物品的概率，即该条目权重占总权重的比例。“每次击杀”还会计入击杀这只怪物时的掉落判定。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:e67224503a4b,%d of the selected entries updated.,Skopiowano statystyki do %d pozycji.,已更新所选条目中的 %d 项。,"panel: module text / panel: editsql/custom_item_form.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:4033ec4a97ba,%d rows at most at once.,Najwyżej %d wierszy naraz.,每次最多处理 %d 行。,"panel: module text / panel: editsql/__init__.py | keep: %d | the classic web panel (browser, UTF-8: any letter)",new
+p:52fc35739dbc,"%s already has shop #%s, which has a lower number. The core gives an NPC one shop, the lowest numbered, so a click opens #%s, and this shop only a quest's npc.open_shop(%s). Give this shop another NPC or take the NPC off shop #%s (npc_vnum 0).","%s ma już sklep #%s o niższym numerze. Rdzeń daje NPC jeden sklep, ten o najniższym numerze, więc kliknięcie otworzy #%s, a ten sklep tylko quest przez npc.open_shop(%s). Daj temu sklepowi innego NPC albo zdejmij NPC ze sklepu #%s (npc_vnum 0).",%s 已绑定编号更小的店铺 #%s。游戏核心只会为每个 NPC 分配编号最小的店铺，因此点击该 NPC 会打开 #%s。当前店铺只能通过任务指令 npc.open_shop(%s) 打开。请为当前店铺另选 NPC，或将店铺 #%s 的 npc_vnum 设为 0 以解除绑定。,"panel: module text / panel: editsql/modules.py | keep: %s %s %s %s %s | the classic web panel (browser, UTF-8: any letter)",new
+p:a201f06d3d2d,"%s has “Action on click” (on_click) = %s, and the game opens a shop on a click only at %s · shop: at 0 and 2 a click opens no shop, unless the NPC has a quest that does it with npc.open_shop() - which is how some of the world's shops work. Set this NPC's on_click to %s on its page and go to “Apply”; the change holds for every NPC of that number.","%s ma „Akcję po kliknięciu” (on_click) = %s, a gra otwiera sklep po kliknięciu tylko przy %s · sklep: przy 0 i 2 kliknięcie nie otwiera żadnego sklepu, chyba że NPC ma quest, który robi to przez npc.open_shop() - tak działa część sklepów świata. Ustaw temu NPC on_click na %s na jego stronie i wejdź w „Zastosuj”; zmiana dotyczy każdego NPC o tym numerze.",%s 的“点击动作”（on_click）为 %s。仅设为 %s（商店）时，点击才会直接打开商店。设为 0 或 2 时，只有 NPC 任务调用 npc.open_shop() 才能开店，部分商店就是这样运作的。如需直接开店，请在此 NPC 的页面将 on_click 设为 %s，再前往“应用更改”。所有同编号的 NPC 都会受到影响。,"panel: module text / panel: editsql/modules.py | keep: %s %s %s %s | the classic web panel (browser, UTF-8: any letter)",new
+p:1c96e5560ed6,"%s is of type %s · %s, not %s · NPC: a click on it is an attack, so the shop does not open. A shop needs an NPC (type %s).","%s ma typ %s · %s, a nie %s · NPC: kliknięcie w niego to atak, więc sklep się nie otworzy. Sklep potrzebuje NPC (typ %s).",%s 的类型是 %s · %s，并非 %s · 非玩家角色（NPC）。点击它会发起攻击，无法打开商店。商店必须绑定到类型为 %s 的非玩家角色。,"panel: module text / panel: editsql/modules.py | keep: %s %s %s %s %s | the classic web panel (browser, UTF-8: any letter)",new
+p:670af73c8a1b,%s must be between %d and %d.,%s musi mieć wartość od %d do %d.,%s 必须在 %d 至 %d 之间。,"panel: module text / panel: editsql/item_refining.py | keep: %s %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:aa929c032bc9,%s: a number from %d to %d.,%s: liczba od %d do %d.,%s 请输入 %d 到 %d 之间的数字。,"panel: module text / panel: admin_panel.py | keep: %s %d %d | the classic web panel (browser, UTF-8: any letter)",new
+p:b28c9d8b316a,%s: a weight is a whole number from 0 to %d.,%s: waga to liczba całkowita od 0 do %d.,%s：权重必须为 0 至 %d 之间的整数。,"panel: module text / panel: admin_panel.py | keep: %s %d | the classic web panel (browser, UTF-8: any letter)",new
+p:96a1f6aafb43,+{} magic damage against monsters,,对怪物魔法伤害 +{},"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
+p:777be88cac2d,+{}% of damage taken from SP,,由魔法值抵消的伤害 +{}%,"panel: module text | keep: % o; {} | the classic web panel (browser, UTF-8: any letter)",new
+p:5b2d022687d8,-{k}%: {n} pcs of this family in this band of plus (+0..+6 or +7..+9) on the counters,-{k}%: {n} szt. tej rodziny w tym paśmie plusów (+0..+6 albo +7..+9) na ladach,-{k}%：同系列、同强化区间（+0 至 +6 或 +7 至 +9）共在售 {n} 件,"panel: module text / panel: market_preview/texts.py | keep: {k} {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:d7576c4bb080,-{k}%: {n} pcs of this family on the counters,,-{k}%：此系列共有 {n} 件在售,"panel: module text | keep: {k} {n} | the classic web panel (browser, UTF-8: any letter)",new
+p:60a82d84f37c,0 counts minutes equipped; a nonzero value counts seconds including offline time. Applies to legacy uniques.,0 odlicza minuty noszenia; wartość różna od 0 odlicza sekundy także poza grą. Dotyczy starszych unikatów.,设为 0 时按穿戴分钟数计时，非零时按实际经过的秒数计时，包括离线时间。仅适用于旧版特殊物品。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a15a688507e4,0 disables the extra roll. 1 rolls average damage and skill damage.,0 wyłącza dodatkowe losowanie. 1 losuje średnie obrażenia i obrażenia umiejętności.,设为 0 关闭额外属性抽取。设为 1 随机生成平均伤害与技能伤害。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3e9bc3f8f416,"0 disables, 1 enables. Use the switch under Item details.","0 wyłącza, 1 włącza. Użyj przełącznika w danych przedmiotu.",0 表示禁用，1 表示启用。请使用“物品详情”中的开关。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:bbbe2337b828,0 means no sockets are opened when the item is created. The game supports up to 3 Spirit Stone sockets.,0 oznacza brak otwartych gniazd przy tworzeniu przedmiotu. Gra obsługuje do 3 gniazd na Kamienie Duszy.,0 表示物品生成时不开孔。游戏最多支持 3 个宝石镶嵌孔。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:19884f402ffe,1 item,1 przedmiot,1 件物品,"panel: module text / panel: editsql/item_workspace.py | the classic web panel (browser, UTF-8: any letter)",new
+p:8fb81162e96f,3D model preview,Podgląd modelu 3D,3D模型预览,"panel: module text / panel: editsql/model_preview.py | the classic web panel (browser, UTF-8: any letter)",new
+p:d2f93eae26e2,"7 days: colours — level pools, line — online target.","7 dni: kolory — pule poziomów, linia — cel online.",近 7 天的柱形颜色表示各等级段人数，折线表示目标在线人数。,"panel: module text / panel: playerbot_world_settings.py | the classic web panel (browser, UTF-8: any letter)",new
+p:0c76d075935f,<b>%d %s</b> selected in the table <b>%s.%s</b>. Choose a field and a value - <b>nothing is saved</b> before you see the preview of every row.,"Zaznaczono <b>%d %s</b> w tabeli <b>%s.%s</b>. Wybierz pole i wartość - <b>nic nie zostanie zapisane</b>, zanim nie zobaczysz podglądu każdego wiersza.",已选择 <b>%d %s</b>，所在数据表为 <b>%s.%s</b>。请选择字段并输入数值。预览每一行之前，<b>系统不会保存任何更改</b>。,"panel: module text / panel: editsql/bulk.py | keep: %d %s %s %s | keep the HTML tags exactly: </b> <b> | the classic web panel (browser, UTF-8: any letter)",new
+p:037e3b4c2b20,A RAR entry exceeds 12 MB or has an invalid size.,,RAR 中的文件超过 12 MB 或大小无效。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:d8e8c606a01e,A change of the price or the cost applies to every one of these shops at once.,Zmiana ceny albo kosztu dotyczy każdego z tych sklepów naraz.,修改价格或兑换成本会同时影响所有这些店铺。,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:293c50e89a08,"A click on this NPC opens this shop (after “Apply”, if the shop or the NPC has only just changed).","Kliknięcie w tego NPC otworzy ten sklep (po „Zastosuj”, jeśli sklep albo NPC dopiero co się zmienił).",点击此 NPC 即可打开商店。若刚刚修改了商店或 NPC，请先“应用更改”。,"panel: module text / panel: editsql/modules.py | the classic web panel (browser, UTF-8: any letter)",new
+p:3d08191c2b40,"A click opens shop #%s - the core gives an NPC one shop, the lowest numbered.","Kliknięcie otwiera sklep #%s - rdzeń daje NPC jeden sklep, ten o najniższym numerze.",点击会打开商店 #%s。每个非玩家角色只能关联一家商店，系统会选编号最小的一家。,"panel: module text / panel: editsql/modules.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:982395618ef2,A compatible client base pack is required.,Brak zgodnej paczki bazowej klienta.,需要兼容的客户端基础资源包。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:67c96d8a6c7b,A copy of row #%s - the number is a new one already; change what should be different.,"Kopia wiersza #%s - numer jest już nowy, zmień to, co ma być inne.",这是第 %s 行的副本，已分配新编号。请修改需要调整的内容。,"panel: module text / panel: editsql/__init__.py | keep: %s | the classic web panel (browser, UTF-8: any letter)",new
+p:8f85d3e1a02e,A custom item already uses this VNUM.,VNUM jest już zajęty przez nowy przedmiot.,已有自定义物品使用该物品编号（VNUM）。,"panel: module text / panel: editsql/custom_item_form.py | the classic web panel (browser, UTF-8: any letter)",new
+p:84b5d59074a4,A custom item setting takes precedence over the regular drop group.,,道具的自定义设置优先于常规掉落组。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:448dd0c93960,A file is empty or exceeds the size limit.,,文件为空或超出大小限制。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:363f2b402c3f,A fish's weight changes only how often it is caught - not what a gutted fish gives.,"Waga ryby zmienia tylko to, jak często się ją łowi - nie to, co wypada z rozciętej ryby.",鱼的权重只影响钓到它的概率，不影响剖鱼所得。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:86718b086898,"A line such as s10743 is a chest: one roll at the file's chance and, when it succeeds, one entry of its contents by weight. Expand a chest to see what it holds.",,s10743 这类条目表示宝箱。先按文件设定的概率判定是否掉落，成功后再按权重从箱中抽取一项。展开宝箱即可查看内容。,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:c372249d80db,A link in the client folder: {0},,客户端文件夹中存在链接 {0},"panel: module text | keep: {0} | the classic web panel (browser, UTF-8: any letter)",new
+p:92d14a1fd8a0,A package needs at least two models and active mount support.,Zestaw wymaga co najmniej dwóch modeli oraz aktywnej obsługi wierzchowców.,资源包至少需要两个模型，且须启用坐骑支持。,"panel: module text / panel: editsql/custom_mount_sets.py | the classic web panel (browser, UTF-8: any letter)",new
+p:6934638c4ced,"A save works at once in a running game, without a restart. It needs a game image with this feature (a rebuild after the update) - an older image does not read these settings.","Zapis działa od razu w działającej grze, bez restartu. Potrzebny jest obraz gry z tą funkcją (przebudowa po aktualizacji) - starszy obraz tych ustawień nie czyta.",保存后立即在运行中的游戏内生效，无需重启。此功能需要更新后重新构建游戏镜像，旧镜像不会读取这些设置。,"panel: module text / panel: admin_panel.py | the classic web panel (browser, UTF-8: any letter)",new
+p:1b34f63da5e4,"A skill's effects each end after their own time, so part of the skill wears off before the rest. If the whole skill should last as long, put the same formula in “Duration – formula” and in “Effect 2 duration” (and “Effect 3 duration”, if there is one). The save is not blocked.","Każdy efekt umiejętności kończy się po swoim czasie, więc część umiejętności zniknie wcześniej niż reszta. Jeśli cała umiejętność ma trwać tyle samo, wpisz ten sam wzór w „Czas trwania – wzór” i w „Czas efektu 2” (oraz „Czas efektu 3”, jeśli jest). Zapis nie jest zablokowany.",该技能的各项效果持续时间不同，部分效果会先结束。如需统一时长，请为“持续时间公式”“效果 2 持续时间”和“效果 3 持续时间”（如有）填写相同的公式。仍可按当前设置保存。,"panel: module text / panel: editsql/skill_durations.py | the classic web panel (browser, UTF-8: any letter)",new
+p:b66c036d72d0,A value from 0 to 7 unlocks successive belt inventory slots.,Wartość od 0 do 7 odblokowuje kolejne pola ekwipunku pasa.,填写 0 至 7，按顺序解锁腰带背包格。,"panel: module text / panel: editsql/item_help.py | the classic web panel (browser, UTF-8: any letter)",new
+p:e2c8502fd3e8,Ability slot,Pole zdolności,能力栏位,"panel: module text / panel: editsql/fields.py | the classic web panel (browser, UTF-8: any letter)",new
+p:a5111619cf60,Absorbs X damage,,吸收 X 点伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:6168bddac6b4,Absorbs X damage from monsters,,吸收来自怪物的 X 点伤害,"panel: module text | the classic web panel (browser, UTF-8: any letter)",new
+p:b3b241d10fad,Absorbs {} damage,,吸收 {} 点伤害,"panel: module text | keep: {} | the classic web panel (browser, UTF-8: any letter)",new
